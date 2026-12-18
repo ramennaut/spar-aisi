@@ -1,137 +1,115 @@
 # Design guide
 
-The site keeps the shape of AI 2027 and AI 2040: a reading column with a second column of figures beside it, a serif for reading, and charts that sit inside the argument. It's typeset like a research paper rather than built like a product, in Lenz's own brand from lenz.wiki and Half-baked Theories. That means cream paper, Spectral, Inter for small text, and one blue for links and data. The blue and the figure encodings are taken from Lenz's demo-day poster, so the site and the poster read as one piece of work.
+The site is a website version of Lenz's demo-day poster, "Do New AI Safety Institutes (AISIs) Follow the UK Model?" It has the poster's story, order, look, and figure encodings. Someone who saw the poster should recognize every part. The site adds what a poster can't hold, i.e., the quotes behind every mark, every record, and the methods.
 
-Most of what makes a site look generated is components, so this one has almost none. There are no boxes, cards, badges, stat tiles, eyebrow labels, colored lead-ins, status dots, or pull-quote bars. Questions are numbered headings, answers are plain sentences, the second column is a margin with no box, and quotes are block quotations followed by a citation.
+The home page is the poster as one scrolling story. Each figure sits in a poster panel whose heading and figure pin to the screen while the reader scrolls. One white box beside the figure holds the text and morphs from step to step, and each step highlights the part of the figure it describes. Clicking any mark opens the exact quotes behind it. The Records and Data pages are lookup tools in the same look.
 
-The visual reference is in `mockups/`. These are the source files of the design canvas Lenz reviews on claude.ai, so they don't render on their own in a browser. Read their markup instead. Every size, color, and spacing is written inline. `Header.html` and `Footer.html` are shared by every page. `Main.html` is the overview, `RQ3.html` is a research question page, and `Components.html` lists the tokens, the components, and what is not used. `Poster.html` is Lenz's poster, the source for the story and the figure encodings. Its numbers may be older than the data, so never copy a number from it. They use real numbers from the dataset.
+`mockups/Poster.html` is the visual reference. The other mockups date from an earlier design with Spectral and cream paper and are kept only for their text.
+
+## Pages
+
+| Page | Nav label | What it holds |
+|---|---|---|
+| `/` | Home | The poster as one story, sections 1 to 6, then the closing, the limitations, and the references with links to the other pages |
+| `/records/` | Records | Every mandate passage and activity record, with filters kept in the URL |
+| `/data/` | Data | Methods, how AI was used, what counts, the download, and a link to the codebook |
+| `/codebook/` | (under Data) | `docs/codebook.md` |
 
 ## Page frame
 
-Every page has exactly the same header, spacing, and footer. Build them once and call them from every page, so they can't drift.
-
 | Part | Spec |
 |---|---|
-| Header | 72px tall, a 1px Rule line under it. "AI Safety Institutes" in Spectral 22/600 on the left, linking to the overview. Inter 15px links on the right: Overview, Mandates, Staff, Access, Why, Records, Data. The current page is underlined in blue. |
-| Space under the header | 56px |
-| Page title | Spectral 44/600, at most 860px wide. It's the only thing above the columns. |
-| Space under the title | 40px, then the reading column (640px) and the margin column (up to 420px), 64px apart |
-| Space above the footer | 96px |
-| Footer | A 1px Rule line on top, then 32px above and 40px below. On the left, in Inter 13px muted, "AI Safety Institutes, version 1. Data as of October 31, 2026." and "By Jan Llenzl A. Dagohoy for SPAR 2026." with the name linking to lenz.wiki. On the right, blue links to Download the data, Methods, and Codebook. |
-
-In Streamlit, use `st.navigation(pages, position="hidden")` and draw the header yourself, so it looks the same everywhere.
-
-```python
-def site_header(current: str) -> None:
-    with st.container(key="site-header"):
-        left, right = st.columns([1, 2], vertical_alignment="center")
-        left.html('<p class="site-title"><a href="/">AI Safety Institutes</a></p>')
-        with right:
-            cols = st.columns(len(NAV_PAGES))
-            for col, page in zip(cols, NAV_PAGES):
-                col.page_link(page)   # no icons; style.css underlines the current page
-
-def site_footer() -> None:
-    st.html("""<footer class="site-footer">
-      <div><p>AI Safety Institutes, version 1. Data as of October 31, 2026.</p>
-      <p>By <a href="https://lenz.wiki/">Jan Llenzl A. Dagohoy</a> for SPAR 2026.</p></div>
-      <nav><a href="/about">Download the data</a><a href="/about">Methods</a><a href="/about">Codebook</a></nav>
-    </footer>""")
-```
-
-Every page function starts with `site_header("...")`, then `st.html('<h1 class="page-title">...</h1>')`, and ends with `site_footer()`. Take the version and data date from `status.toml` rather than typing them.
-
-## Files to apply
-
-| File | What to do with it |
-|---|---|
-| `streamlit_config.toml` | Copy over `.streamlit/config.toml`. Sets the colors, Spectral, radii, chart colors, and a minimal toolbar. Checked against Streamlit 1.68. |
-| `style.css` | Inject once near the top of `app.py`, right after `st.set_page_config`. It loads Inter, hides Streamlit's demo chrome, and styles block quotations, the margin column, tables, and the methods rows. |
-
-```python
-st.html("<style>" + (lib.ROOT / "design" / "style.css").read_text(encoding="utf-8") + "</style>")
-```
+| Header | 52px tall, a 1px Ink line under it. The site's name, "Do New AISIs Follow the UK Model?" (`name` under `[site]` in `status.toml`), in Newsreader 19/600 on the left. Manrope 14px links on the right (Home, Records, Data). The site is not called a poster anywhere a reader sees. The current page is bold and underlined. The header stays at the top as the page scrolls. On phones it is two short lines. |
+| Footer | A 1px Ink line on top. In Manrope 13px muted, "Do New AISIs Follow the UK Model? Version 1. Data as of October 31, 2026." and "By Jan Llenzl A. Dagohoy for SPAR Fall 2026." with the name linking to lenz.wiki. Links to Download the data, Methods, and Codebook on the right. |
+| Width | Content at most 1240px wide, with 32px side padding (18px on phones) |
 
 ## Tokens
 
 | Token | Hex | Use |
 |---|---|---|
-| Paper | `#FFFDF2` | Page background |
-| Ink | `#1C1B19` | Text, table header rule, "released models" marks |
-| Body | `#3D3A34` | Secondary prose |
-| Muted | `#5F5B52` | Small text (6.6:1 on paper) |
-| Rule | `#E6E0CC` | The rule under the header |
-| Row | `#EFE9D6` | Table row lines |
-| Blue | `#4C5EAF` | Links, "before release" marks, and the 2026 step of the year ramp (5.8:1 on paper) |
-| Blue 2 | `#7783C6` | Data only, the 2025 step of the year ramp. Never text. |
-| Blue 3 | `#A9B2DC` | Data only, the 2024 step of the year ramp. Never text. |
-| Quiet | `#E4DFD2` | "Other activity" marks |
+| Background | `#FAF9F7` | Page background |
+| Panel | `#F1EEE8` | Numbered section panels, the margin on other pages, the filters, the drawer's head, the gap in rings |
+| Box | `#FFFFFF` | Groups, the drawer |
+| Ink | `#333333` | Text, borders, badges, start dots |
+| Muted | `#6B6B6B` | Small text, notes, source lines |
+| Body | `#555555` | Translations, secondary text |
+| Row | `#DCD6CC` | Table row lines, legend rule, chip borders |
+| Track | `#D6D0C4` | "None" lanes, the empty part of staff bars |
+| Gray | `#A39C8F` | "Shared methods" lanes, "neither" dots |
+| Blue | `#4C5EAF` | Before release, mandated with activity, the 2026 step of the year ramp, method steps, staff bars |
+| Blue 2 | `#7783C6` | Data only, the 2025 step of the year ramp |
+| Blue 3 | `#A9B2DC` | Data only, the 2024 step of the year ramp |
+| Public blue | `#95A0D6` | Data only, "Public models" lanes |
+| Brown | `#AF6D4C` | Data only, "mandated, no activity found" crosses and summit or meeting squares |
 
-Type. Spectral 600 for headings, Spectral 400 for body at 19px with line height 1.7, and italic for hypotheses. Block quotations are a size smaller and indented. Inter only for navigation, tables, figure notes, and data-source lines. Reading column about 640 to 660px.
+Type. Newsreader 600 for headings, the lead, and badges. Newsreader 400 for quotes, so the sources' words read apart from the site's. Manrope for everything else, with body text at 16px and step text at 16px in weight 600. Section headings are Newsreader 600 at 21 to 25px, as small as the poster's. Subheadings (the agreements heading, Hypothesis 1 and 2, What this prevents) are Manrope 700 at 15px.
+
+## Components
+
+| Component | Look |
+|---|---|
+| Poster head | The title in Newsreader up to 48px, the author's name and mentor line on the right, a 2px Ink rule under it |
+| Timeline entrance | The UK timeline's panel stays blank while it scrolls up, so the screen empties after the intro, and its content fades in once the panel fills the screen. |
+| Methods | The poster's blue arrow steps (clip-path chevrons), each numbered in Newsreader. They get a screen of their own. Every arrow has the same box (equal widths, the same padding and overlap, and on phones equal heights). Only the first one's tail is flat. Scrolling lights one arrow at a time in Blue with white text and grows it a little (12%, or 5% on phones), and the others are Blue 3 with Ink text. Below 1000px they stack and point down, each notched into the next. |
+| Section panel | Panel background, a 30px Ink square badge with the white Newsreader number at the top left corner, the finding as a Newsreader heading |
+| Pinned panel | The heading, figure, and legend, pinned under the header and as tall as the screen, with the step box in a column to the right. The figure shrinks to fit if the screen is short. Each step gets 60% of the screen's height of scrolling. Without scripts nothing pins and every step shows in the box. |
+| Step box | One white box with an Ink border, held still at the middle of the screen beside the figure. Its text is Manrope 600 at 16px in Ink, so it reads apart from the figure's regular-weight labels. Scrolling crossfades the text to the next step while the box eases to the new height. On a phone the box sits under the pinned figure and the heading scrolls off. |
+| Step dots | A row of 7px dots at the bottom of the step box (under the methods arrows in the methods panel), Ink for the active step and Track for the rest. Each dot is a button that scrolls to its step. |
+| Figure | The SVG straight on the panel, as on the poster, with no frame, and the legend in one line under it. Unit rows read UK and US first in bold, the units with a primary record of a test before release, then the rest in the order they were established. Short names sit left-aligned under a "Unit" header. How to click and the files behind each figure are said once, in the intro and on the Data page. |
+| Drawer | Opens from the left, over the panel's left side. Panel-colored head with the mark's name, an Expand button (nearly the full screen, then Shrink), and a Close button. Its right edge has a grip that drags it wider or narrower, or moves with the arrow keys, and the width is kept for the next visit. Esc closes it. On phones it is full width with no grip. Drawers name records by unit and date, never by record ID. |
+| Table | 1.5px Ink rules above and below, a 1px Ink rule under the header, Row lines between rows |
+| Staff bar | A 130px Track bar with a Blue fill, scaled to the largest value, and the value in bold |
+| Spectrum | "Soft" and "Hard" at either end of an Ink arrow, with the three groups as white boxes. Unit chips of units that test before release are bold and blue. The chips are marks. Each opens the evidence on where that unit's powers sit, and a step fades the chips it doesn't name, and any group left with none. On phones the spectrum tightens, with "Soft" and "Hard" beside the arrow. |
+| Cover | One brushstroke per unit, made of pixel dabs, one dab per counted activity record, placed by date on the unit's line. A thin Row line runs from the unit's establishment to the data cutoff. Dabs are Blue 3 at varying strength, records of a test before release are Blue, and the one from a secondary source only is outlined in Blue. The dabs paint in from left to right (none with reduced motion). Each dab has a tooltip and opens its record, but no tab stop. There is no caption. The tooltip says which dabs are tests before release and which one comes from a secondary source only. |
+| Block quotation | A muted lead-in line, then the exact quote in Newsreader behind a 2px Row bar, ending with an author-year citation link |
+| Evidence line | One line at the end of a section, "Evidence" in bold, then short underlined links. Each opens its quotes or tables in the drawer, so nothing expands inside the story. |
+| Highlight | In drawer quotes, words that say when a model was tested and the developers and models a record lists get a Blue 3 fill behind them (`<mark>`). The words are unchanged. A note in the drawer says the highlighting is the site's. |
+| More | Inside the drawer, a plain blue underlined link that opens the rest of a long list |
 
 ## Story and figures (from the poster)
 
-The site tells the same story as Lenz's poster, "Do New AI Safety Institutes (AISIs) Follow the UK Model?", in the same order and with the same figure encodings. Someone who saw the poster should recognize every figure. The site adds what a poster can't hold, i.e., every record, every quote, and the methods.
-
-The overview opens with the poster's lead paragraph, its five-event timeline of the UK's access (November 2023, June 2024, June 2026, July 2026, September 2026, each with an inline author-year citation), and the benchmark sentence. Then it lists the poster's six findings as numbered headings with a plain answer and a link. `mockups/Main.html` has the exact text.
-
-| Poster section | Site page (nav label) | Page heading | Figures, as on the poster |
+| Poster section | Anchor | Heading | Figure and steps |
 |---|---|---|---|
-| 1. Mandates | Mandates | 1. Later units share most of the UK's mandate, except testing before release | Unit by function grid. Columns in the poster's order (Evaluate, Research, Cooperate, Support gov., Standards, Monitor, Innovation, Oversight). Four states (mandated and activity found, mandated and none found, activity only, neither) and a ring on the UK's Evaluate cell for "mandated to test before release". |
-| 5. Legal powers | Mandates, second section | 5. The UK and US test before release without legal powers of their own | Three groups, i.e., soft unit with no powers found, soft unit with powers in a parent body, hard unit. Each lists its units and says how many test before release. |
-| 2. Staff | Staff | 2. The UK has the most staff per function among units that report staff | Table of unit, staff, staff per mandated function, functions acted on (e.g., 7 of 7), and models tested. Mark secondary-source figures with an asterisk and a note. Budgets follow as a table with the "not comparable" note. |
-| 3. Access and agreements | Access | 3. Only the UK and US have documented access to models before release | (a) The access timeline, one lane per unit across 2024 to 2026, stepping between None, Shared methods, Public models, and Before release. (b) The unit by developer agreement grid, each filled cell shaded by the year of the first agreement (2024 Blue 3, 2025 Blue 2, 2026 Blue) with a ring where that developer's model was tested before release. Then the developer statements as block quotations. |
-| 4. Why | Why | 4. Why don't units outside the UK and US test before release? | The test of three conditions (early founding, developer agreements, Five Eyes). Then two labeled hypotheses, incomplete transfer (with the summit timeline of announcements against summits and Network meetings) and other goals (the Seoul Statement). |
-| 6. What it means | Why, last section | 6. Sharing the UK's mandate has not brought access before release | Two short parts, "What this prevents" and "What could change it", as plain headed paragraphs. |
-| Methods and limitations | Data | Data and methods | The poster's four method steps and its limitations, plus downloads and the codebook. |
+| Intro | | The poster's title | The first screen, set out like a paper's opening page. The title and author, the cover under them, then the question and the short answer on the left and the argument on the right as six numbered steps. Each step is a bold label linking to its section, then one or two sentences that say what it checks and what the data shows, so the argument reads on its own. One muted line just above Start says to scroll and click marks. The claims are scoped to the records and the cutoff date, and judgments say so. The text is under `[intro]` in `status.toml`. Then a "Start reading" arrow, which lands where the UK timeline pins. |
+| Head | `#start` | | The UK timeline as a pinned figure, the five events as numbered dots above a row of ticks for every counted UK record of a test before release. One step per event lights up its dot and the records it cites, while a pale blue halo slides along the axis to that event and a blue line fills the axis up to it. The last step is the benchmark sentence, a plain step like the others, where the line fills to October 31, 2026 and the halo fades. Then the methods panel, which lights each arrow in turn. |
+| 1. Mandates | `#mandates` | 1. Later units share most of the UK's mandate, except testing before release | Unit by function grid in the poster's column order. Steps highlight Evaluate, the matched pairs, the crosses and squares, and the ring. |
+| 2. Staff | `#staff` | 2. The UK has the most staff per function among units that report staff | The table with staff bars as a pinned panel, secondary figures marked with an asterisk. Steps show every row, the UK, the units with a sixth or less of its staff per function, then the UK again. Each row opens its staff figure. Budgets are behind an Evidence link with the "not comparable" note. |
+| 3. Access | `#access`, `#agreements` | 3. Only the UK and US have documented access to models before release | (a) Access lanes, one per unit. Steps highlight the UK, before release, public models, and the secondary source. (b) The agreement grid. Steps highlight 2026 pairs, rings, and units with agreements but no primary test. |
+| 4. Why | `#why`, `#hypotheses` | 4. Why don't units outside the UK and US test before release? | Two pinned panels, like section 3. First a grid of the ten units against the UK's three conditions (founded early, developer agreements, Five Eyes) and a primary record of a test before release. Steps show the UK, then light the units that share each condition, then the test column. Each cell opens the announcement, the agreements, the Five Eyes source, or the test records. Then the announcement timeline, headed by its name, "When each unit was announced, beside summits and Network meetings". Its steps are Hypothesis 1 (incomplete transfer), the reading guide, the six units announced near an event, one step per event, and Hypothesis 2 (other goals). Both are labeled as hypotheses. |
+| 5. Legal powers | `#powers` | 5. The UK and US test before release without legal powers of their own | The soft to hard spectrum as a pinned panel. Steps show every unit, then the one unit with powers, then the UK and US. |
+| 6. What it means | `#what-it-means` | 6. Sharing the UK's mandate has not brought access before release | A pinned summary, one row of unit dots each for a mandate to evaluate, a primary record of a test before release (an outlined dot for a secondary source only), and powers over developers of the unit's own. Steps light each row in turn, with the finding, "What this prevents", and "What could change it", which links the EU AI Act passage. Each dot opens the same quotes as in the earlier sections. |
+| Closing | | Back to the question | A screen of its own that fades in. The question and answer again in other words on the left. On the right, "What the figures showed", a numbered list with one item per section. Each item is the point in bold, then the numbers behind it in plain text, then a small link back to its figure. The whole block fades in once its heading is a third of the way up the screen. Text under `[closing]` in `status.toml`, where `**words**` is bold and `==words==` is highlighted. |
+| Limitations | | Limitations | A screen of its own on the page background, the limitations in Newsreader. It fades in. |
+| References | | References, Explore the dataset | A screen of its own. A one-column list of the records cited in the timeline and sources outside the data, with a note that it is not the full bibliography. Beside it, white bordered buttons to Records, Download the data, Methods, and Codebook, which fill with Ink on hover. Then the footer. |
 
-Each page keeps the research question it answers as an italic line under the heading (e.g., "Question 3. How successful are later units by the UK model's measures?"), so the paper's three questions are still visible.
+Step text lives in `status.toml` under `[story]`. Each step has a `focus` that names the marks it highlights, e.g. `col:EVAL`, `state:before`, `year:2026`, `ring`. `build.py` turns it into a CSS selector over the marks' data attributes.
 
 Every number is computed from `data/`, never copied from the poster. If a number on the site differs from the poster, the data wins, and the difference should be reported to Lenz rather than matched.
 
-Restyle the poster's figures into the site's look. Use Spectral and Inter rather than the poster's Newsreader and Manrope, the site's paper rather than the poster's beige panels, no numbered badges, and no arrow-shaped step labels.
+## Phones and tablets
+
+- Every figure is drawn twice, a wide drawing and a narrow one, with the same marks, quotes, and drawers. Below 1000px the narrow one shows. It has short unit names (UK, EU), column labels written upward as on the poster, years only on time axes, and type that stays at least 10px on a phone.
+- Panels pin the same way on phones, with the narrow drawing. A panel still taller than the screen pins by its bottom edge, so the figure stays in view and the heading scrolls off. On short phones (under 700px tall) the method steps tighten so all five fit on one screen.
+- The Soft to Hard spectrum runs down the page. The staff table uses short unit names.
 
 ## Data colors
 
 | Meaning | Mark |
 |---|---|
-| Before release | Blue |
+| Mandated, activity found | Blue filled circle |
+| Mandated, no activity found | Brown cross |
+| Activity only | Blue outlined square |
+| Neither | Small Gray dot |
+| Mandated to test before release, or tested before release | A 1.5px Ink ring with a Panel-colored gap |
+| Access lanes | None Track, Shared methods Gray, Public models Public blue, Before release Blue, before release from a secondary source a Blue outline. An Ink dot marks establishment. |
 | Year of first agreement | Blue 3 (2024), Blue 2 (2025), Blue (2026) |
-| Mandated to test before release, or tested before release | A 1.5px Ink ring around the mark |
-| Public models | Ink |
-| Methods only | Ink outline |
-| Other activity | Quiet |
-| No counted records | Rule-colored outline |
+| Unit announced / summit or meeting | Blue dot / Brown square |
 
-Color appears only in charts. Tables use words, not colored dots. Every chart has a legend and real axes or values. For the access figure, follow the poster's access timeline (one lane per unit), not the older unit by quarter grid still drawn in `RQ3.html`.
-
-## Components
-
-| Component | Look | Streamlit |
-|---|---|---|
-| Numbered question | The question as a numbered heading ("1. Did later governments copy the UK model?"), then one paragraph that answers it in plain words and ends with a specific link ("See the mandate evidence.") | `st.subheader`, then `st.markdown`. Each link's text names its evidence, so no two links read the same. |
-| Margin column | A small Spectral heading, one sentence, then a plain table and a source line. No box, no uppercase label. | Two columns `[3, 2]`. The right one is `st.container(key="margin")` holding `st.markdown` and `st.table`. |
-| Figure | A title stating the finding, an Inter line on the encoding, the chart with a legend, then "Data source" | `st.subheader`, `<p class="note">`, the Altair chart, `<p class="source">` |
-| Block quotation | A lead-in sentence in the text, then the exact quote indented, a size smaller, with no quote marks or bar, ending with a citation link such as "(OpenAI, 2025b)" | A markdown `>` blockquote. The citation is a markdown link at its end. |
-| More records | A plain text link that opens the rest | `st.expander` styled flat |
-| Table | Ink rule under the header, light row lines | `st.table` |
-
-## Remove from the current app
-
-- The `icon=` on every `st.Page` and `st.page_link`, and the sidebar caption
-- The yellow `st.warning` banner. Its content becomes one plain sentence in the intro.
-- `st.metric` rows and every `help=`. Put the counts in the intro prose instead.
-- `st.badge` and any colored verdict text. Answer each question in plain words.
-- Every `st.container(border=True)`
-- `st.segmented_control` filters on the research question pages. Keep filters only on the records page.
-- Arrows ("→", "↗"), middle dots, and pipes in links and metadata
-- Charts without axes, and pip grids. Use the small tables in `RQ3.html` instead.
-- Any number shown twice on the same screen
+Every figure has a legend. Marks a step doesn't name fade to 14% opacity. Tables use words, not colored dots.
 
 ## Rules
 
-- No boxes, cards, badges, or tiles anywhere.
-- No uppercase labels and no small lines above headings.
-- Blue only for links and for one meaning in charts.
-- Figure titles state an observation the data supports, never intent. Hypotheses are labeled as hypotheses.
+- Decoration stops at the poster's own. No gradients, no extra colors, no icons, no stat tiles.
+- Every mark leads to its exact quote and source. Never shorten a quote.
+- Figure headings state an observation the data supports, never intent. Hypotheses are labeled as hypotheses.
 - The site's own text uses no em dashes and no colons in prose.

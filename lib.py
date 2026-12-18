@@ -11,6 +11,7 @@ before changing it.
 from __future__ import annotations
 
 import functools
+import re
 import io
 import tomllib
 import zipfile
@@ -384,7 +385,7 @@ def short_name(d, unit_id: str) -> str:
     return SHORT_NAMES.get(name, name)
 
 
-def units_prose(d, unit_ids) -> str:
+def units_prose(d, unit_ids, conj: str = "and") -> str:
     """'the UK and US', 'Japan, Korea, and Australia', in establishment order."""
     order = {u: i for i, u in enumerate(unit_order(d))}
     names = [short_name(d, u) for u in sorted(unit_ids, key=lambda u: order.get(u, 99))]
@@ -392,7 +393,7 @@ def units_prose(d, unit_ids) -> str:
     for i, n in enumerate(names):
         prev_has = i > 0 and names[i - 1] in _NEEDS_ARTICLE
         out.append(f"the {n}" if n in _NEEDS_ARTICLE and not prev_has else n)
-    return join_and(out)
+    return join_and(out, conj)
 
 
 def month_year(value: str) -> str:
@@ -465,6 +466,16 @@ def secondary_only_notes(d) -> list[str]:
 STAFF_SCOPES = ["all_staff", "all_staff_including_concurrent"]
 
 
+def low_staff_ids(d) -> list[str]:
+    """Units that report staff with a sixth or less of the UK's staff per mandated function."""
+    st_tab = staff_table(d)
+    uk = st_tab[st_tab.unit_id == "GBR"]
+    if not len(uk):
+        return []
+    cut = uk.per_function.iloc[0] / 6
+    return st_tab[(st_tab.unit_id != "GBR") & (st_tab.per_function <= cut)].unit_id.tolist()
+
+
 def staff_table(d) -> pd.DataFrame:
     """Units that report a whole-unit staff count, with staff per mandated function.
 
@@ -513,14 +524,18 @@ def timeline(d, entries: list[dict]) -> list[dict]:
     cited record; only entries that cite no record give their own month."""
     out = []
     for e in entries:
-        cites, when = [], e.get("month", "")
+        cites, when, first, records = [], e.get("month", ""), "", []
         for c in e["cites"]:
             url = c.get("url", "")
             if c.get("record"):
                 url, dt = record_ref(d, c["record"])
                 when = when or month_year(dt)
+                first = first or dt
+                records.append(c["record"])
             cites.append({"label": c["label"], "url": url})
-        out.append({"month": when, "text": e["text"], "cites": cites})
+        # Where the entry sits on a time axis: its first cited record's date, or its month
+        at = pd.Timestamp(first) if first else pd.to_datetime(when, format="%B %Y")
+        out.append({"month": when, "text": e["text"], "cites": cites, "records": records, "date": at})
     return out
 
 
@@ -579,8 +594,8 @@ def unmatched_pairs(d) -> pd.DataFrame:
 
 
 POWER_GROUPS = [
-    ("soft", "Soft unit", "No powers over developers found"),
-    ("soft_hard_parent", "Soft unit, hard parent", "Powers sit with a body above the unit"),
+    ("soft", "Soft unit", "No powers found"),
+    ("soft_hard_parent", "Soft unit, hard parent", "Powers sit with a parent body"),
     ("hard", "Hard unit", "The unit holds powers"),
 ]
 
@@ -718,6 +733,23 @@ def agreement_grid(d) -> pd.DataFrame:
 
 # ---------------------------------------------------------------- why page
 
+# Words that say when a model was tested, highlighted in quotes on the site. This is the
+# site's own pattern for reading, not a code in the dataset.
+RELEASE_TIMING = re.compile(
+    r"pre-?deployment|pre-?release|unreleased|early access|"
+    r"(?:before|prior to|ahead of) (?:its |their |the |public )*(?:release|deployment|launch|being released)|"
+    r"not yet (?:publicly )?(?:available|released)", re.I)
+
+
+def highlight_terms(d) -> dict[str, list[str]]:
+    """For each activity record, the developers and models its lists name."""
+    out: dict[str, list[str]] = {}
+    for kind in ("developer", "model_tested"):
+        for r in list_values(d, "activity", kind).itertuples():
+            out.setdefault(r.record_id, []).append(r.value)
+    return out
+
+
 NEAR_EVENT_DAYS = 10
 
 
@@ -781,19 +813,47 @@ def announcement_timeline(d, gap_days: float) -> pd.DataFrame:
     return out
 
 
+def agreement_no_primary_ids(d) -> list[str]:
+    """Units with a bilateral developer agreement but no primary record of a test before release."""
+    a = d["counted_activities"]
+    pr = a[(a.access_level == "unreleased_model") & (a.source_type != "secondary")]
+    signed = set(agreement_pairs(d).unit_id)
+    return [u for u in unit_order(d) if u in signed and u not in set(pr.unit_id)]
+
+
+def near_event_groups(d) -> list[dict]:
+    """For each summit or Network meeting, the units announced within NEAR_EVENT_DAYS of it."""
+    prox = announcement_proximity(d)
+    near = prox[prox["Days apart"] <= NEAR_EVENT_DAYS]
+    ev = d["events"].set_index("event_name")
+    out = []
+    for name, g in near.groupby("Nearest summit or meeting", sort=False):
+        out.append({"event_id": ev.loc[name, "event_id"], "event": name, "units": g.unit_id.tolist(),
+                    "max_days": int(g["Days apart"].max())})
+    return sorted(out, key=lambda x: ev.loc[x["event"], "start_date"])
+
+
+CONDITIONS = [("early", "Founded early"), ("agree", "Signed developer agreements"), ("five", "Five Eyes member")]
+
+
+def unit_conditions(d) -> dict[str, dict[str, bool]]:
+    """For each unit, which of the UK's three conditions it has. 'Founded early' means
+    announced within three months of the UK's unit, so the UK has it by definition."""
+    u = d["units_in"].set_index("unit_id")
+    uk = pd.Timestamp(u.loc["GBR", "announced_date"])
+    signed = set(agreement_pairs(d).unit_id)
+    return {x: {"early": pd.Timestamp(u.loc[x, "announced_date"]) <= uk + pd.DateOffset(months=3),
+                "agree": x in signed,
+                "five": u.loc[x, "five_eyes"] == "true"} for x in unit_order(d)}
+
+
 def condition_test(d) -> pd.DataFrame:
     """The UK's three conditions, the other units that share each, and which of those
     test before release. 'Founded early' means announced within three months of the UK."""
-    u = d["units_in"].set_index("unit_id")
     acc = access_summary(d)
-    uk = pd.Timestamp(u.loc["GBR", "announced_date"])
+    cond = unit_conditions(d)
     others = [x for x in unit_order(d) if x != "GBR"]
-    pairs = agreement_pairs(d)
-    share = {
-        "Founded early": [x for x in others if pd.Timestamp(u.loc[x, "announced_date"]) <= uk + pd.DateOffset(months=3)],
-        "Signed developer agreements": [x for x in others if x in set(pairs.unit_id)],
-        "Five Eyes member": [x for x in others if u.loc[x, "five_eyes"] == "true"],
-    }
+    share = {label: [x for x in others if cond[x][key]] for key, label in CONDITIONS}
     rows = []
     for cond, units in share.items():
         test = [x for x in units if acc[x] == "before_release"]
@@ -842,26 +902,39 @@ def metrics() -> dict:
     primary_units = sorted(set(pr[pr.source_type != "secondary"].unit_id))
     devs = list_values(d, "activity", "developer")
     pr_devs = sorted(set(devs[devs.record_id.isin(pr.activity_id)].value))
-    st_tab = staff_table(d)
-    uk = st_tab[st_tab.unit_id == "GBR"]
-    low_staff = []
-    if len(uk):
-        cut = uk.per_function.iloc[0] / 6
-        low_staff = st_tab[(st_tab.unit_id != "GBR") & (st_tab.per_function <= cut)].unit_id.tolist()
+    low_staff = low_staff_ids(d)
     powers = units[units.statutory_powers_over_developers == "true"].unit_id.tolist()
     enf = a[a.unit_id.isin(powers) & (a.activity_type == "enforcement_action")].sort_values("date")
+    # "the UK has 18, the US 7, and Australia 1, from a secondary source"
+    pr_counts = []
+    for u in unit_order(d):
+        ru = pr[pr.unit_id == u]
+        if not len(ru):
+            continue
+        name = units_prose(d, [u])
+        part = f"{name} has {len(ru)}" if not pr_counts else f"{name} {len(ru)}"
+        if (ru.source_type == "secondary").all():
+            part += ", from a secondary source"
+        pr_counts.append(part)
     members = units[units.network_member == "true"].unit_id.tolist()
     non_members = units[units.network_member != "true"].unit_id.tolist()
     return {
         "n_units_word": word(n_units),
         "eval_units_phrase": f"all {word(n_units)}" if len(eval_units) == n_units
         else f"{word(len(eval_units))} of {word(n_units)}",
+        "eval_units_phrase_cap": (f"All {word(n_units)}" if len(eval_units) == n_units
+        else f"{word(len(eval_units)).capitalize()} of {word(n_units)}"),
         "n_counted_documents": p.doc_id.nunique(),
         "prerelease_primary_units": units_prose(d, primary_units),
         "prerelease_developers": join_and(pr_devs),
         "before_release_mandate_units": units_prose(d, br_units),
-        "agreement_no_primary_units": units_prose(d, [u for u in unit_order(d)
-                                                      if u in set(pairs.unit_id) and u not in primary_units]),
+        "agreement_no_primary_units": units_prose(d, agreement_no_primary_ids(d)),
+        "prerelease_primary_units_or": units_prose(d, primary_units, "or"),
+        "prerelease_developers_or": join_and(pr_devs, "or"),
+        "first_prerelease_month": month_year(pr[pr.source_type != "secondary"].date.min()),
+        "n_public_only_word": word(sum(v == "released" for v in access_summary(d).values())),
+        "secondary_prerelease_note": " ".join(secondary_only_notes(d)),
+        "n_activity_only": int((mat.State == "Activity only").sum()),
         "low_staff_units": units_prose(d, low_staff),
         "powers_units": units_prose(d, powers),
         "first_enforcement_month": month_year(enf.date.iloc[0]) if len(enf) else "",
@@ -890,6 +963,9 @@ def metrics() -> dict:
         "n_pairs_active": int((mandated["Activity records"] > 0).sum()),
         "n_budget_units": int((d["units_in"].budget_status == "reported").sum()),
         "n_staff_units": int((d["units_in"].staff_status == "reported").sum()),
+        "n_staff_units_word": word(int((d["units_in"].staff_status == "reported").sum())),
+        "n_enforcement_word": word(len(enf)),
+        "prerelease_counts": join_and(pr_counts),
         "n_no_own_powers": no_own_powers,
         "n_agreement_pairs": len(pairs),
         "n_agreement_pairs_2026": int((pairs["First year"] == "2026").sum()),

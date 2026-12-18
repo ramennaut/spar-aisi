@@ -4,6 +4,8 @@
 # the files in data/ change. The names you can use are in metrics() in lib.py.
 
 [site]
+# The site's name, in the header, the browser tab, and the footer
+name = "Do New AISIs Follow the UK Model?"
 title = "AI Safety Institute mandates and activities"
 subtitle = "What ten government AI units are mandated to do, and what they have publicly documented doing"
 version = "Version 1"
@@ -54,8 +56,8 @@ open = "Influence of reporting is measured only through developer statements, so
 
 [overview]
 title = "Do new AI Safety Institutes follow the UK model?"
-lead = "Like the UK's, {eval_units_phrase} units are mandated to evaluate AI models, but only {prerelease_primary_units} have documented testing of models before release. Without legal powers, that testing needs developers' consent, as in the UK and US."
-benchmark = "As the first AI Safety Institute, the UK's is the natural benchmark for newer ones. Following its model means sharing its mandate, investing at a similar scale, and matching its success. This is how the UK's access to unreleased models began and narrowed."
+lead = "Like the UK, {eval_units_phrase} units are mandated to evaluate AI models, but only {prerelease_primary_units} have documented activities on pre-release model testing. Without legal powers, access to pre-release testing requires developers' consent, as in the UK and US. Below, this poster presents evidence on what AISIs do as part of their mandates and activities."
+benchmark = "As the first AISI, the UK's is the natural benchmark for newer ones. Following its model means sharing its mandate ([sec. 1](#mandates)), investing at a similar scale ([sec. 2](#staff)), and measuring success against it ([sec. 3](#access))."
 evidence = "The evidence is {n_counted_passages} mandate passages from {n_counted_documents} founding, legal, and budget documents and {n_counted_activities} activity records, all public as of {data_as_of}. Claude Opus 5.5 proposed the first codes, and every quote was checked against its source by hand. A second coder has not yet checked the codes. The [methods page](data) has the details and limits."
 units_heading = "The {n_units_word} units"
 units_text = "{non_member_units}'s and those of {n_network_members_word} members of the International Network for Advanced AI Measurement, Evaluation and Science, in the order they were established."
@@ -67,11 +69,11 @@ units_text = "{non_member_units}'s and those of {n_network_members_word} members
 # its own month.
 
 [[timeline]]
-text = "The UK founds an AI Safety Institute that is not a regulator, whose evaluations depend on developers granting access."
+text = "The UK founds an AISI that \"is not a regulator\", whose evaluations depend on labs granting access."
 cites = [{ label = "DSIT, 2023", record = "UK-01-P011" }]
 
 [[timeline]]
-text = "The first documented UK test of an unreleased model, Claude 3.5 Sonnet. Developers describe this access as voluntary."
+text = "First documented UK test of an unreleased model, Claude 3.5 Sonnet. Developers call this access voluntary."
 cites = [{ label = "Anthropic, 2024", record = "GBR-A007" }, { label = "2025", record = "GBR-A013" }]
 
 [[timeline]]
@@ -80,11 +82,11 @@ text = "US export controls bar foreign access to Anthropic's Fable 5 and Mythos 
 cites = [{ label = "Axios, 2026" }]
 
 [[timeline]]
-text = "The most recent documented UK test of an unreleased Anthropic model, as of October 2026."
+text = "Most recent documented UK test of an unreleased Anthropic model, as of October 2026."
 cites = [{ label = "Anthropic, 2026", record = "GBR-A071" }]
 
 [[timeline]]
-text = "The White House reportedly asks developers to hold new models from UK testers until US review. The UK still tests GPT-6 Astra before release."
+text = "The White House reportedly asks labs to hold new models from UK testers until US review. The UK still tests GPT-6 Astra before release."
 cites = [{ label = "Cai & Bambridge, 2026" }, { label = "AISI, 2026", record = "GBR-A074" }]
 
 # The poster's six findings. The overview lists them, and each page uses its finding as
@@ -92,28 +94,28 @@ cites = [{ label = "Cai & Bambridge, 2026" }, { label = "AISI, 2026", record = "
 
 [[findings]]
 n = 1
-title = "Later units share most of the UK's mandate, except testing before release"
-text = "{eval_units_phrase} units are mandated to evaluate models, and documented activity matches {n_pairs_active} of the {n_pairs} mandated unit and function pairs. Among counted mandate passages, only those for {before_release_mandate_units} mention testing before release."
+title = "Later units share most of the UK's mandate, except pre-release model testing"
+text = "{eval_units_phrase} units must evaluate models, and {n_pairs_active} of {n_pairs} mandated functions have corresponding activities."
 link = "See the mandates"
 page = "mandates"
 
 [[findings]]
 n = 2
-title = "The UK has the most staff per function among units that report staff"
-text = "{low_staff_units} have a sixth or less of the UK's staff per mandated function, yet act on most of their mandated functions, and none has a primary record of a test before release. The UK leads on both staff and access, so the data cannot separate the two."
+title = "The UK has the most staff per function among units that report having staff"
+text = "{low_staff_units} have a sixth or less of the UK's staff per function, but act on most mandated functions and have no primary record of a pre-release test. The UK leads on both staff and access, so the two cannot be separated."
 link = "See the staff and budget figures"
 page = "staff"
 
 [[findings]]
 n = 3
-title = "Only the UK and US have documented access to models before release"
+title = "Only the UK and US have documented pre-release model access for testing and monitoring"
 text = "{n_prerelease_records} of the {n_counted_activities} activity records report a test before release, and the developers they name are {prerelease_developers}. {n_agreement_pairs_2026} of {n_agreement_pairs} unit and developer agreements were first signed in 2026. {agreement_no_primary_units} each have one but no primary record of a test before release."
 link = "See the access records"
 page = "access"
 
 [[findings]]
 n = 4
-title = "Why don't units outside the UK and US test before release?"
+title = "Why don't units outside the US and UK test before release?"
 text = "Early founding, developer agreements, and Five Eyes membership did not bring access on their own. Two hypotheses fit the data, incomplete transfer and other goals, and the data cannot tell them apart."
 link = "See both hypotheses"
 page = "why"
@@ -121,14 +123,14 @@ page = "why"
 [[findings]]
 n = 5
 title = "The UK and US test before release without legal powers of their own"
-text = "Only {powers_units}'s unit holds legal powers over developers. It has sent developers requests for information since {first_enforcement_month}, and the data has no record of it testing a model before release. The UK's access rests on developers' consent, and the US is the developers' home government."
+text = "Only {powers_units} unit holds legal powers over the AI labs. It has sent labs requests for information since {first_enforcement_month}, and the data has no record of it testing a model before release. The UK gets access to model pre-release via the labs' consent, the US since it's their home government."
 link = "See where powers sit"
 page = "mandates#powers"
 
 [[findings]]
 n = 6
-title = "Sharing the UK's mandate has not brought access before release"
-text = "Outside the US, documented testing before release runs only through the UK, and even the UK's access narrowed in 2026 after US government actions."
+title = "Sharing the UK's mandate has not brought pre-release access"
+text = "Outside the US, documented pre-release testing runs only through the UK AISI, and even its access narrowed in 2026 after US government actions."
 link = "See what could change it"
 page = "why#what-could-change-it"
 
@@ -137,21 +139,24 @@ page = "why#what-could-change-it"
 
 [why]
 question = "rq3"
-conditions = "The UK's unit was founded early, signed agreements with developers, and is in Five Eyes. If any of these brought access, other units that share it would test before release. Among the other units, only the US does, and it is the developers' home government."
+conditions_lead = "The UK's unit was (1) founded early, (2) signed developer agreements, and (3) is in Five Eyes. If any of these brought access, other units with it would test before release too."
+conditions_end = "Among the other units, only the US tests before release, and it is the developers' home government. None of these conditions brought in pre-release testing agreements or activities for the rest."
 conditions_note = "Founded early means announced within three months of the UK's unit. Testing before release means a counted record from a primary source."
-hypotheses = "Two hypotheses fit the data. The data cannot yet tell them apart."
-hypothesis_a_title = "Hypothesis A. Incomplete transfer"
-hypothesis_a = "Organizations facing the same uncertainty come to resemble each other (DiMaggio & Powell, 1983). {n_near_event_word} of {n_units_word} units were announced within {near_event_days_word} days of a summit or Network meeting. Summits put many governments in that position at once, so their units may share mandates but not how the UK and US run theirs."
-hypothesis_b_title = "Hypothesis B. Other goals"
+moments_title = "When each unit was announced, beside summits and Network meetings"
+hypotheses = "Two hypotheses fit the data, and the data cannot yet tell them apart."
+hypothesis_a_title = "Hypothesis 1. Incomplete transfer"
+hypothesis_a_idea = "Organizations facing the same uncertainty come to resemble each other (DiMaggio & Powell, 1983)."
+hypothesis_a_data = "{n_near_event_word} of {n_units_word} units were announced within {near_event_days_word} days of a summit or Network meeting. Summits put many governments in that position at once, so their units may share mandates but not how the UK and US run theirs."
+hypothesis_b_title = "Hypothesis 2. Other goals"
 hypothesis_b = "Governments may have built their units for other goals. The Seoul Statement (2024), on how units would cooperate, frames testing around models already on the market."
-prevents = "Other governments cannot check developers' safety claims before release. More units like the UK's do not change that."
-change = "The EU can legally require developers selling there to give its AI Office access to models for evaluation. Its AI Office has sent requests for information since {first_enforcement_month}, and the data has no record of it requiring access to a model. Governments acting together could gain similar leverage from a large combined market."
+prevents = "Other governments cannot check AI labs' safety claims before release. More UK-style units do not change that."
+change = "The EU can legally require labs selling there to hand over models for evaluation, but the data has no record of it doing so yet. Governments acting together could gain similar leverage from a large combined market."
 # Cited on the site but not records in data/, so shown without links.
 outside_sources = [
-  "Axios (2026). Foreign access to Anthropic models under US export controls.",
-  "Cai & Bambridge (2026). Politico, on holding new models from UK testers.",
-  "DiMaggio & Powell (1983). The iron cage revisited. American Sociological Review.",
-  "Seoul Statement of Intent toward International Cooperation on AI Safety Science (2024). GOV.UK.",
+  "Axios. (2026, June 12). Trump admin blocks foreign Anthropic access.",
+  "Cai, S., & Bambridge, J. (2026, Sept. 24). Politico.",
+  "DiMaggio, P., & Powell, W. (1983). The iron cage revisited. ASR, 48(2).",
+  "Seoul statement of intent. (2024, May 21). GOV.UK.",
 ]
 
 # ---------------------------------------------------------------- data page
@@ -160,10 +165,237 @@ outside_sources = [
 [data]
 title = "Data and methods"
 methods = [
-  "Selected the units of {non_member_units} and {n_network_members_word} members of the International Network for Advanced AI Measurement, Evaluation and Science, including the EU AI Office.",
-  "Read {n_counted_documents} founding, legal, and budget documents and extracted {n_counted_passages} counted mandate passages across {n_units_word} units.",
-  "Searched unit sites, parent ministries, Network outputs, developer posts, and news about the units, and found {n_counted_activities} counted activity records.",
-  "Sorted the passages and records into {n_functions} kinds of work, the columns of the [mandate grid](mandates), with Claude Opus 5.5 and manual checks.",
-  "Checked each quote by hand against its source. The resulting dataset of each unit's mandates and activities is below.",
+  "Selected the AISIs of {non_member_units} and {n_network_members_word} members of the International Network for Advanced AI Measurement, Evaluation and Science, including the EU AI Office.",
+  "Read {n_counted_documents} founding, legal, and budget documents, extracting {n_counted_passages} mandate passages, across {n_units} units.",
+  "Searched unit sites, their parent ministries, Network outputs, developer posts, and news about the units to find {n_counted_activities} activity records.",
+  "Sorted the passages and records into {n_functions} kinds of work ([section 1](#mandates)'s columns), using Claude Opus 5.5 with manual checks.",
+  "Each quote was manually checked against its source to build a [dataset](data#download) of each unit's mandates and activities.",
 ]
-limitations = "Only public reports published by {data_as_of} are included. Staff and budget figures are incomplete, since not every unit publishes them. There is one coder so far, who used Claude Opus 5.5 to help extract passages. The study does not compare these units with other government bodies that work on AI, so it cannot draw conclusions about them."
+limitations = "Only public reports published as of {data_as_of} were considered to be part of the study. Staff and budget figures are also incomplete across all units, since not every unit is as transparent. There is also only one coder so far, who sought the help of Claude Opus 5.5 in extracting passages. In general, this study does NOT compare AISIs with existing AI-focused agencies and therefore can't make conclusions regarding non-AISI units."
+
+# ---------------------------------------------------------------- the story
+# The home page is the poster as one scrolling story. Each figure stays pinned while
+# these steps scroll past it. "focus" names the marks a step highlights, and the rest fade.
+#   ""            every mark
+#   "col:EVAL"    a column of the mandate grid       "row:GBR"   a unit's row
+#   "state:both"  mandated, activity found           "state:gap" mandated, no activity found
+#   "state:act"   activity only                      "ring"      mandate mentions testing before release
+#   "state:none", "state:methods", "state:public", "state:before", "state:before2"   access lanes
+#   "year:2026"   agreements first signed that year  "tested"    tested before release
+#   "noprimary"   agreements with no primary record of a test before release
+#   "near"        units announced within ten days of an event
+# Separate several with commas to highlight all of them. "evidence" adds quotes under a step.
+
+# The first screen. What the site is, and how to read it, said once here rather than
+# under every figure.
+[intro]
+# The first screen. The question, the short answer, and the argument in six steps. Each step
+# says what it checks and what the data shows, so the list reads on its own, and links to
+# its section. Each claim is scoped to the records.
+question = "Do newer AI safety units follow the UK model, a technical unit with no powers over developers whose main aim is testing models before release?"
+answer_lead = "In mandate, mostly yes. In documented testing, no."
+answer = "{eval_units_phrase_cap} units are mandated to evaluate models, but only {prerelease_primary_units} have primary records of testing models before release, in public sources up to {data_as_of}."
+how = "Scroll to read, and click any mark for the quote and source behind it."
+
+[[intro.steps]]
+anchor = "mandates"
+title = "Mandates"
+text = "If later units copied the UK, their mandates would match. {eval_units_phrase_cap} units are mandated to evaluate models, but only {before_release_mandate_units}'s mandate mentions testing before release."
+
+[[intro.steps]]
+anchor = "staff"
+title = "Staff"
+text = "Following the UK would also mean investing like it. Among units that report staff, the UK has the most staff per mandated function."
+
+[[intro.steps]]
+anchor = "access"
+title = "Testing"
+text = "Testing models before release is the UK model's main aim. Only {prerelease_primary_units} have primary records of doing it."
+
+[[intro.steps]]
+anchor = "why"
+title = "Conditions"
+text = "Founding early, signing developer agreements, and being in Five Eyes did not come with testing for units other than the US. Two hypotheses remain, incomplete transfer and other goals."
+
+[[intro.steps]]
+anchor = "powers"
+title = "Powers"
+text = "Powers do not explain the gap either. The UK and US test without powers over developers, and the one unit with powers, {powers_units}'s, has no record of a test."
+
+[[intro.steps]]
+anchor = "what-it-means"
+title = "What could change it"
+text = "In our judgment, legal leverage like the EU's, or governments acting together, could open access for other units. The data shows neither yet."
+
+# After section 6. The question, answer, and argument again, in other words, before the references.
+[closing]
+title = "Back to the question"
+question = "Did the units that came after the UK's take on its model, including its aim of testing models before they are released?"
+answer_lead = "On paper, largely. In documented testing, only the US."
+answer = "{eval_units_phrase_cap} units are mandated to evaluate models. Of the {n_prerelease_records} counted records of a test before release, in public sources up to {data_as_of}, {prerelease_counts}."
+# One item per section: the point in bold, the numbers behind it, and a link to its figure.
+[[closing.argument]]
+anchor = "mandates"
+see = "The mandate grid"
+point = "Mandates match, except testing before release."
+detail = "Activity matches {n_pairs_active} of {n_pairs} mandated unit and function pairs. Testing before release is in {before_release_mandate_units}'s mandate alone."
+
+[[closing.argument]]
+anchor = "staff"
+see = "The staff table"
+point = "The UK has the most staff per function."
+detail = "Of the {n_staff_units_word} units that report staff, {low_staff_units} have a sixth or less of the UK's staff per mandated function."
+
+[[closing.argument]]
+anchor = "access"
+see = "The access records"
+point = "Agreements are common. Testing before release is not."
+detail = "There are {n_agreement_pairs} unit and developer agreement pairs, {n_agreement_pairs_2026} of them new in 2026. {agreement_no_primary_units} have agreements and no primary record of a test."
+
+[[closing.argument]]
+anchor = "why"
+see = "The conditions grid"
+point = "No shared condition marks out the two that test."
+detail = "An early start, developer agreements, and Five Eyes membership each also hold for units that do not test. {n_near_event_word} of {n_units_word} units were announced within {near_event_days_word} days of a summit or Network meeting, which fits incomplete transfer. The other hypothesis is other goals. The data cannot yet tell them apart."
+
+[[closing.argument]]
+anchor = "powers"
+see = "The powers spectrum"
+point = "Legal powers do not line up with testing."
+detail = "The UK and US test without powers of their own. {powers_units}, the one unit that holds them, has sent {n_enforcement_word} requests for information since {first_enforcement_month} and has no record of a test."
+
+[[closing.argument]]
+anchor = "what-it-means"
+see = "Mandates, tests, and powers side by side"
+point = "What could change it, in our judgment."
+detail = "The EU's legal route or governments acting together could widen access. The data has no record of either doing so yet."
+
+
+[story]
+title = "Do New AI Safety Institutes (AISIs) Follow the UK Model?"
+mentor = "Mentored by Chris Schmitz for SPAR Fall 2026"
+
+[[story.mandates]]
+text = "Each row is one of the {n_units_word} units and each column one of {n_functions} kinds of work. A filled circle means the unit's counted mandate passages give it that work and a counted activity record shows it."
+focus = ""
+
+[[story.mandates]]
+text = "{eval_units_phrase} units must evaluate models."
+focus = "col:EVAL"
+
+[[story.mandates]]
+text = "{n_pairs_active} of {n_pairs} mandated functions have corresponding activities."
+focus = "state:both"
+
+[[story.mandates]]
+text = "Crosses mark the {n_unmatched_pairs} mandated pairs with no documented activity. Squares mark {n_activity_only} pairs with activity but no mandate passage."
+focus = "state:gap, state:act"
+
+[[story.mandates]]
+text = "Among counted mandate passages, only those for {before_release_mandate_units} mention pre-release model testing."
+focus = "ring"
+evidence = "before_release_passages"
+
+[[story.lanes]]
+text = "Each lane runs from the day a unit was established to {data_as_of}. It steps up when a counted record first shows more access to models than any earlier record."
+focus = ""
+
+[[story.lanes]]
+text = "The UK first tested an unreleased model in {first_prerelease_month}."
+focus = "row:GBR"
+evidence = "first_prerelease"
+
+[[story.lanes]]
+text = "{n_prerelease_records} of the {n_counted_activities} activity records report a pre-release test, and the developers they name are {prerelease_developers}. {n_prerelease_primary} of them are primary records, all of {prerelease_primary_units}."
+focus = "state:before"
+
+[[story.lanes]]
+text = "{n_public_only_word} later units have records of testing public models only."
+focus = "state:public"
+
+[[story.lanes]]
+text = "{secondary_prerelease_note}"
+focus = "state:before2"
+
+[[story.pairs]]
+text = "Each filled circle is a bilateral agreement between one unit and one developer, shaded by the year of the first."
+focus = ""
+
+[[story.pairs]]
+text = "{n_agreement_pairs_2026} of the {n_agreement_pairs} unit and developer pairs signed their first agreement in 2026."
+focus = "year:2026"
+
+[[story.pairs]]
+text = "A ring marks a pair where the unit has a primary record of testing that developer's model before release. Every ring pairs {prerelease_primary_units_or} with {prerelease_developers_or}."
+focus = "tested"
+
+[[story.pairs]]
+text = "{agreement_no_primary_units} each have a developer agreement but no primary record of a pre-release test."
+focus = "noprimary"
+
+[[story.moments]]
+text = "Units are on the left, on the date they were announced. Summits and Network meetings are on the right."
+focus = ""
+
+# The build adds one step for each event with a unit announced near it.
+
+# Section 2. The staff table's steps. "row:GBR" names a unit's row, "low" the units with a
+# sixth or less of the UK's staff per function.
+
+[[story.staff]]
+text = "Each row is a unit that reports a count of all its staff. Staff per function divides that count by the number of functions its counted mandate passages give it."
+focus = ""
+
+[[story.staff]]
+text = "The UK has the most staff per function, and it is the only unit here with a primary record of testing a model before release."
+focus = "row:GBR"
+
+[[story.staff]]
+text = "{low_staff_units} have a sixth or less of the UK's staff per function, but act on most mandated functions and have no primary record of a pre-release test."
+focus = "low"
+
+[[story.staff]]
+text = "The UK leads on both staff and access, so this data cannot separate the two."
+focus = "row:GBR"
+
+# Section 6. The summary figure's steps. "from" takes the text of the section's finding, or of
+# "prevents" or "change" under [why], with "lead" in bold before it. "state:" names a row.
+
+[[story.recap]]
+text = "{eval_units_phrase_cap} units are mandated to evaluate models, like the UK."
+focus = "state:eval"
+
+[[story.recap]]
+from = "finding"
+focus = "state:test"
+
+[[story.recap]]
+from = "prevents"
+lead = "What this prevents."
+focus = "state:test"
+
+[[story.recap]]
+from = "change"
+lead = "What could change it."
+focus = "state:powers"
+evidence = "eu_access"
+
+# Section 5. The spectrum's steps. "state:" names a group (soft, soft_hard_parent, hard).
+
+[[story.powers]]
+text = "Units run from soft, where no powers over developers were found, to hard, where the unit holds them."
+focus = ""
+
+[[story.powers]]
+text = "Only {powers_units} unit holds legal powers over the AI labs. It has sent labs requests for information since {first_enforcement_month}, and the data has no record of it testing a model before release."
+focus = "state:hard"
+evidence = "eu_requests"
+
+[[story.powers]]
+text = "The UK gets access to model pre-release via the labs' consent, the US since it's their home government."
+focus = "tested"
+
+# Section 5. How each unit that tests before release gets access, as the poster says it.
+[story.powers_how]
+GBR = "by consent"
+USA = "as home government"

@@ -1,4 +1,4 @@
-// AI Safety Institutes. The records page: filter every mandate passage and activity record.
+// Do New AISIs Follow the UK Model? The records page: filter every mandate passage and activity record.
 //
 // build.py writes all records into the page as JSON (id "records"). Quotes are shown in
 // full, never shortened. The filters are kept in the URL's query, so a search can be linked to.
