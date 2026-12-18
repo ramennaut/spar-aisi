@@ -1,0 +1,102 @@
+unit_id,field,value,evidence_basis,record_table,record_id,source_url,location,evidence_quote,quote_language,quote_translation_en,quote_translation_source,source_type,quote_check
+GBR,network_member,true,source,,,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes,,"Australia, Canada, the European Commission, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States",en,,not_applicable,government,full_source
+GBR,five_eyes,true,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+GBR,legal_basis_type,policy_document,dataset_record,milestones,GBR-M02,,,,,,,,
+GBR,statutory_powers_over_developers,false,not_found,,,,,,,,,,
+GBR,parent_powers_over_developers,not_found,not_found,,,,,,,,,,
+GBR,build_type,new_dedicated_unit,dataset_record,milestones,GBR-M03,,,,,,,,
+GBR,araujo_2024_class,first_wave,source,,,https://arxiv.org/abs/2410.09219,"Table 1, row UK (AISI)",First wave AISI,en,,not_applicable,secondary,full_source
+GBR,parent_body,Office for the Prime Minister and the Cabinet,source,,,https://gov.uk/government/news/ai-to-power-change-at-the-heart-of-government-as-lord-vallance-appointed-chair-of-new-pm-ai-taskforce,,Responsibility for the existing AI Security Institute will move to the Office for the Prime Minister and the Cabinet.,en,,not_applicable,government,full_source
+GBR,announced_by,head_of_government,dataset_record,milestones,GBR-M01,,,,,,,,
+USA,network_member,true,source,,,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes,,"Australia, Canada, the European Commission, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States",en,,not_applicable,government,full_source
+USA,five_eyes,true,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+USA,legal_basis_type,executive_instrument,dataset_record,documents,US-02,,,,,,,,
+USA,statutory_powers_over_developers,false,not_found,,,,,,,,,,
+USA,parent_powers_over_developers,yes,source,,,https://www.gtlaw.com/it/insights/2026/6/ai-company-anthropic-suspends-access-to-claude-fable-5-claude-mythos-5-following-us-export-control-directive,,A U.S. official also confirmed that the Commerce Department had issued an export control directive suspending access to the models for foreign nationals.,en,,not_applicable,secondary,full_source
+USA,build_type,new_dedicated_unit,dataset_record,milestones,USA-M01,,,,,,,,
+USA,araujo_2024_class,first_wave,source,,,https://arxiv.org/abs/2410.09219,"Table 1, row US (AISI)",First wave AISI,en,,not_applicable,secondary,full_source
+USA,parent_body,National Institute of Standards and Technology,dataset_record,milestones,USA-M01,,,,,,,,
+USA,announced_by,collective_executive,dataset_record,milestones,USA-M01,,,,,,,,
+EU,network_member,true,source,,,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes,,"Australia, Canada, the European Commission, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States",en,,not_applicable,government,full_source
+EU,five_eyes,false,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+EU,legal_basis_type,executive_instrument,dataset_record,milestones,EU-M02,,,,,,,,
+EU,statutory_powers_over_developers,true,dataset_record,passages,EU-02-P017,,,,,,,,
+EU,parent_powers_over_developers,yes,dataset_record,passages,EU-02-P017,,,,,,,,
+EU,build_type,new_dedicated_unit,dataset_record,passages,EU-01-P004,,,,,,,,
+EU,araujo_2024_class,contemporaneous_distinct,source,,,https://arxiv.org/abs/2410.09219,"Table 1, row EU (AI Office)","Contemporaneous to the first wave, but distinct",en,,not_applicable,secondary,full_source
+EU,parent_body,European Commission,dataset_record,passages,EU-01-P004,,,,,,,,
+EU,announced_by,collective_executive,dataset_record,milestones,EU-M01,,,,,,,,
+JPN,network_member,true,source,,,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes,,"Australia, Canada, the European Commission, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States",en,,not_applicable,government,full_source
+JPN,five_eyes,false,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+JPN,legal_basis_type,policy_document,dataset_record,milestones,JPN-M02,,,,,,,,
+JPN,statutory_powers_over_developers,false,not_found,,,,,,,,,,
+JPN,parent_powers_over_developers,not_found,not_found,,,,,,,,,,
+JPN,build_type,new_dedicated_unit,dataset_record,passages,JP-01-P003,,,,,,,,
+JPN,araujo_2024_class,first_wave,source,,,https://arxiv.org/abs/2410.09219,"Table 1, row Japan (AISI)",First wave AISI,en,,not_applicable,secondary,full_source
+JPN,parent_body,Information-technology Promotion Agency,dataset_record,passages,JP-01-P001,,,,,,,,
+JPN,announced_by,head_of_government,dataset_record,milestones,JPN-M01,,,,,,,,
+SGP,network_member,true,source,,,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes,,"Australia, Canada, the European Commission, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States",en,,not_applicable,government,full_source
+SGP,five_eyes,false,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+SGP,legal_basis_type,executive_instrument,dataset_record,milestones,SGP-M02,,,,,,,,
+SGP,statutory_powers_over_developers,false,not_found,,,,,,,,,,
+SGP,parent_powers_over_developers,not_found,not_found,,,,,,,,,,
+SGP,build_type,designated_existing_body,dataset_record,passages,SG-01-P001,,,,,,,,
+SGP,araujo_2024_class,potentially_similar_to_first_wave,source,,,https://arxiv.org/abs/2410.09219,"Table 1, row Singapore (Digital Trust Center)",Potentially similar to the first wave model,en,,not_applicable,secondary,full_source
+SGP,parent_body,Nanyang Technological University,dataset_record,passages,SG-01-P003,,,,,,,,
+SGP,announced_by,minister_or_agency,dataset_record,milestones,SGP-M01,,,,,,,,
+CAN,network_member,true,source,,,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes,,"Australia, Canada, the European Commission, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States",en,,not_applicable,government,full_source
+CAN,five_eyes,true,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+CAN,legal_basis_type,policy_document,dataset_record,passages,CA-01-P001,,,,,,,,
+CAN,statutory_powers_over_developers,false,not_found,,,,,,,,,,
+CAN,parent_powers_over_developers,not_found,not_found,,,,,,,,,,
+CAN,build_type,new_dedicated_unit,dataset_record,milestones,CAN-M01,,,,,,,,
+CAN,araujo_2024_class,potentially_similar_to_first_wave,source,,,https://arxiv.org/abs/2410.09219,"Table 1, row Canada (AISI)",Potentially similar to the first wave model,en,,not_applicable,secondary,full_source
+CAN,parent_body,"Innovation, Science and Economic Development Canada",dataset_record,passages,CA-02-P012,,,,,,,,
+CAN,announced_by,head_of_government,dataset_record,milestones,CAN-M01,,,,,,,,
+KOR,network_member,true,source,,,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes,,"Australia, Canada, the European Commission, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States",en,,not_applicable,government,full_source
+KOR,five_eyes,false,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+KOR,legal_basis_type,statute,dataset_record,milestones,KOR-M03,,,,,,,,
+KOR,statutory_powers_over_developers,false,dataset_record,passages,KR-02-P012,,,,,,,,
+KOR,parent_powers_over_developers,yes,dataset_record,passages,KR-02-P012,,,,,,,,
+KOR,build_type,new_dedicated_unit,dataset_record,passages,KR-02-P001,,,,,,,,
+KOR,araujo_2024_class,not_classified,not_found,,,,,,,,,,
+KOR,parent_body,Electronics and Telecommunications Research Institute,dataset_record,activities,KOR-A013,,,,,,,,
+KOR,announced_by,head_of_government,dataset_record,milestones,KOR-M04,,,,,,,,
+FRA,network_member,true,source,,,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes,,"Australia, Canada, the European Commission, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States",en,,not_applicable,government,full_source
+FRA,five_eyes,false,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+FRA,legal_basis_type,executive_instrument,dataset_record,milestones,FRA-M02,,,,,,,,
+FRA,statutory_powers_over_developers,false,not_found,,,,,,,,,,
+FRA,parent_powers_over_developers,not_found,not_found,,,,,,,,,,
+FRA,build_type,coordinator_of_existing_bodies,dataset_record,passages,FR-01-P004,,,,,,,,
+FRA,araujo_2024_class,potentially_new_trend,source,,,https://arxiv.org/abs/2410.09219,"Table 1, row France (AI Evaluation Center)",Potentially new trend,en,,not_applicable,secondary,full_source
+FRA,parent_body,General Secretariat for Defence and National Security,dataset_record,passages,FR-01-P002,,,,,,,,
+FRA,parent_body,Directorate-General for Enterprise,dataset_record,passages,FR-01-P002,,,,,,,,
+FRA,announced_by,minister_or_agency,dataset_record,milestones,FRA-M01,,,,,,,,
+AUS,network_member,true,source,,,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes,,"Australia, Canada, the European Commission, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States",en,,not_applicable,government,full_source
+AUS,five_eyes,true,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+AUS,legal_basis_type,policy_document,dataset_record,passages,AU-02-P002,,,,,,,,
+AUS,statutory_powers_over_developers,false,not_found,,,,,,,,,,
+AUS,parent_powers_over_developers,not_found,not_found,,,,,,,,,,
+AUS,build_type,new_dedicated_unit,dataset_record,milestones,AUS-M01,,,,,,,,
+AUS,araujo_2024_class,not_classified,not_found,,,,,,,,,,
+AUS,parent_body,"Department of Industry, Science and Resources",source,,,https://industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence/ai-safety-institute,,"It is part of the Department of Industry, Science and Resources.",en,,not_applicable,government,full_source
+AUS,announced_by,minister_or_agency,dataset_record,milestones,AUS-M01,,,,,,,,
+DEU,network_member,false,not_found,,,,,,,,,,
+DEU,five_eyes,false,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+DEU,legal_basis_type,executive_instrument,dataset_record,milestones,DEU-M02,,,,,,,,
+DEU,statutory_powers_over_developers,false,not_found,,,,,,,,,,
+DEU,parent_powers_over_developers,yes,source,,,https://www.gesetze-im-internet.de/ki-mig/BJNR0DF0B0026.html,§ 2(1) KI-MIG,Die Bundesnetzagentur ist die für die Einhaltung der Verordnung (EU) 2024/1689 zuständige Marktüberwachungsbehörde,de,The Federal Network Agency is the market surveillance authority responsible for compliance with Regulation (EU) 2024/1689,machine,government,full_source
+DEU,build_type,coordinator_of_existing_bodies,dataset_record,passages,DE-02-P003,,,,,,,,
+DEU,araujo_2024_class,not_classified,not_found,,,,,,,,,,
+DEU,parent_body,Federal Office for Information Security,dataset_record,passages,DE-02-P003,,,,,,,,
+DEU,parent_body,Federal Network Agency,dataset_record,passages,DE-02-P003,,,,,,,,
+DEU,announced_by,collective_executive,dataset_record,milestones,DEU-M01,,,,,,,,
+KEN,network_member,true,source,,,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes,,"Australia, Canada, the European Commission, France, Japan, Kenya, the Republic of Korea, Singapore, the United Kingdom, and the United States",en,,not_applicable,government,full_source
+KEN,five_eyes,false,source,,,https://en.wikipedia.org/wiki/FVEY,,"The Five Eyes (FVEY) is an Anglosphere intelligence alliance comprising Australia, Canada, New Zealand, the United Kingdom, and the United States.",en,,not_applicable,secondary,full_source
+KEN,legal_basis_type,not_applicable,not_applicable,,,,,,,,,,
+KEN,statutory_powers_over_developers,false,not_found,,,,,,,,,,
+KEN,parent_powers_over_developers,not_applicable,not_applicable,,,,,,,,,,
+KEN,build_type,network_seat_only,dataset_record,passages,KE-02-P001,,,,,,,,
+KEN,araujo_2024_class,not_classified,not_found,,,,,,,,,,
+KEN,parent_body,Special Envoy for Technology,dataset_record,passages,KE-02-P001,,,,,,,,
+KEN,announced_by,not_applicable,not_applicable,,,,,,,,,,

@@ -1,0 +1,1620 @@
+record_type,record_id,list_type,value
+unit,GBR,parent_body,Office for the Prime Minister and the Cabinet
+unit,USA,parent_body,National Institute of Standards and Technology
+unit,EU,parent_body,European Commission
+unit,JPN,parent_body,Information-technology Promotion Agency
+unit,SGP,parent_body,Nanyang Technological University
+unit,CAN,parent_body,"Innovation, Science and Economic Development Canada"
+unit,KOR,parent_body,Electronics and Telecommunications Research Institute
+unit,FRA,parent_body,General Secretariat for Defence and National Security
+unit,FRA,parent_body,Directorate-General for Enterprise
+unit,AUS,parent_body,"Department of Industry, Science and Resources"
+unit,DEU,parent_body,Federal Office for Information Security
+unit,DEU,parent_body,Federal Network Agency
+unit,KEN,parent_body,Special Envoy for Technology
+document,AU-01,issuer,"Department of Industry, Science and Resources"
+document,AU-02,issuer,"Department of Industry, Science and Resources"
+document,AU-03,issuer,"Department of Industry, Science and Resources"
+document,CA-01,issuer,Department of Finance Canada
+document,CA-02,issuer,"Innovation, Science and Economic Development Canada"
+document,CA-03,issuer,"Innovation, Science and Economic Development Canada"
+document,CA-04,issuer,"Innovation, Science and Economic Development Canada"
+document,EU-01,issuer,European Commission
+document,EU-02,issuer,European Parliament
+document,EU-02,issuer,Council of the European Union
+document,FR-01,issuer,Directorate-General for Enterprise
+document,FR-02,issuer,Directorate-General for Enterprise
+document,JP-01,issuer,"Ministry of Economy, Trade and Industry"
+document,JP-01,issuer,Cabinet Office of Japan
+document,JP-01,issuer,Information-technology Promotion Agency
+document,JP-02,issuer,Cabinet Office of Japan
+document,JP-03,issuer,"Ministry of Economy, Trade and Industry"
+document,JP-03,issuer,Cabinet Office of Japan
+document,JP-03,issuer,Information-technology Promotion Agency
+document,KE-01,issuer,State Department for ICT and the Digital Economy
+document,KE-02,issuer,Kenya News Agency
+document,KE-03,issuer,"Ministry of Information, Communications and the Digital Economy"
+document,KR-01,issuer,Ministry of Science and ICT
+document,KR-02,issuer,National Assembly of the Republic of Korea
+document,KR-03,issuer,Korea AI Safety Institute
+document,KR-04,issuer,Korea AI Safety Institute
+document,SG-01,issuer,Infocomm Media Development Authority
+document,SG-02,issuer,Nanyang Technological University
+document,SG-03,issuer,Digital Trust Centre
+document,SG-04,issuer,Singapore AI Safety Institute
+document,SG-05,issuer,Singapore AI Safety Institute
+document,UK-01,issuer,"Department for Science, Innovation and Technology"
+document,UK-02,issuer,"Department for Science, Innovation and Technology"
+document,US-01,issuer,President of the United States
+document,US-02,issuer,US Department of Commerce
+document,US-03,issuer,US Department of Commerce
+document,US-04,issuer,President of the United States
+document,US-05,issuer,US Department of Commerce
+document,DE-01,issuer,Federal Government Press and Information Office
+document,DE-02,issuer,Federal Ministry for Digital Transformation and Government Modernisation
+activity,GBR-A001,actor_named,UK AI Safety Institute
+activity,GBR-A002,actor_named,UK AI Safety Institute
+activity,GBR-A003,actor_named,UK AI Safety Institute
+activity,GBR-A004,actor_named,UK AI Safety Institute
+activity,GBR-A005,actor_named,UK AI Safety Institute
+activity,GBR-A006,actor_named,UK AI Safety Institute
+activity,GBR-A007,actor_named,UK AI Safety Institute
+activity,GBR-A008,actor_named,UK AI Safety Institute
+activity,GBR-A009,actor_named,UK AI Safety Institute
+activity,GBR-A010,actor_named,UK AI Safety Institute
+activity,GBR-A011,actor_named,UK AI Safety Institute
+activity,GBR-A012,actor_named,UK AI Safety Institute
+activity,GBR-A013,actor_named,UK AI Security Institute
+activity,GBR-A014,actor_named,UK AI Safety Institute
+activity,GBR-A015,actor_named,UK AI Safety Institute
+activity,GBR-A016,actor_named,UK AI Security Institute
+activity,GBR-A017,actor_named,UK AI Security Institute
+activity,GBR-A018,actor_named,UK AI Security Institute
+activity,GBR-A019,actor_named,UK AI Security Institute
+activity,GBR-A020,actor_named,UK AI Security Institute
+activity,GBR-A021,actor_named,UK AI Security Institute
+activity,GBR-A022,actor_named,UK AI Security Institute
+activity,GBR-A023,actor_named,UK AI Security Institute
+activity,GBR-A024,actor_named,UK AI Security Institute
+activity,GBR-A025,actor_named,UK AI Security Institute
+activity,GBR-A026,actor_named,UK AI Security Institute
+activity,GBR-A027,actor_named,UK AI Security Institute
+activity,GBR-A028,actor_named,UK AI Security Institute
+activity,GBR-A029,actor_named,UK AI Security Institute
+activity,GBR-A030,actor_named,UK AI Security Institute
+activity,GBR-A031,actor_named,UK AI Security Institute
+activity,GBR-A032,actor_named,UK AI Security Institute
+activity,GBR-A033,actor_named,UK AI Security Institute
+activity,GBR-A034,actor_named,UK AI Security Institute
+activity,GBR-A035,actor_named,UK AI Security Institute
+activity,GBR-A036,actor_named,UK AI Security Institute
+activity,GBR-A037,actor_named,UK AI Security Institute
+activity,GBR-A038,actor_named,UK AI Security Institute
+activity,GBR-A039,actor_named,UK AI Security Institute
+activity,GBR-A040,actor_named,UK AI Security Institute
+activity,GBR-A041,actor_named,UK AI Security Institute
+activity,GBR-A042,actor_named,UK AI Security Institute
+activity,GBR-A043,actor_named,UK AI Security Institute
+activity,GBR-A044,actor_named,UK AI Security Institute
+activity,GBR-A045,actor_named,UK AI Security Institute
+activity,GBR-A046,actor_named,UK AI Security Institute
+activity,GBR-A047,actor_named,UK AI Security Institute
+activity,GBR-A048,actor_named,UK AI Security Institute
+activity,GBR-A049,actor_named,UK AI Security Institute
+activity,GBR-A050,actor_named,UK AI Security Institute
+activity,GBR-A051,actor_named,UK AI Security Institute
+activity,GBR-A052,actor_named,UK AI Security Institute
+activity,GBR-A053,actor_named,UK AI Security Institute
+activity,GBR-A054,actor_named,UK AI Security Institute
+activity,GBR-A055,actor_named,UK AI Security Institute
+activity,GBR-A056,actor_named,UK AI Security Institute
+activity,GBR-A057,actor_named,UK AI Security Institute
+activity,GBR-A058,actor_named,UK AI Security Institute
+activity,GBR-A059,actor_named,UK AI Security Institute
+activity,GBR-A060,actor_named,UK AI Security Institute
+activity,GBR-A061,actor_named,UK AI Security Institute
+activity,GBR-A062,actor_named,UK AI Security Institute
+activity,GBR-A063,actor_named,UK AI Security Institute
+activity,GBR-A064,actor_named,UK AI Security Institute
+activity,GBR-A065,actor_named,UK AI Security Institute
+activity,GBR-A066,actor_named,UK AI Security Institute
+activity,GBR-A067,actor_named,UK AI Security Institute
+activity,GBR-A068,actor_named,UK AI Security Institute
+activity,GBR-A069,actor_named,UK AI Security Institute
+activity,GBR-A070,actor_named,UK AI Security Institute
+activity,GBR-A071,actor_named,UK AI Security Institute
+activity,GBR-A072,actor_named,UK AI Security Institute
+activity,GBR-A073,actor_named,UK AI Security Institute
+activity,GBR-A074,actor_named,UK AI Security Institute
+activity,GBR-A075,actor_named,UK AI Security Institute
+activity,GBR-A076,actor_named,UK AI Security Institute
+activity,GBR-A077,actor_named,UK AI Security Institute
+activity,GBR-A078,actor_named,UK AI Security Institute
+activity,GBR-A079,actor_named,UK AI Security Institute
+activity,USA-A001,actor_named,U.S. AI Safety Institute
+activity,USA-A002,actor_named,U.S. AI Safety Institute
+activity,USA-A003,actor_named,U.S. AI Safety Institute
+activity,USA-A004,actor_named,U.S. AI Safety Institute
+activity,USA-A005,actor_named,U.S. AI Safety Institute
+activity,USA-A006,actor_named,U.S. AI Safety Institute
+activity,USA-A007,actor_named,U.S. AI Safety Institute
+activity,USA-A008,actor_named,U.S. AI Safety Institute
+activity,USA-A009,actor_named,U.S. AI Safety Institute
+activity,USA-A010,actor_named,U.S. AI Safety Institute
+activity,USA-A011,actor_named,U.S. AI Safety Institute
+activity,USA-A012,actor_named,U.S. AI Safety Institute
+activity,USA-A013,actor_named,U.S. AI Safety Institute
+activity,USA-A014,actor_named,U.S. AI Safety Institute
+activity,USA-A015,actor_named,U.S. AI Safety Institute
+activity,USA-A016,actor_named,Center for AI Standards and Innovation
+activity,USA-A017,actor_named,Center for AI Standards and Innovation
+activity,USA-A018,actor_named,Center for AI Standards and Innovation
+activity,USA-A019,actor_named,Center for AI Standards and Innovation
+activity,USA-A020,actor_named,Center for AI Standards and Innovation
+activity,USA-A021,actor_named,Center for AI Standards and Innovation
+activity,USA-A022,actor_named,Center for AI Standards and Innovation
+activity,USA-A023,actor_named,Center for AI Standards and Innovation
+activity,USA-A024,actor_named,Center for AI Standards and Innovation
+activity,USA-A025,actor_named,Center for AI Standards and Innovation
+activity,USA-A026,actor_named,Center for AI Standards and Innovation
+activity,USA-A027,actor_named,Center for AI Standards and Innovation
+activity,USA-A028,actor_named,Center for AI Standards and Innovation
+activity,USA-A029,actor_named,Center for AI Standards and Innovation
+activity,USA-A030,actor_named,Center for AI Standards and Innovation
+activity,USA-A031,actor_named,Center for AI Standards and Innovation
+activity,USA-A032,actor_named,Center for AI Standards and Innovation
+activity,USA-A033,actor_named,Center for AI Standards and Innovation
+activity,USA-A034,actor_named,Center for AI Standards and Innovation
+activity,USA-A035,actor_named,Center for AI Standards and Innovation
+activity,USA-A036,actor_named,Center for AI Standards and Innovation
+activity,USA-A037,actor_named,Center for AI Standards and Innovation
+activity,USA-A038,actor_named,Center for AI Standards and Innovation
+activity,USA-A039,actor_named,Center for AI Standards and Innovation
+activity,USA-A040,actor_named,Center for AI Standards and Innovation
+activity,USA-A041,actor_named,Center for AI Standards and Innovation
+activity,USA-A042,actor_named,Center for AI Standards and Innovation
+activity,USA-A043,actor_named,Center for AI Standards and Innovation
+activity,USA-A044,actor_named,Center for Advancing Innovation and Standards for Super Intelligence
+activity,EU-A001,actor_named,European AI Office
+activity,EU-A002,actor_named,European AI Office
+activity,EU-A003,actor_named,European AI Office
+activity,EU-A004,actor_named,European AI Office
+activity,EU-A005,actor_named,European AI Office
+activity,EU-A006,actor_named,European AI Office
+activity,EU-A007,actor_named,European AI Office
+activity,EU-A008,actor_named,European AI Office
+activity,EU-A009,actor_named,European AI Office
+activity,EU-A010,actor_named,European AI Office
+activity,EU-A011,actor_named,European AI Office
+activity,EU-A012,actor_named,European AI Office
+activity,EU-A013,actor_named,European AI Office
+activity,EU-A014,actor_named,European AI Office
+activity,EU-A015,actor_named,European AI Office
+activity,EU-A016,actor_named,European AI Office
+activity,EU-A017,actor_named,European AI Office
+activity,EU-A018,actor_named,European AI Office
+activity,EU-A019,actor_named,European AI Office
+activity,EU-A020,actor_named,European AI Office
+activity,EU-A021,actor_named,European AI Office
+activity,EU-A022,actor_named,European AI Office
+activity,EU-A023,actor_named,European AI Office
+activity,JPN-A001,actor_named,Japan AI Safety Institute
+activity,JPN-A002,actor_named,Japan AI Safety Institute
+activity,JPN-A003,actor_named,Japan AI Safety Institute
+activity,JPN-A004,actor_named,Japan AI Safety Institute
+activity,JPN-A005,actor_named,Japan AI Safety Institute
+activity,JPN-A006,actor_named,Japan AI Safety Institute
+activity,JPN-A007,actor_named,Japan AI Safety Institute
+activity,JPN-A008,actor_named,Japan AI Safety Institute
+activity,JPN-A009,actor_named,Japan AI Safety Institute
+activity,JPN-A010,actor_named,Japan AI Safety Institute
+activity,JPN-A011,actor_named,Japan AI Safety Institute
+activity,JPN-A012,actor_named,Japan AI Safety Institute
+activity,JPN-A013,actor_named,Japan AI Safety Institute
+activity,JPN-A014,actor_named,Japan AI Safety Institute
+activity,JPN-A015,actor_named,Japan AI Safety Institute
+activity,JPN-A016,actor_named,Japan AI Safety Institute
+activity,JPN-A017,actor_named,Japan AI Safety Institute
+activity,JPN-A018,actor_named,Japan AI Safety Institute
+activity,JPN-A019,actor_named,Japan AI Safety Institute
+activity,JPN-A020,actor_named,Japan AI Safety Institute
+activity,JPN-A021,actor_named,Japan AI Safety Institute
+activity,JPN-A022,actor_named,Japan AI Safety Institute
+activity,JPN-A023,actor_named,Japan AI Safety Institute
+activity,JPN-A024,actor_named,Japan AI Safety Institute
+activity,JPN-A025,actor_named,Japan AI Safety Institute
+activity,SGP-A001,actor_named,Singapore AI Safety Institute
+activity,SGP-A002,actor_named,Singapore AI Safety Institute
+activity,SGP-A003,actor_named,Singapore AI Safety Institute
+activity,SGP-A004,actor_named,Singapore AI Safety Institute
+activity,SGP-A005,actor_named,Singapore AI Safety Institute
+activity,SGP-A006,actor_named,Singapore AI Safety Institute
+activity,SGP-A007,actor_named,Singapore AI Safety Institute
+activity,SGP-A008,actor_named,Singapore AI Safety Institute
+activity,SGP-A009,actor_named,Singapore AI Safety Institute
+activity,SGP-A010,actor_named,Singapore AI Safety Institute
+activity,SGP-A011,actor_named,Singapore AI Safety Institute
+activity,SGP-A012,actor_named,Singapore AI Safety Institute
+activity,SGP-A013,actor_named,Singapore AI Safety Institute
+activity,SGP-A014,actor_named,Singapore AI Safety Institute
+activity,SGP-A015,actor_named,Singapore AI Safety Institute
+activity,SGP-A016,actor_named,Singapore AI Safety Institute
+activity,SGP-A017,actor_named,Singapore AI Safety Institute
+activity,SGP-A018,actor_named,Singapore AI Safety Institute
+activity,SGP-A019,actor_named,Singapore AI Safety Institute
+activity,SGP-A020,actor_named,Singapore AI Safety Institute
+activity,SGP-A021,actor_named,Singapore AI Safety Institute
+activity,SGP-A022,actor_named,Singapore AI Safety Institute
+activity,SGP-A023,actor_named,Singapore AI Safety Institute
+activity,SGP-A024,actor_named,Singapore AI Safety Institute
+activity,SGP-A025,actor_named,Singapore AI Safety Institute
+activity,SGP-A026,actor_named,Singapore AI Safety Institute
+activity,CAN-A001,actor_named,Canadian AI Safety Institute
+activity,CAN-A002,actor_named,Canadian AI Safety Institute
+activity,CAN-A003,actor_named,Canadian AI Safety Institute
+activity,CAN-A004,actor_named,Canadian AI Safety Institute
+activity,CAN-A005,actor_named,Canadian AI Safety Institute
+activity,CAN-A006,actor_named,Canadian AI Safety Institute
+activity,CAN-A007,actor_named,Canadian AI Safety Institute
+activity,CAN-A008,actor_named,Canadian AI Safety Institute
+activity,CAN-A009,actor_named,Canadian AI Safety Institute
+activity,CAN-A010,actor_named,Canadian AI Safety Institute
+activity,CAN-A011,actor_named,Canadian AI Safety Institute
+activity,CAN-A012,actor_named,Canadian AI Safety Institute
+activity,CAN-A013,actor_named,Canadian AI Safety Institute
+activity,CAN-A014,actor_named,Canadian AI Safety Institute
+activity,CAN-A015,actor_named,Canadian AI Safety Institute
+activity,CAN-A016,actor_named,Canadian AI Safety Institute
+activity,CAN-A017,actor_named,Canadian AI Safety Institute
+activity,CAN-A018,actor_named,Canadian AI Safety Institute
+activity,KOR-A001,actor_named,Korea AI Safety Institute
+activity,KOR-A002,actor_named,Korea AI Safety Institute
+activity,KOR-A003,actor_named,Korea AI Safety Institute
+activity,KOR-A004,actor_named,Korea AI Safety Institute
+activity,KOR-A005,actor_named,Korea AI Safety Institute
+activity,KOR-A006,actor_named,Korea AI Safety Institute
+activity,KOR-A007,actor_named,Korea AI Safety Institute
+activity,KOR-A008,actor_named,Korea AI Safety Institute
+activity,KOR-A009,actor_named,Korea AI Safety Institute
+activity,KOR-A010,actor_named,Korea AI Safety Institute
+activity,KOR-A011,actor_named,Korea AI Safety Institute
+activity,KOR-A012,actor_named,Korea AI Safety Institute
+activity,KOR-A013,actor_named,Korea AI Safety Institute
+activity,KOR-A014,actor_named,Korea AI Safety Institute
+activity,KOR-A015,actor_named,Korea AI Safety Institute
+activity,KOR-A016,actor_named,Korea AI Safety Institute
+activity,KOR-A017,actor_named,Korea AI Safety Institute
+activity,KOR-A018,actor_named,Korea AI Safety Institute
+activity,KOR-A019,actor_named,Korea AI Safety Institute
+activity,KOR-A020,actor_named,Korea AI Safety Institute
+activity,KOR-A021,actor_named,Korea AI Safety Institute
+activity,KOR-A022,actor_named,Korea AI Safety Institute
+activity,KOR-A023,actor_named,Korea AI Safety Institute
+activity,KOR-A024,actor_named,Korea AI Safety Institute
+activity,KOR-A025,actor_named,Korea AI Safety Institute
+activity,KOR-A026,actor_named,Korea AI Safety Institute
+activity,KOR-A027,actor_named,Korea AI Safety Institute
+activity,KOR-A028,actor_named,Korea AI Safety Institute
+activity,KOR-A029,actor_named,Korea AI Safety Institute
+activity,KOR-A030,actor_named,Korea AI Safety Institute
+activity,KOR-A031,actor_named,Korea AI Safety Institute
+activity,KOR-A032,actor_named,Korea AI Safety Institute
+activity,KOR-A033,actor_named,Korea AI Safety Institute
+activity,KOR-A034,actor_named,Korea AI Safety Institute
+activity,KOR-A035,actor_named,Korea AI Safety Institute
+activity,FRA-A001,actor_named,INESIA
+activity,FRA-A002,actor_named,French National Cybersecurity Agency
+activity,FRA-A003,actor_named,INESIA
+activity,FRA-A004,actor_named,French National Cybersecurity Agency
+activity,FRA-A004,actor_named,Digital Regulation Expertise Center
+activity,FRA-A005,actor_named,INESIA
+activity,FRA-A006,actor_named,INESIA
+activity,FRA-A007,actor_named,INESIA
+activity,FRA-A008,actor_named,INESIA
+activity,FRA-A009,actor_named,INESIA
+activity,FRA-A010,actor_named,Digital Regulation Expertise Center
+activity,FRA-A011,actor_named,INESIA
+activity,AUS-A001,actor_named,"Department of Industry, Science and Resources"
+activity,AUS-A002,actor_named,"Department of Industry, Science and Resources"
+activity,AUS-A003,actor_named,Australian AI Safety Institute
+activity,AUS-A004,actor_named,Australian AI Safety Institute
+activity,AUS-A005,actor_named,Australian AI Safety Institute
+activity,AUS-A006,actor_named,Australian AI Safety Institute
+activity,AUS-A007,actor_named,Australian AI Safety Institute
+activity,AUS-A008,actor_named,Australian AI Safety Institute
+activity,AUS-A009,actor_named,Australian AI Safety Institute
+activity,AUS-A010,actor_named,Australian AI Safety Institute
+activity,AUS-A011,actor_named,Australian AI Safety Institute
+activity,AUS-A012,actor_named,Australian AI Safety Institute
+activity,AUS-A013,actor_named,Australian AI Safety Institute
+activity,AUS-A014,actor_named,Australian AI Safety Institute
+activity,DEU-A001,actor_named,Federal Office for Information Security
+activity,DEU-A002,actor_named,Federal Office for Information Security
+activity,DEU-A003,actor_named,Federal Government of Germany
+activity,DEU-A004,actor_named,Federal Government of Germany
+activity,DEU-A005,actor_named,Federal Office for Information Security
+activity,DEU-A006,actor_named,AISI Germany
+activity,DEU-A007,actor_named,Federal Office for Information Security
+activity,DEU-A008,actor_named,Federal Office for Information Security
+activity,DEU-A009,actor_named,Federal Office for Information Security
+activity,KEN-A001,actor_named,Government of Kenya
+activity,KEN-A002,actor_named,Government of Kenya
+activity,KEN-A003,actor_named,Government of Kenya
+activity,KEN-A004,actor_named,Government of Kenya
+activity,KEN-A005,actor_named,Government of Kenya
+activity,KEN-A006,actor_named,Government of Kenya
+activity,GBR-A001,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A001,publisher,UK AI Safety Institute
+activity,GBR-A002,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A002,publisher,UK AI Safety Institute
+activity,GBR-A003,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A003,publisher,UK AI Safety Institute
+activity,GBR-A004,publisher,UK AI Safety Institute
+activity,GBR-A005,publisher,UK AI Safety Institute
+activity,GBR-A006,publisher,UK AI Safety Institute
+activity,GBR-A007,publisher,Anthropic
+activity,GBR-A008,publisher,UK AI Safety Institute
+activity,GBR-A008,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A009,publisher,National Institute of Standards and Technology
+activity,GBR-A009,publisher,U.S. AI Safety Institute
+activity,GBR-A010,publisher,Ministry of Digital Development and Information
+activity,GBR-A011,publisher,UK AI Safety Institute
+activity,GBR-A012,publisher,UK AI Safety Institute
+activity,GBR-A013,publisher,Anthropic
+activity,GBR-A014,publisher,UK AI Safety Institute
+activity,GBR-A015,publisher,Singapore AI Safety Institute
+activity,GBR-A016,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A017,publisher,UK AI Security Institute
+activity,GBR-A018,publisher,OpenAI
+activity,GBR-A019,publisher,UK AI Security Institute
+activity,GBR-A020,publisher,UK AI Security Institute
+activity,GBR-A021,publisher,Anthropic
+activity,GBR-A022,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A023,publisher,OpenAI
+activity,GBR-A024,publisher,UK AI Security Institute
+activity,GBR-A025,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A026,publisher,UK AI Security Institute
+activity,GBR-A026,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A027,publisher,OpenAI
+activity,GBR-A028,publisher,Anthropic
+activity,GBR-A029,publisher,UK Government
+activity,GBR-A030,publisher,Anthropic
+activity,GBR-A031,publisher,Google
+activity,GBR-A032,publisher,UK AI Security Institute
+activity,GBR-A033,publisher,UK AI Security Institute
+activity,GBR-A034,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A034,publisher,UK AI Security Institute
+activity,GBR-A035,publisher,UK AI Security Institute
+activity,GBR-A036,publisher,UK AI Security Institute
+activity,GBR-A037,publisher,UK AI Security Institute
+activity,GBR-A038,publisher,Anthropic
+activity,GBR-A039,publisher,OpenAI
+activity,GBR-A040,publisher,UK AI Security Institute
+activity,GBR-A041,publisher,UK AI Security Institute
+activity,GBR-A042,publisher,UK AI Security Institute
+activity,GBR-A042,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A043,publisher,UK AI Security Institute
+activity,GBR-A044,publisher,UK AI Security Institute
+activity,GBR-A045,publisher,UK AI Security Institute
+activity,GBR-A046,publisher,UK AI Security Institute
+activity,GBR-A047,publisher,UK AI Security Institute
+activity,GBR-A048,publisher,UK AI Security Institute
+activity,GBR-A049,publisher,Anthropic
+activity,GBR-A050,publisher,OpenAI
+activity,GBR-A051,publisher,UK AI Security Institute
+activity,GBR-A052,publisher,UK AI Security Institute
+activity,GBR-A053,publisher,UK AI Security Institute
+activity,GBR-A054,publisher,UK AI Security Institute
+activity,GBR-A055,publisher,UK AI Security Institute
+activity,GBR-A055,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A056,publisher,Anthropic
+activity,GBR-A057,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A058,publisher,Anthropic
+activity,GBR-A059,publisher,Anthropic
+activity,GBR-A060,publisher,Anthropic
+activity,GBR-A061,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A062,publisher,OpenAI
+activity,GBR-A063,publisher,OpenAI
+activity,GBR-A064,publisher,OpenAI
+activity,GBR-A065,publisher,UK AI Security Institute
+activity,GBR-A066,publisher,UK AI Security Institute
+activity,GBR-A067,publisher,UK AI Security Institute
+activity,GBR-A068,publisher,UK AI Security Institute
+activity,GBR-A069,publisher,UK AI Security Institute
+activity,GBR-A070,publisher,Anthropic
+activity,GBR-A071,publisher,Anthropic
+activity,GBR-A072,publisher,UK AI Security Institute
+activity,GBR-A073,publisher,OpenAI
+activity,GBR-A074,publisher,UK AI Security Institute
+activity,GBR-A075,publisher,UK Cabinet Office
+activity,GBR-A075,publisher,UK AI Security Institute
+activity,GBR-A075,publisher,National Cyber Security Centre
+activity,GBR-A075,publisher,"Department for Culture, Media and Sport"
+activity,GBR-A076,publisher,UK AI Security Institute
+activity,GBR-A077,publisher,UK Government
+activity,GBR-A078,publisher,UK AI Security Institute
+activity,GBR-A079,publisher,UK AI Security Institute
+activity,USA-A001,publisher,"Department for Science, Innovation and Technology"
+activity,USA-A002,publisher,National Institute of Standards and Technology
+activity,USA-A003,publisher,National Institute of Standards and Technology
+activity,USA-A004,publisher,National Institute of Standards and Technology
+activity,USA-A005,publisher,National Institute of Standards and Technology
+activity,USA-A006,publisher,National Institute of Standards and Technology
+activity,USA-A007,publisher,National Institute of Standards and Technology
+activity,USA-A008,publisher,National Institute of Standards and Technology
+activity,USA-A009,publisher,National Institute of Standards and Technology
+activity,USA-A010,publisher,National Institute of Standards and Technology
+activity,USA-A011,publisher,National Institute of Standards and Technology
+activity,USA-A012,publisher,National Institute of Standards and Technology
+activity,USA-A013,publisher,Anthropic
+activity,USA-A014,publisher,OpenAI
+activity,USA-A015,publisher,Anthropic
+activity,USA-A016,publisher,OpenAI
+activity,USA-A017,publisher,OpenAI
+activity,USA-A018,publisher,OpenAI
+activity,USA-A019,publisher,National Institute of Standards and Technology
+activity,USA-A020,publisher,OpenAI
+activity,USA-A021,publisher,Anthropic
+activity,USA-A022,publisher,National Institute of Standards and Technology
+activity,USA-A023,publisher,Anthropic
+activity,USA-A024,publisher,National Institute of Standards and Technology
+activity,USA-A025,publisher,National Institute of Standards and Technology
+activity,USA-A026,publisher,National Institute of Standards and Technology
+activity,USA-A027,publisher,National Institute of Standards and Technology
+activity,USA-A028,publisher,National Institute of Standards and Technology
+activity,USA-A029,publisher,Anthropic
+activity,USA-A030,publisher,OpenAI
+activity,USA-A031,publisher,National Institute of Standards and Technology
+activity,USA-A032,publisher,National Institute of Standards and Technology
+activity,USA-A033,publisher,National Institute of Standards and Technology
+activity,USA-A034,publisher,National Institute of Standards and Technology
+activity,USA-A035,publisher,National Institute of Standards and Technology
+activity,USA-A036,publisher,National Institute of Standards and Technology
+activity,USA-A037,publisher,OpenAI
+activity,USA-A038,publisher,National Institute of Standards and Technology
+activity,USA-A039,publisher,National Institute of Standards and Technology
+activity,USA-A040,publisher,National Institute of Standards and Technology
+activity,USA-A041,publisher,National Institute of Standards and Technology
+activity,USA-A042,publisher,National Institute of Standards and Technology
+activity,USA-A043,publisher,Anthropic
+activity,USA-A044,publisher,National Institute of Standards and Technology
+activity,EU-A001,publisher,European Commission
+activity,EU-A002,publisher,European Commission
+activity,EU-A003,publisher,European Commission
+activity,EU-A004,publisher,European Commission
+activity,EU-A005,publisher,European Commission
+activity,EU-A006,publisher,European Commission
+activity,EU-A007,publisher,European Commission
+activity,EU-A008,publisher,European Commission
+activity,EU-A009,publisher,Singapore AI Safety Institute
+activity,EU-A010,publisher,European Commission
+activity,EU-A011,publisher,UK AI Security Institute
+activity,EU-A012,publisher,European Commission
+activity,EU-A013,publisher,European Commission
+activity,EU-A014,publisher,European Commission
+activity,EU-A015,publisher,European Commission
+activity,EU-A016,publisher,European Commission
+activity,EU-A017,publisher,European Commission
+activity,EU-A018,publisher,European Commission
+activity,EU-A019,publisher,"International Network for Advanced AI Measurement, Evaluation and Science"
+activity,EU-A020,publisher,European Commission
+activity,EU-A021,publisher,Matheson LLP
+activity,EU-A022,publisher,European Commission
+activity,EU-A023,publisher,European Commission
+activity,JPN-A001,publisher,Japan AI Safety Institute
+activity,JPN-A002,publisher,Japan AI Safety Institute
+activity,JPN-A003,publisher,Japan AI Safety Institute
+activity,JPN-A004,publisher,Japan AI Safety Institute
+activity,JPN-A005,publisher,Japan AI Safety Institute
+activity,JPN-A006,publisher,Japan AI Safety Institute
+activity,JPN-A007,publisher,Japan AI Safety Institute
+activity,JPN-A008,publisher,International Network of AI Safety Institutes
+activity,JPN-A009,publisher,Japan AI Safety Institute
+activity,JPN-A010,publisher,UK AI Security Institute
+activity,JPN-A011,publisher,Japan AI Safety Institute
+activity,JPN-A012,publisher,German Aerospace Center
+activity,JPN-A013,publisher,Anthropic
+activity,JPN-A014,publisher,Japan AI Safety Institute
+activity,JPN-A015,publisher,Japan AI Safety Institute
+activity,JPN-A016,publisher,Japan AI Safety Institute
+activity,JPN-A017,publisher,Japan AI Safety Institute
+activity,JPN-A018,publisher,National Diet Library
+activity,JPN-A019,publisher,National Diet Library
+activity,JPN-A020,publisher,Japan AI Safety Institute
+activity,JPN-A021,publisher,Japan AI Safety Institute
+activity,JPN-A022,publisher,Japan AI Safety Institute
+activity,JPN-A023,publisher,Japan AI Safety Institute
+activity,JPN-A024,publisher,Japan AI Safety Institute
+activity,JPN-A025,publisher,Japan AI Safety Institute
+activity,SGP-A001,publisher,Digital Trust Centre
+activity,SGP-A002,publisher,Ministry of Digital Development and Information
+activity,SGP-A003,publisher,Digital Trust Centre
+activity,SGP-A004,publisher,Singapore AI Safety Institute
+activity,SGP-A005,publisher,Ministry of Digital Development and Information
+activity,SGP-A006,publisher,Singapore AI Safety Institute
+activity,SGP-A007,publisher,Singapore AI Safety Institute
+activity,SGP-A008,publisher,Digital Trust Centre
+activity,SGP-A009,publisher,Singapore AI Safety Institute
+activity,SGP-A010,publisher,Singapore AI Safety Institute
+activity,SGP-A011,publisher,TNGlobal
+activity,SGP-A012,publisher,Infocomm Media Development Authority
+activity,SGP-A013,publisher,Singapore AI Safety Institute
+activity,SGP-A014,publisher,Singapore AI Safety Institute
+activity,SGP-A015,publisher,Singapore AI Safety Institute
+activity,SGP-A016,publisher,Scale AI
+activity,SGP-A017,publisher,Singapore AI Safety Institute
+activity,SGP-A018,publisher,Digital Trust Centre
+activity,SGP-A019,publisher,Singapore AI Safety Institute
+activity,SGP-A020,publisher,Infocomm Media Development Authority
+activity,SGP-A020,publisher,Terra Systems
+activity,SGP-A021,publisher,TNGlobal
+activity,SGP-A022,publisher,Singapore AI Safety Institute
+activity,SGP-A023,publisher,Singapore AI Safety Institute
+activity,SGP-A024,publisher,Singapore AI Safety Institute
+activity,SGP-A025,publisher,Singapore AI Safety Institute
+activity,SGP-A026,publisher,Anthropic
+activity,CAN-A001,publisher,"Innovation, Science and Economic Development Canada"
+activity,CAN-A002,publisher,"Innovation, Science and Economic Development Canada"
+activity,CAN-A003,publisher,International Network of AI Safety Institutes
+activity,CAN-A004,publisher,"Innovation, Science and Economic Development Canada"
+activity,CAN-A005,publisher,CIFAR
+activity,CAN-A006,publisher,"Innovation, Science and Economic Development Canada"
+activity,CAN-A007,publisher,"Innovation, Science and Economic Development Canada"
+activity,CAN-A008,publisher,"Innovation, Science and Economic Development Canada"
+activity,CAN-A009,publisher,UK AI Security Institute
+activity,CAN-A010,publisher,CIFAR
+activity,CAN-A011,publisher,CIFAR
+activity,CAN-A012,publisher,CIFAR
+activity,CAN-A013,publisher,"Innovation, Science and Economic Development Canada"
+activity,CAN-A014,publisher,CP24
+activity,CAN-A014,publisher,The Canadian Press
+activity,CAN-A015,publisher,CIFAR
+activity,CAN-A016,publisher,"Innovation, Science and Economic Development Canada"
+activity,CAN-A016,publisher,Canadian AI Safety Institute
+activity,CAN-A017,publisher,"Innovation, Science and Economic Development Canada"
+activity,CAN-A018,publisher,UK Government
+activity,KOR-A001,publisher,Ministry of Science and ICT
+activity,KOR-A002,publisher,Korea AI Safety Institute
+activity,KOR-A003,publisher,Law Times
+activity,KOR-A004,publisher,Korea AI Safety Institute
+activity,KOR-A005,publisher,Korea AI Safety Institute
+activity,KOR-A006,publisher,Korea AI Safety Institute
+activity,KOR-A007,publisher,Korea AI Safety Institute
+activity,KOR-A008,publisher,Korea AI Safety Institute
+activity,KOR-A009,publisher,Korea AI Safety Institute
+activity,KOR-A010,publisher,Korea AI Safety Institute
+activity,KOR-A011,publisher,Korea AI Safety Institute
+activity,KOR-A012,publisher,The White House
+activity,KOR-A013,publisher,Korea AI Safety Institute
+activity,KOR-A014,publisher,Korea AI Safety Institute
+activity,KOR-A015,publisher,Electronics and Telecommunications Research Institute
+activity,KOR-A016,publisher,Ministry of Science and ICT
+activity,KOR-A017,publisher,Korea AI Safety Institute
+activity,KOR-A018,publisher,Korea AI Safety Institute
+activity,KOR-A019,publisher,Korea AI Safety Institute
+activity,KOR-A020,publisher,Korea AI Safety Institute
+activity,KOR-A021,publisher,Google DeepMind
+activity,KOR-A022,publisher,Korea AI Safety Institute
+activity,KOR-A023,publisher,Korea AI Safety Institute
+activity,KOR-A024,publisher,Korea AI Safety Institute
+activity,KOR-A025,publisher,Korea AI Safety Institute
+activity,KOR-A026,publisher,Anthropic
+activity,KOR-A027,publisher,Korea AI Safety Institute
+activity,KOR-A028,publisher,Youth Assembly News
+activity,KOR-A029,publisher,Korea AI Safety Institute
+activity,KOR-A030,publisher,Korea AI Safety Institute
+activity,KOR-A031,publisher,Korea AI Safety Institute
+activity,KOR-A032,publisher,Kakao
+activity,KOR-A033,publisher,Korea AI Safety Institute
+activity,KOR-A034,publisher,Korea AI Safety Institute
+activity,KOR-A035,publisher,Korea AI Safety Institute
+activity,FRA-A001,publisher,Directorate-General for Enterprise
+activity,FRA-A002,publisher,Canadian Centre for Cyber Security
+activity,FRA-A003,publisher,Digital Regulation Expertise Center
+activity,FRA-A004,publisher,Digital Regulation Expertise Center
+activity,FRA-A005,publisher,JST Center for Research and Development Strategy
+activity,FRA-A006,publisher,UK Government
+activity,FRA-A007,publisher,Digital Regulation Expertise Center
+activity,FRA-A008,publisher,Directorate-General for Enterprise
+activity,FRA-A009,publisher,General Secretariat for Defence and National Security
+activity,FRA-A010,publisher,Digital Regulation Expertise Center
+activity,FRA-A011,publisher,Solutions Numériques
+activity,AUS-A001,publisher,Mirage News
+activity,AUS-A002,publisher,National Institute of Standards and Technology
+activity,AUS-A003,publisher,Prime Minister of Australia
+activity,AUS-A004,publisher,Anthropic
+activity,AUS-A005,publisher,Microsoft
+activity,AUS-A006,publisher,"Department for Science, Innovation and Technology"
+activity,AUS-A006,publisher,UK AI Security Institute
+activity,AUS-A007,publisher,"Department of Industry, Science and Resources"
+activity,AUS-A008,publisher,"Department of Industry, Science and Resources"
+activity,AUS-A009,publisher,Gradient Institute
+activity,AUS-A010,publisher,"Department of Industry, Science and Resources"
+activity,AUS-A011,publisher,"Department of Industry, Science and Resources"
+activity,AUS-A012,publisher,Parliament of Australia
+activity,AUS-A013,publisher,Commonwealth Scientific and Industrial Research Organisation
+activity,AUS-A014,publisher,InnovationAus
+activity,DEU-A001,publisher,Federal Office for Information Security
+activity,DEU-A002,publisher,Federal Office for Information Security
+activity,DEU-A003,publisher,"Department for Science, Innovation and Technology"
+activity,DEU-A004,publisher,Federal Ministry for Digital Transformation and Government Modernisation
+activity,DEU-A005,publisher,Federal Office for Information Security
+activity,DEU-A006,publisher,Federal Ministry for Digital Transformation and Government Modernisation
+activity,DEU-A007,publisher,Federal Office for Information Security
+activity,DEU-A008,publisher,German Bundestag
+activity,DEU-A008,publisher,Federal Government of Germany
+activity,DEU-A009,publisher,German Bundestag
+activity,DEU-A009,publisher,Federal Government of Germany
+activity,KEN-A001,publisher,Kenya News Agency
+activity,KEN-A002,publisher,Singapore AI Safety Institute
+activity,KEN-A003,publisher,UK AI Security Institute
+activity,KEN-A004,publisher,"Department for Science, Innovation and Technology"
+activity,KEN-A004,publisher,UK AI Security Institute
+activity,KEN-A005,publisher,UK AI Security Institute
+activity,KEN-A006,publisher,UK AI Security Institute
+activity,GBR-A001,additional_source_url,https://www.aisi.gov.uk/blog/announcing-the-uk-and-france-ai-research-institutes-collaboration
+activity,GBR-A002,additional_source_url,https://www.gov.uk/government/publications/collaboration-on-the-safety-of-ai-uk-us-memorandum-of-understanding/collaboration-on-the-safety-of-ai-uk-us-memorandum-of-understanding
+activity,GBR-A002,additional_source_url,https://www.aisi.gov.uk/blog/announcing-the-uk-and-us-aisi-partnership
+activity,GBR-A003,additional_source_url,https://www.aisi.gov.uk/blog/open-sourcing-our-testing-framework-inspect
+activity,GBR-A004,additional_source_url,https://www.gov.uk/government/news/safety-of-advanced-ai-under-the-spotlight-in-first-ever-independent-international-scientific-report
+activity,GBR-A005,additional_source_url,https://www.aisi.gov.uk/blog/fourth-progress-report
+activity,GBR-A007,additional_source_url,https://www-cdn.anthropic.com/fed9cc193a14b84131812372d8d5857f8f304c52/Model_Card_Claude_3_Addendum.pdf
+activity,GBR-A008,additional_source_url,https://www.aisi.gov.uk/blog/conference-on-frontier-ai-safety-frameworks
+activity,GBR-A009,additional_source_url,https://www.gov.uk/government/publications/uk-japan-digital-partnership/uk-japan-digital-partnership-joint-statement-january-2025
+activity,GBR-A011,additional_source_url,https://www.nist.gov/system/files/documents/2024/11/19/Upgraded%20Sonnet-Publication-US.pdf
+activity,GBR-A011,additional_source_url,https://www-cdn.anthropic.com/c7822cdc35ad788ec87e14b3a9d45010f1f86c38.pdf
+activity,GBR-A012,additional_source_url,https://cdn.openai.com/o1-system-card-20241205.pdf
+activity,GBR-A015,additional_source_url,https://aisi.go.jp/assets/pdf/International-Network-of-AI-Safety-Institutes-Joint-Testing-Exercise-Improving-Methodologies-for-AI-Model-Evaluations-Across-Global-Languages.pdf
+activity,GBR-A016,additional_source_url,https://www.gov.uk/government/news/tackling-ai-security-risks-to-unleash-growth-and-deliver-plan-for-change
+activity,GBR-A017,additional_source_url,https://www.aisi.gov.uk/blog/our-2025-year-in-review
+activity,GBR-A019,additional_source_url,https://www.aisi.gov.uk/blog/advancing-the-field-of-systemic-ai-safety-grants-open
+activity,GBR-A021,additional_source_url,https://www-cdn.anthropic.com/07b2a3f9902ee19fe39a36ca638e5ae987bc64dd.pdf
+activity,GBR-A023,additional_source_url,https://cdn.openai.com/pdf/839e66fc-602c-48bf-81d3-b21eacc3459d/chatgpt_agent_system_card.pdf
+activity,GBR-A023,additional_source_url,https://www.aisi.gov.uk/blog/how-were-working-with-frontier-ai-developers-to-improve-model-security
+activity,GBR-A025,additional_source_url,https://www.gov.uk/government/publications/memorandum-of-understanding-between-the-uk-and-openai-on-ai-opportunities/memorandum-of-understanding-between-uk-and-openai-on-ai-opportunities
+activity,GBR-A028,additional_source_url,https://www-cdn.anthropic.com/963373e433e489a87a10c823c52a0a013e9172dd.pdf
+activity,GBR-A030,additional_source_url,https://www.aisi.gov.uk/blog/how-were-working-with-frontier-ai-developers-to-improve-model-security
+activity,GBR-A032,additional_source_url,https://assets.anthropic.com/m/64823ba7485345a7/Claude-Opus-4-5-System-Card.pdf
+activity,GBR-A035,additional_source_url,https://www.gov.uk/government/publications/memorandum-of-understanding-between-the-uk-and-google-deepmind-on-ai-opportunities-and-security/memorandum-of-understanding-between-the-uk-and-google-deepmind-on-ai-opportunities-and-security
+activity,GBR-A035,additional_source_url,https://www.gov.uk/government/news/ai-to-accelerate-national-renewal-and-growth-as-google-deepmind-backs-uk-tech-and-science-sectors
+activity,GBR-A037,additional_source_url,https://www.gov.uk/government/news/inaugural-report-pioneered-by-ai-security-institute-gives-clearest-picture-yet-of-capabilities-of-most-advanced-ai
+activity,GBR-A037,additional_source_url,https://questions-statements-api.parliament.uk/api/writtenquestions/questions?uIN=83421&tabledWhenFrom=2025-10-01
+activity,GBR-A042,additional_source_url,https://www.aisi.gov.uk/blog/funding-60-projects-to-advance-ai-alignment-research
+activity,GBR-A048,additional_source_url,https://www.aisi.gov.uk/blog/how-fast-is-autonomous-ai-cyber-capability-advancing
+activity,GBR-A051,additional_source_url,https://anthropic.com/claude-opus-4-7-system-card
+activity,GBR-A052,additional_source_url,https://deploymentsafety.openai.com/gpt-5-5/gpt-5-5.pdf
+activity,GBR-A052,additional_source_url,https://deploymentsafety.openai.com/gpt-5-5/external-evaluations-for-cyber-capabilities---uk-aisi/
+activity,GBR-A055,additional_source_url,https://www.aisi.gov.uk/blog/deepening-our-partnership-with-the-australian-ai-safety-institute
+activity,GBR-A061,additional_source_url,https://www.aisi.gov.uk/blog/uk-germany-joint-statement-on-advanced-ai-safety-and-security
+activity,GBR-A062,additional_source_url,https://deploymentsafety.openai.com/gpt-5-6/gpt-5-6.pdf
+activity,GBR-A063,additional_source_url,https://deploymentsafety.openai.com/gpt-5-6/gpt-5-6.pdf
+activity,GBR-A064,additional_source_url,https://deploymentsafety.openai.com/gpt-5-6/gpt-5-6.pdf
+activity,GBR-A068,additional_source_url,https://www.aisi.gov.uk/blog/international-ai-network-consensus-and-open-questions
+activity,GBR-A073,additional_source_url,https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf
+activity,GBR-A074,additional_source_url,https://deploymentsafety.openai.com/gpt-6-astra/external-evaluations-for-alignment-uk-aisi
+activity,GBR-A074,additional_source_url,https://deploymentsafety.openai.com/gpt-6-astra/gpt-6-astra.pdf
+activity,USA-A005,additional_source_url,https://www-cdn.anthropic.com/c7822cdc35ad788ec87e14b3a9d45010f1f86c38.pdf
+activity,USA-A005,additional_source_url,https://www.aisi.gov.uk/blog/pre-deployment-evaluation-of-anthropics-upgraded-claude-3-5-sonnet
+activity,USA-A010,additional_source_url,https://cdn.openai.com/o1-system-card-20241205.pdf
+activity,USA-A014,additional_source_url,https://deploymentsafety.openai.com/o3
+activity,USA-A016,additional_source_url,https://www.nist.gov/news-events/news/2025/09/caisi-works-openai-and-anthropic-promote-secure-ai-innovation
+activity,USA-A017,additional_source_url,https://deploymentsafety.openai.com/chatgpt-agent
+activity,USA-A018,additional_source_url,https://content.govdelivery.com/accounts/USNIST/bulletins/415cadf
+activity,USA-A020,additional_source_url,https://deploymentsafety.openai.com/gpt-5
+activity,USA-A021,additional_source_url,https://www.nist.gov/news-events/news/2025/09/caisi-works-openai-and-anthropic-promote-secure-ai-innovation
+activity,USA-A035,additional_source_url,https://anthropic.com/claude-sonnet-5-system-card
+activity,USA-A035,additional_source_url,https://anthropic.com/claude-opus-5-system-card
+activity,USA-A035,additional_source_url,https://www.anthropic.com/claude-haiku-5-5-system-card
+activity,USA-A039,additional_source_url,https://blogs.microsoft.com/on-the-issues/2026/05/05/advancing-ai-evaluation-with-the-center-for-ai-standards-us-and-innovation-and-the-ai-security-institute-uk/
+activity,EU-A001,additional_source_url,https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/24/1827&language=en
+activity,EU-A004,additional_source_url,https://digital-strategy.ec.europa.eu/en/policies/ai-office
+activity,EU-A004,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/ai-pact-marks-one-year-progress-trustworthy-ai-europe
+activity,EU-A005,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/first-workshop-general-purpose-ai-model-providers-code-practice-drafting-process
+activity,EU-A007,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/first-meeting-international-network-ai-safety-institutes
+activity,EU-A007,additional_source_url,https://www.nist.gov/system/files/documents/2024/11/20/Mission%20Statement%20-%20International%20Network%20of%20AISIs.pdf
+activity,EU-A008,additional_source_url,https://ec.europa.eu/commission/presscorner/api/documents?reference=MEX/25/646&language=en
+activity,EU-A010,additional_source_url,https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/25/1787&language=en
+activity,EU-A010,additional_source_url,https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai
+activity,EU-A011,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/ai-office-contributes-third-joint-testing-exercise-international-network-ai-safety-institutes
+activity,EU-A011,additional_source_url,https://arxiv.org/pdf/2601.15679
+activity,EU-A012,additional_source_url,https://digital-strategy.ec.europa.eu/en/library/guidelines-scope-obligations-providers-general-purpose-ai-models-under-ai-act
+activity,EU-A012,additional_source_url,https://digital-strategy.ec.europa.eu/en/policies/guidelines-gpai-providers
+activity,EU-A013,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/commission-presents-template-general-purpose-ai-model-providers-summarise-data-used-train-their
+activity,EU-A013,additional_source_url,https://digital-strategy.ec.europa.eu/en/library/explanatory-notice-and-template-public-summary-training-content-general-purpose-ai-models
+activity,EU-A014,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/eu-rules-general-purpose-ai-models-start-apply-bringing-more-transparency-safety-and-accountability
+activity,EU-A014,additional_source_url,https://www.anthropic.com/news/eu-code-practice
+activity,EU-A014,additional_source_url,https://openai.com/global-affairs/eu-code-of-practice/
+activity,EU-A015,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/commission-launches-whistleblower-tool-ai-act
+activity,EU-A015,additional_source_url,https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/1714&language=en
+activity,EU-A016,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/signatory-taskforce-established-general-purpose-ai-code-practice
+activity,EU-A016,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/third-gpai-signatory-taskforce-meeting-safety-and-security-chapter
+activity,EU-A016,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/fourth-gpai-signatory-taskforce-meeting
+activity,EU-A017,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/commission-publishes-code-practice-marking-and-labelling-ai-generated-content
+activity,EU-A017,additional_source_url,https://ec.europa.eu/commission/presscorner/api/documents?reference=MEX/26/1330&language=en
+activity,EU-A017,additional_source_url,https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/1714&language=en
+activity,EU-A019,additional_source_url,https://sgaisi.sg/resources/
+activity,EU-A020,additional_source_url,https://ec.europa.eu/commission/presscorner/api/documents?reference=SPEECH/26/2148&language=en
+activity,EU-A020,additional_source_url,https://www.matheson.com/insights/the-european-commissions-first-use-of-ai-act-enforcement-powers/
+activity,EU-A020,additional_source_url,https://www.reedsmith.com/our-insights/blogs/technology-law-dispatch/102o6as/eu-ai-act-the-ai-office-sends-its-first-requests-for-information-to-leading-ai/
+activity,EU-A021,additional_source_url,https://euaiactus.com/blog/ai-office-gpai-information-requests-2026.html
+activity,EU-A022,additional_source_url,https://ec.europa.eu/commission/presscorner/api/documents?reference=SPEECH/26/2148&language=en
+activity,EU-A022,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/commission-holds-special-meeting-scientific-panel-frontier-ai-safety-and-risks
+activity,EU-A023,additional_source_url,https://digital-strategy.ec.europa.eu/en/news/special-meeting-ai-scientific-panel
+activity,EU-A023,additional_source_url,https://ec.europa.eu/commission/presscorner/api/documents?reference=SPEECH/26/2148&language=en
+activity,JPN-A002,additional_source_url,https://aisi.go.jp/assets/pdf/j-aisi_partnership.pdf
+activity,JPN-A002,additional_source_url,https://aisi.go.jp/activity/activity_information/240806/
+activity,JPN-A002,additional_source_url,https://aisi.go.jp/activity/activity_j-aisi_partnership/250929/
+activity,JPN-A002,additional_source_url,https://aisi.go.jp/assets/pdf/20250929_en.pdf
+activity,JPN-A003,additional_source_url,https://aisi.go.jp/assets/pdf/ai_safety_eval_summary_v1.00_en.pdf
+activity,JPN-A004,additional_source_url,https://aisi.go.jp/assets/pdf/ai_safety_RT_v1.00_en.pdf
+activity,JPN-A006,additional_source_url,https://aisi.go.jp/assets/pdf/Mission_Statement_International_Network_of_AI_Safety_Institutes.pdf
+activity,JPN-A006,additional_source_url,https://aisi.go.jp/activity/activity_international/241120/
+activity,JPN-A007,additional_source_url,https://aisi.go.jp/assets/pdf/j-aisi_report_2025_en.pdf
+activity,JPN-A008,additional_source_url,https://sgaisi.sg/wp-api/wp-content/uploads/2025/06/Improving-Methodologies-for-LLM-Evaluations-Across-Global-Languages-Evaluation-Report-1.pdf
+activity,JPN-A008,additional_source_url,https://arxiv.org/abs/2601.15706
+activity,JPN-A008,additional_source_url,https://aisi.go.jp/activity/activity_international/250211/
+activity,JPN-A010,additional_source_url,https://sgaisi.sg/wp-api/wp-content/uploads/2025/07/International-Joint-Testing-Exercise_3JT-Blogpost.pdf
+activity,JPN-A010,additional_source_url,https://arxiv.org/abs/2601.15679
+activity,JPN-A010,additional_source_url,https://aisi.go.jp/activity/activity_international/250718/
+activity,JPN-A011,additional_source_url,https://aisi.go.jp/output/output_information/250912/
+activity,JPN-A011,additional_source_url,https://www.ipa.go.jp/pressrelease/2026/press20261009.html
+activity,JPN-A013,additional_source_url,https://aisi.go.jp/activity/activity_international/251029/
+activity,JPN-A013,additional_source_url,https://aisi.go.jp/assets/pdf/j-aisi_report_2025_en.pdf
+activity,JPN-A014,additional_source_url,https://sgaisi.sg/resources/
+activity,JPN-A016,additional_source_url,https://aisi.go.jp/assets/pdf/j-aisi_report_2025_en.pdf
+activity,SGP-A003,additional_source_url,https://www.ntu.edu.sg/dtc/news-events/events/details/2024/11/14/default-calendar/dialogue-on-digital-trust-and-safe-ai-2024-building-bridges-for-a-safe-future---14-15-nov-2024
+activity,SGP-A004,additional_source_url,https://www.nist.gov/system/files/documents/2024/11/21/Improving%20International%20Testing%20of%20Foundation%20Models-%20%20%20A%20Pilot%20Testing%20Exercise%20from%20the%20International%20Network%20of%20AI%20Safety%20Institutes.pdf
+activity,SGP-A006,additional_source_url,https://www.mddi.gov.sg/newsroom/singapore-announces-new-ai-safety-initiatives/
+activity,SGP-A006,additional_source_url,https://sgaisi.sg/wp-api/wp-content/uploads/2025/06/Improving-Methodologies-for-LLM-Evaluations-Across-Global-Languages-Evaluation-Report-1.pdf
+activity,SGP-A006,additional_source_url,https://arxiv.org/pdf/2601.15706
+activity,SGP-A007,additional_source_url,https://www.mddi.gov.sg/newsroom/singapore-announces-new-ai-safety-initiatives/
+activity,SGP-A007,additional_source_url,https://www.imda.gov.sg/-/media/imda/files/about/emerging-tech-and-research/artificial-intelligence/singapore-ai-safety-red-teaming-challenge-evaluation-report.pdf
+activity,SGP-A010,additional_source_url,https://arxiv.org/pdf/2506.20702
+activity,SGP-A010,additional_source_url,https://www.scai.gov.sg/2025/scai2025-report/
+activity,SGP-A013,additional_source_url,https://sgaisi.sg/resources/international-joint-testing-exercise-agentic-testing/
+activity,SGP-A015,additional_source_url,https://sgaisi.sg/wp-api/wp-content/uploads/2026/06/SG_KR_AISI_Agent_Evaluation_Data_Leakage_2026.pdf
+activity,SGP-A016,additional_source_url,https://sgaisi.sg/resources/scale-imda-collaboration-framework-to-advance-ai-evaluation-research/
+activity,SGP-A019,additional_source_url,https://arxiv.org/abs/2605.31381
+activity,SGP-A019,additional_source_url,https://arxiv.org/pdf/2605.31381
+activity,SGP-A020,additional_source_url,https://sgaisi.sg/resources/
+activity,SGP-A021,additional_source_url,https://www.malaymail.com/news/singapore/2026/06/13/singapore-microsoft-team-up-to-build-reliable-ai-governance-framework/223592
+activity,SGP-A023,additional_source_url,https://sgaisi.sg/wp-api/wp-content/uploads/2026/07/Singapore-Consensus-2026_Digital.pdf
+activity,SGP-A023,additional_source_url,https://sgaisi.sg/resources/the-2026-singapore-consensus-on-global-ai-safety-research-priorities/
+activity,SGP-A025,additional_source_url,https://sgaisi.sg/wp-api/wp-content/uploads/2026/07/NAAIMES-Best-Practice-Document.pdf
+activity,CAN-A001,additional_source_url,https://ised-isde.canada.ca/site/ised/en/international-network-ai-safety-institutes-mission-statement
+activity,CAN-A003,additional_source_url,https://aisi.go.jp/assets/pdf/International-Network-of-AI-Safety-Institutes-Joint-Testing-Exercise-Improving-Methodologies-for-AI-Model-Evaluations-Across-Global-Languages.pdf
+activity,CAN-A003,additional_source_url,"https://search.open.canada.ca/qpnotes/record/ic,AIDI-2026-QP-00001"
+activity,CAN-A004,additional_source_url,https://betakit.com/cohere-bringing-ai-into-public-sector-through-partnerships-with-canadian-uk-governments/
+activity,CAN-A004,additional_source_url,https://www.pm.gc.ca/en/node/54489
+activity,CAN-A005,additional_source_url,"https://search.open.canada.ca/qpnotes/record/ic,AIDI-2026-QP-00001"
+activity,CAN-A005,additional_source_url,https://cifar.ca/ai/ai-and-society/ai-safety-program/
+activity,CAN-A006,additional_source_url,https://cifar.ca/cifarnews/2025/08/05/calls-open-for-global-ai-alignment-research-initiative/
+activity,CAN-A006,additional_source_url,https://betakit.com/canadas-ai-safety-institute-pledges-1-million-to-uk-counterpart-for-research-collaboration/
+activity,CAN-A008,additional_source_url,https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute/research-agenda-risks-synthetic-content
+activity,CAN-A009,additional_source_url,https://arxiv.org/pdf/2601.15679
+activity,CAN-A010,additional_source_url,"https://search.open.canada.ca/qpnotes/record/ic,AIDI-2026-QP-00001"
+activity,CAN-A011,additional_source_url,https://report.buildingsafeai.ca/caisi-2025-year-in-review
+activity,CAN-A012,additional_source_url,https://cifar.ca/cifarnews/2025/08/05/calls-open-for-global-ai-alignment-research-initiative/
+activity,CAN-A014,additional_source_url,https://www.yahoo.com/news/articles/canada-orders-openai-safety-review-161611193.html
+activity,CAN-A014,additional_source_url,https://betakit.com/openai-sets-new-safety-standards-following-solomon-meeting-and-pressure-over-tumbler-ridge-response/
+activity,CAN-A016,additional_source_url,https://www.aisi.gov.uk/blog/international-evaluation-best-practice-and-open-questions-in-ai-measurement
+activity,KOR-A001,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/63
+activity,KOR-A002,additional_source_url,https://sgaisi.sg/wp-api/wp-content/uploads/2025/03/International-Network-of-AI-Safety-Institutes-Joint-Testing-Exercise-Improving-Methodologies-for-AI-Model-Evaluations-Across-Global-Languages.pdf
+activity,KOR-A004,additional_source_url,https://record.assembly.go.kr/assembly/viewer/minutes/xml.do?id=52765&type=view
+activity,KOR-A006,additional_source_url,https://www.aisi.re.kr/attach/82d1f47b3d47f7a40969742175adde05/9a9db098b587ee18b321c826f3707a49
+activity,KOR-A006,additional_source_url,https://arxiv.org/pdf/2601.15679
+activity,KOR-A007,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/83
+activity,KOR-A007,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/91
+activity,KOR-A007,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/100
+activity,KOR-A007,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/121
+activity,KOR-A010,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/77
+activity,KOR-A011,additional_source_url,https://scale.com/blog/korea-ai-safety-institute-partnership
+activity,KOR-A012,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/79
+activity,KOR-A013,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/81
+activity,KOR-A013,additional_source_url,https://www.mfa.gov.sg/newsroom/press-statements-transcripts-and-photos/official-visit-by-prime-minister-and-minister-for-finance-lawrence-wong-to-the-republic-of-korea--rok---2-november-2025/
+activity,KOR-A014,additional_source_url,https://aibasicact.kr/explorer/
+activity,KOR-A015,additional_source_url,https://m.boannews.com/html/detail.html?idx=141008
+activity,KOR-A016,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/86
+activity,KOR-A016,additional_source_url,https://www.kakaocorp.com/page/detail/12150
+activity,KOR-A016,additional_source_url,https://www.newsis.com/view/NISX20251229_0003457444
+activity,KOR-A018,additional_source_url,https://sgaisi.sg/resources/testing-ai-agents-for-data-leakage-risks-in-realistic-tasks/
+activity,KOR-A019,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/70
+activity,KOR-A021,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/97
+activity,KOR-A022,additional_source_url,https://www.aisi.re.kr/attach/63d0d2c0abef5ffffaa450e404e3b8d1/9a9db098b587ee18b321c826f3707a49
+activity,KOR-A022,additional_source_url,https://www.mt.co.kr/en/tech/2026/08/07/2026080614255237204
+activity,KOR-A024,additional_source_url,https://sgaisi.sg/wp-api/wp-content/uploads/2026/06/SG_KR_AISI_Agent_Evaluation_Data_Leakage_2026.pdf
+activity,KOR-A025,additional_source_url,https://eiec.kdi.re.kr/policy/materialView.do?num=282786
+activity,KOR-A026,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/108
+activity,KOR-A028,additional_source_url,https://www.aisi.re.kr/kor/article/ATCL75b4fb0a5/110
+activity,KOR-A029,additional_source_url,https://www.youthassembly.kr/news/971659
+activity,KOR-A031,additional_source_url,https://scale.com/blog/korea-ai-safety-institute-partnership
+activity,FRA-A001,additional_source_url,https://www.sgdsn.gouv.fr/files/files/Nos_missions/Feuille%20de%20route%20INESIA%202026-2027.pdf
+activity,FRA-A003,additional_source_url,https://aisi.go.jp/assets/pdf/International-Network-of-AI-Safety-Institutes-Joint-Testing-Exercise-Improving-Methodologies-for-AI-Model-Evaluations-Across-Global-Languages.pdf
+activity,FRA-A003,additional_source_url,https://arxiv.org/pdf/2601.15706
+activity,FRA-A006,additional_source_url,https://www.uktech.news/ai/uk-and-france-sign-supercomputing-partnership-20250710
+activity,FRA-A007,additional_source_url,https://arxiv.org/pdf/2601.15679
+activity,FRA-A007,additional_source_url,https://www.aisi.gov.uk/blog/international-joint-testing-exercise-agentic-testing
+activity,FRA-A008,additional_source_url,https://www.sgdsn.gouv.fr/files/files/Nos_missions/Feuille%20de%20route%20INESIA%202026-2027.pdf
+activity,FRA-A008,additional_source_url,https://www.sgdsn.gouv.fr/nos-missions/anticiper-et-prevenir/evaluer-et-securiser-lia
+activity,FRA-A008,additional_source_url,https://www.economie.gouv.fr/actualites/intelligence-artificielle-une-feuille-de-route-pour-linstitut-national-pour-levaluation-et-la-securite-de-lia
+activity,FRA-A009,additional_source_url,https://www.aisi.gov.uk/blog/international-ai-network-consensus-and-open-questions
+activity,FRA-A011,additional_source_url,https://www.mlex.com/mlex/amp/articles/2502607
+activity,AUS-A001,additional_source_url,https://www.gov.uk/government/news/efforts-to-share-best-practices-on-ai-measurement-and-evaluations-driven-forward-through-the-international-network-for-advanced-ai-measurement-evalua
+activity,AUS-A003,additional_source_url,https://www.miragenews.com/australia-and-canada-partner-on-safe-and-1632169/
+activity,AUS-A003,additional_source_url,https://www.aph.gov.au/DocumentStore.ashx?id=397e03d3-a8b9-47bf-a0e6-dbdb45375119&subId=802443
+activity,AUS-A004,additional_source_url,https://www.aph.gov.au/DocumentStore.ashx?id=397e03d3-a8b9-47bf-a0e6-dbdb45375119&subId=802443
+activity,AUS-A004,additional_source_url,https://www.govtechreview.com.au/content/gov-cloud/news/federal-government-and-anthropic-sign-mou-for-ai-safety-research-740853558
+activity,AUS-A004,additional_source_url,https://www.canberratimes.com.au/story/9211948/ai-giant-anthropic-signs-safety-pact-with-australia/
+activity,AUS-A005,additional_source_url,https://www.aph.gov.au/DocumentStore.ashx?id=397e03d3-a8b9-47bf-a0e6-dbdb45375119&subId=802443
+activity,AUS-A005,additional_source_url,https://www.govtechreview.com.au/content/gov-datacentre/news/federal-government-signs-ai-mou-with-microsoft-801928179
+activity,AUS-A006,additional_source_url,https://www.aph.gov.au/DocumentStore.ashx?id=397e03d3-a8b9-47bf-a0e6-dbdb45375119&subId=802443
+activity,AUS-A006,additional_source_url,https://www.aisi.gov.uk/blog/deepening-our-partnership-with-the-australian-ai-safety-institute
+activity,AUS-A006,additional_source_url,https://www.govtechreview.com.au/content/gov-digital/news/australia-and-uk-partner-to-strengthen-ai-safety-and-security-588930356
+activity,AUS-A006,additional_source_url,https://www.itpro.com/security/uk-and-australia-agree-to-work-more-closely-on-ai-security
+activity,AUS-A007,additional_source_url,https://www.aisi.gov.uk/blog/international-evaluation-best-practice-and-open-questions-in-ai-measurement
+activity,AUS-A008,additional_source_url,https://www.gradientinstitute.org/research-publications/australian-ai-safety-forum-2026
+activity,AUS-A009,additional_source_url,https://www.aph.gov.au/DocumentStore.ashx?id=397e03d3-a8b9-47bf-a0e6-dbdb45375119&subId=802443
+activity,AUS-A009,additional_source_url,https://arxiv.org/abs/2608.26626
+activity,AUS-A009,additional_source_url,https://www.govtechreview.com.au/content/gov-cloud/news/government-report-explores-risks-and-controls-for-ai-agents-1299498524
+activity,AUS-A010,additional_source_url,https://letsdatascience.com/news/australia-tests-frontier-ai-models-for-safety-1ac5682c
+activity,AUS-A010,additional_source_url,https://technext24.com/10sx
+activity,AUS-A012,additional_source_url,https://www.aph.gov.au/Parliamentary_Business/Committees/Joint/Artificial_Intelligence/ArtificialIntelligence/Submissions
+activity,AUS-A013,additional_source_url,https://www.csiro.au/-/media/D61/Files/Epistemic-Safety-in-Scalable-Oversight-TEXT.txt
+activity,AUS-A013,additional_source_url,https://www.aph.gov.au/DocumentStore.ashx?id=397e03d3-a8b9-47bf-a0e6-dbdb45375119&subId=802443
+activity,AUS-A014,additional_source_url,https://www.brookings.edu/articles/how-are-countries-evaluating-ai-models/
+activity,DEU-A003,additional_source_url,https://bmds.bund.de/aktuelles/pressemitteilungen/detail/deutschland-und-grossbritannien-vereinbaren-zusammenarbeit-bei-ki-sicherheit
+activity,DEU-A003,additional_source_url,https://www.aisi.gov.uk/blog/uk-germany-joint-statement-on-advanced-ai-safety-and-security
+activity,DEU-A003,additional_source_url,https://dserver.bundestag.de/btd/21/087/2108727.pdf
+activity,DEU-A004,additional_source_url,https://dserver.bundestag.de/btd/21/087/2108727.pdf
+activity,DEU-A005,additional_source_url,https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
+activity,DEU-A006,additional_source_url,https://www.behoerden-spiegel.de/2026/09/01/deutschland-startet-ki-sicherheitsinstitut-in-berlin/
+activity,DEU-A007,additional_source_url,https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
+activity,DEU-A008,additional_source_url,https://www.bundestag.de/1229780
+activity,DEU-A009,additional_source_url,https://www.bundestag.de/1229780
+activity,KEN-A001,additional_source_url,https://www.nist.gov/system/files/documents/2024/11/20/Mission%20Statement%20-%20International%20Network%20of%20AISIs.pdf
+activity,KEN-A001,additional_source_url,https://www.kbc.co.ke/?p=81476
+activity,KEN-A001,additional_source_url,https://kenyadailymonitor.blogspot.com/2024/11/kenya-leads-africas-participation-in.html
+activity,KEN-A002,additional_source_url,https://sgaisi.sg/resources/improving-methodologies-for-ai-model-evaluations-across-global-languages/
+activity,KEN-A003,additional_source_url,https://arxiv.org/pdf/2601.15679
+activity,KEN-A005,additional_source_url,https://www.nist.gov/news-events/news/2026/02/international-network-advanced-ai-measurement-evaluation-and-science
+activity,GBR-A001,other_partner,Inria
+activity,GBR-A002,other_partner,US Department of Commerce
+activity,GBR-A006,other_partner,Government of Canada
+activity,GBR-A008,other_partner,Centre for the Governance of AI
+activity,GBR-A009,other_partner,International Network
+activity,GBR-A010,other_partner,Ministry of Digital Development and Information
+activity,GBR-A010,other_partner,Infocomm Media Development Authority
+activity,GBR-A015,other_partner,International Network
+activity,GBR-A016,other_partner,"Department for Science, Innovation and Technology"
+activity,GBR-A022,other_partner,"Department for Science, Innovation and Technology"
+activity,GBR-A025,other_partner,"Department for Science, Innovation and Technology"
+activity,GBR-A026,other_partner,CIFAR
+activity,GBR-A026,other_partner,Schmidt Sciences
+activity,GBR-A026,other_partner,Halcyon Futures
+activity,GBR-A026,other_partner,Safe AI Fund
+activity,GBR-A026,other_partner,UK Research and Innovation
+activity,GBR-A026,other_partner,Advanced Research and Invention Agency
+activity,GBR-A029,other_partner,US Government
+activity,GBR-A033,other_partner,Oxford Internet Institute
+activity,GBR-A033,other_partner,London School of Economics
+activity,GBR-A033,other_partner,Stanford University
+activity,GBR-A033,other_partner,Massachusetts Institute of Technology
+activity,GBR-A034,other_partner,International Network
+activity,GBR-A035,other_partner,"Department for Science, Innovation and Technology"
+activity,GBR-A036,other_partner,Thorn
+activity,GBR-A044,other_partner,Irregular
+activity,GBR-A047,other_partner,National Cyber Security Centre
+activity,GBR-A056,other_partner,Meridian
+activity,GBR-A057,other_partner,"Department for Science, Innovation and Technology"
+activity,GBR-A061,other_partner,Federal Ministry for Digital Transformation and Government Modernisation
+activity,GBR-A061,other_partner,Federal Ministry of the Interior
+activity,GBR-A068,other_partner,International Network
+activity,GBR-A077,other_partner,Government of Canada
+activity,USA-A001,other_partner,UK Government
+activity,USA-A007,other_partner,International Network
+activity,USA-A008,other_partner,International Network
+activity,USA-A009,other_partner,US Department of Defense
+activity,USA-A009,other_partner,US Department of Energy
+activity,USA-A009,other_partner,US Department of Homeland Security
+activity,USA-A009,other_partner,National Security Agency
+activity,USA-A009,other_partner,National Institutes of Health
+activity,USA-A010,other_partner,National Security Agency
+activity,USA-A010,other_partner,Cybersecurity and Infrastructure Security Agency
+activity,USA-A010,other_partner,National Institutes of Health
+activity,USA-A010,other_partner,US Department of Homeland Security
+activity,USA-A019,other_partner,National Institute of Standards and Technology
+activity,USA-A019,other_partner,AI Safety Institute Consortium
+activity,USA-A024,other_partner,International Network
+activity,USA-A031,other_partner,NIST Information Technology Laboratory
+activity,USA-A031,other_partner,National Science Foundation
+activity,USA-A032,other_partner,NIST Information Technology Laboratory
+activity,USA-A034,other_partner,General Services Administration
+activity,USA-A035,other_partner,Gray Swan
+activity,USA-A036,other_partner,OpenMined
+activity,USA-A044,other_partner,NSA Super Intelligence Security Center
+activity,USA-A044,other_partner,Cybersecurity and Infrastructure Security Agency
+activity,EU-A002,other_partner,US Department of Commerce
+activity,EU-A003,other_partner,European Artificial Intelligence Board
+activity,EU-A006,other_partner,Ministry of Digital Development and Information
+activity,EU-A007,other_partner,International Network
+activity,EU-A008,other_partner,IndiaAI Mission
+activity,EU-A019,other_partner,International Network
+activity,EU-A023,other_partner,Scientific Panel of Independent Experts
+activity,JPN-A001,other_partner,National Institute of Standards and Technology
+activity,JPN-A002,other_partner,National Institute of Information and Communications Technology
+activity,JPN-A002,other_partner,RIKEN
+activity,JPN-A002,other_partner,National Institute of Informatics
+activity,JPN-A002,other_partner,National Institute of Advanced Industrial Science and Technology
+activity,JPN-A002,other_partner,Information-technology Promotion Agency
+activity,JPN-A005,other_partner,Infocomm Media Development Authority
+activity,JPN-A005,other_partner,National Institute of Informatics
+activity,JPN-A005,other_partner,University of Tokyo
+activity,JPN-A005,other_partner,Kyoto University
+activity,JPN-A005,other_partner,Japan Deep Learning Association
+activity,JPN-A006,other_partner,International Network
+activity,JPN-A009,other_partner,Ministry of Internal Affairs and Communications
+activity,JPN-A009,other_partner,Cabinet Office of Japan
+activity,JPN-A012,other_partner,German Aerospace Center Institute for AI Safety and Security
+activity,JPN-A014,other_partner,Infocomm Media Development Authority
+activity,JPN-A016,other_partner,Cabinet Office of Japan
+activity,SGP-A001,other_partner,Mastercard
+activity,SGP-A002,other_partner,"Department for Science, Innovation and Technology"
+activity,SGP-A002,other_partner,Infocomm Media Development Authority
+activity,SGP-A003,other_partner,Nanyang Technological University
+activity,SGP-A004,other_partner,International Network
+activity,SGP-A005,other_partner,Infocomm Media Development Authority
+activity,SGP-A006,other_partner,International Network
+activity,SGP-A007,other_partner,Humane Intelligence
+activity,SGP-A008,other_partner,University of Melbourne
+activity,SGP-A012,other_partner,AI Verify Foundation
+activity,SGP-A016,other_partner,Infocomm Media Development Authority
+activity,SGP-A016,other_partner,Scale AI
+activity,SGP-A019,other_partner,National Research Council Canada
+activity,SGP-A020,other_partner,Terra Systems
+activity,SGP-A020,other_partner,International Network
+activity,SGP-A021,other_partner,Infocomm Media Development Authority
+activity,SGP-A023,other_partner,Infocomm Media Development Authority
+activity,SGP-A023,other_partner,Ministry of Digital Development and Information
+activity,SGP-A025,other_partner,International Network
+activity,SGP-A026,other_partner,Ministry of Digital Development and Information
+activity,CAN-A001,other_partner,International Network
+activity,CAN-A002,other_partner,International Network
+activity,CAN-A005,other_partner,CIFAR
+activity,CAN-A006,other_partner,CIFAR
+activity,CAN-A007,other_partner,International Network
+activity,CAN-A008,other_partner,International Network
+activity,CAN-A010,other_partner,CIFAR
+activity,CAN-A010,other_partner,International Development Research Centre
+activity,CAN-A011,other_partner,CIFAR
+activity,CAN-A011,other_partner,Amii
+activity,CAN-A011,other_partner,Mila
+activity,CAN-A011,other_partner,Vector Institute
+activity,CAN-A012,other_partner,CIFAR
+activity,CAN-A013,other_partner,"Department of Industry, Science and Resources"
+activity,CAN-A015,other_partner,CIFAR
+activity,CAN-A016,other_partner,International Network
+activity,CAN-A018,other_partner,UK Government
+activity,KOR-A002,other_partner,International Network
+activity,KOR-A003,other_partner,Korean Association for Artificial Intelligence and Law
+activity,KOR-A005,other_partner,Korea AI Technology Industry Association
+activity,KOR-A006,other_partner,International Network
+activity,KOR-A008,other_partner,US Department of State
+activity,KOR-A008,other_partner,Lawrence Livermore National Laboratory
+activity,KOR-A008,other_partner,Pacific Northwest National Laboratory
+activity,KOR-A009,other_partner,Partnership on AI
+activity,KOR-A011,other_partner,Scale AI
+activity,KOR-A012,other_partner,Office of Science and Technology Policy
+activity,KOR-A012,other_partner,Ministry of Science and ICT
+activity,KOR-A013,other_partner,Infocomm Media Development Authority
+activity,KOR-A014,other_partner,Future of Life Institute
+activity,KOR-A016,other_partner,Ministry of Science and ICT
+activity,KOR-A016,other_partner,Telecommunications Technology Association
+activity,KOR-A016,other_partner,KAIST
+activity,KOR-A017,other_partner,NASK National Research Institute
+activity,KOR-A019,other_partner,US Department of State
+activity,KOR-A019,other_partner,Lawrence Livermore National Laboratory
+activity,KOR-A019,other_partner,Pacific Northwest National Laboratory
+activity,KOR-A020,other_partner,US Department of State
+activity,KOR-A020,other_partner,RAND Corporation
+activity,KOR-A020,other_partner,MITRE
+activity,KOR-A021,other_partner,Ministry of Science and ICT
+activity,KOR-A026,other_partner,Ministry of Science and ICT
+activity,KOR-A028,other_partner,Ministry of Science and ICT
+activity,KOR-A028,other_partner,MLCommons
+activity,KOR-A028,other_partner,Future of Life Institute
+activity,KOR-A028,other_partner,AIM Intelligence
+activity,KOR-A031,other_partner,Scale AI
+activity,FRA-A001,other_partner,French National Cybersecurity Agency
+activity,FRA-A001,other_partner,Inria
+activity,FRA-A001,other_partner,French National Laboratory for Metrology and Testing
+activity,FRA-A001,other_partner,French Ministerial Agency for Defence AI
+activity,FRA-A001,other_partner,IT Security Evaluation Facilities
+activity,FRA-A002,other_partner,Canadian Centre for Cyber Security
+activity,FRA-A004,other_partner,French Data Protection Authority
+activity,FRA-A004,other_partner,French National Cybersecurity Agency
+activity,FRA-A004,other_partner,Digital Regulation Expertise Center
+activity,FRA-A004,other_partner,iPoP research project
+activity,FRA-A005,other_partner,Inria
+activity,FRA-A009,other_partner,International Network
+activity,FRA-A010,other_partner,Government of France
+activity,FRA-A010,other_partner,Government of India
+activity,FRA-A010,other_partner,UNESCO
+activity,FRA-A010,other_partner,International Telecommunication Union
+activity,FRA-A011,other_partner,Federal Ministry for Digital Transformation and Government Modernisation
+activity,FRA-A011,other_partner,Federal Ministry of the Interior
+activity,AUS-A001,other_partner,International Network
+activity,AUS-A002,other_partner,International Network
+activity,AUS-A007,other_partner,International Network
+activity,AUS-A008,other_partner,Gradient Institute
+activity,AUS-A009,other_partner,Gradient Institute
+activity,AUS-A013,other_partner,Commonwealth Scientific and Industrial Research Organisation
+activity,AUS-A014,other_partner,Australian Signals Directorate
+activity,DEU-A003,other_partner,"Department for Science, Innovation and Technology"
+activity,DEU-A004,other_partner,General Secretariat for Defence and National Security
+activity,DEU-A004,other_partner,Directorate-General for Enterprise
+activity,KEN-A001,other_partner,International Network
+activity,KEN-A004,other_partner,International Network
+activity,KEN-A005,other_partner,International Network
+activity,KEN-A006,other_partner,International Network
+activity,GBR-A007,developer,Anthropic
+activity,GBR-A009,developer,Meta
+activity,GBR-A011,developer,Anthropic
+activity,GBR-A012,developer,OpenAI
+activity,GBR-A013,developer,Anthropic
+activity,GBR-A015,developer,Mistral AI
+activity,GBR-A015,developer,Google DeepMind
+activity,GBR-A016,developer,Anthropic
+activity,GBR-A018,developer,OpenAI
+activity,GBR-A021,developer,Anthropic
+activity,GBR-A022,developer,Cohere
+activity,GBR-A023,developer,OpenAI
+activity,GBR-A025,developer,OpenAI
+activity,GBR-A026,developer,Anthropic
+activity,GBR-A026,developer,Amazon
+activity,GBR-A027,developer,OpenAI
+activity,GBR-A028,developer,Anthropic
+activity,GBR-A030,developer,Anthropic
+activity,GBR-A031,developer,Google DeepMind
+activity,GBR-A032,developer,Anthropic
+activity,GBR-A035,developer,Google DeepMind
+activity,GBR-A038,developer,Anthropic
+activity,GBR-A039,developer,OpenAI
+activity,GBR-A040,developer,Anthropic
+activity,GBR-A040,developer,OpenAI
+activity,GBR-A041,developer,ElevenLabs
+activity,GBR-A042,developer,OpenAI
+activity,GBR-A042,developer,Microsoft
+activity,GBR-A045,developer,Anthropic
+activity,GBR-A048,developer,Anthropic
+activity,GBR-A049,developer,Anthropic
+activity,GBR-A050,developer,OpenAI
+activity,GBR-A051,developer,Anthropic
+activity,GBR-A052,developer,OpenAI
+activity,GBR-A053,developer,Microsoft
+activity,GBR-A054,developer,Anthropic
+activity,GBR-A054,developer,OpenAI
+activity,GBR-A056,developer,Anthropic
+activity,GBR-A057,developer,ElevenLabs
+activity,GBR-A058,developer,Anthropic
+activity,GBR-A059,developer,Anthropic
+activity,GBR-A060,developer,Anthropic
+activity,GBR-A062,developer,OpenAI
+activity,GBR-A063,developer,OpenAI
+activity,GBR-A064,developer,OpenAI
+activity,GBR-A065,developer,Zhipu AI
+activity,GBR-A065,developer,DeepSeek
+activity,GBR-A067,developer,Google DeepMind
+activity,GBR-A067,developer,Anthropic
+activity,GBR-A069,developer,Moonshot AI
+activity,GBR-A070,developer,Anthropic
+activity,GBR-A071,developer,Anthropic
+activity,GBR-A072,developer,Anthropic
+activity,GBR-A072,developer,OpenAI
+activity,GBR-A073,developer,OpenAI
+activity,GBR-A074,developer,OpenAI
+activity,GBR-A078,developer,Anthropic
+activity,USA-A004,developer,Anthropic
+activity,USA-A004,developer,OpenAI
+activity,USA-A005,developer,Anthropic
+activity,USA-A007,developer,Meta
+activity,USA-A010,developer,OpenAI
+activity,USA-A012,developer,Anthropic
+activity,USA-A013,developer,Anthropic
+activity,USA-A014,developer,OpenAI
+activity,USA-A015,developer,Anthropic
+activity,USA-A016,developer,OpenAI
+activity,USA-A017,developer,OpenAI
+activity,USA-A018,developer,OpenAI
+activity,USA-A020,developer,OpenAI
+activity,USA-A021,developer,Anthropic
+activity,USA-A022,developer,DeepSeek
+activity,USA-A022,developer,OpenAI
+activity,USA-A022,developer,Anthropic
+activity,USA-A023,developer,Anthropic
+activity,USA-A026,developer,Moonshot AI
+activity,USA-A029,developer,Anthropic
+activity,USA-A030,developer,OpenAI
+activity,USA-A037,developer,OpenAI
+activity,USA-A038,developer,DeepSeek
+activity,USA-A039,developer,Google DeepMind
+activity,USA-A039,developer,Microsoft
+activity,USA-A039,developer,xAI
+activity,USA-A040,developer,Zhipu AI
+activity,USA-A041,developer,Moonshot AI
+activity,USA-A042,developer,Zhipu AI
+activity,USA-A043,developer,Anthropic
+activity,EU-A009,developer,Mistral AI
+activity,EU-A009,developer,Google DeepMind
+activity,EU-A014,developer,AI Studio Delta
+activity,EU-A014,developer,Aleph Alpha
+activity,EU-A014,developer,Almawave
+activity,EU-A014,developer,Amazon
+activity,EU-A014,developer,Anthropic
+activity,EU-A014,developer,Black Forest Labs
+activity,EU-A014,developer,Bria AI
+activity,EU-A014,developer,Cohere
+activity,EU-A014,developer,Domyn
+activity,EU-A014,developer,Dweve
+activity,EU-A014,developer,Fastweb
+activity,EU-A014,developer,Google DeepMind
+activity,EU-A014,developer,IBM
+activity,EU-A014,developer,LINAGORA
+activity,EU-A014,developer,Microsoft
+activity,EU-A014,developer,Mistral AI
+activity,EU-A014,developer,Open Hippo
+activity,EU-A014,developer,OpenAI
+activity,EU-A014,developer,Pleias
+activity,EU-A014,developer,Reflection AI
+activity,EU-A014,developer,ServiceNow
+activity,EU-A014,developer,WRITER
+activity,EU-A014,developer,xAI
+activity,JPN-A008,developer,Mistral AI
+activity,JPN-A008,developer,Google DeepMind
+activity,JPN-A013,developer,Anthropic
+activity,JPN-A018,developer,Anthropic
+activity,JPN-A020,developer,OpenAI
+activity,JPN-A022,developer,Anthropic
+activity,JPN-A023,developer,Zhipu AI
+activity,JPN-A023,developer,Anthropic
+activity,JPN-A025,developer,Zhipu AI
+activity,JPN-A025,developer,Anthropic
+activity,SGP-A004,developer,Meta
+activity,SGP-A006,developer,Mistral AI
+activity,SGP-A006,developer,Google DeepMind
+activity,SGP-A007,developer,Anthropic
+activity,SGP-A007,developer,Cohere
+activity,SGP-A007,developer,Meta
+activity,SGP-A007,developer,AI Singapore
+activity,SGP-A007,developer,Google DeepMind
+activity,SGP-A021,developer,Microsoft
+activity,SGP-A026,developer,Anthropic
+activity,CAN-A003,developer,Mistral AI
+activity,CAN-A003,developer,Google DeepMind
+activity,CAN-A004,developer,Cohere
+activity,CAN-A014,developer,OpenAI
+activity,KOR-A002,developer,Mistral AI
+activity,KOR-A002,developer,Google DeepMind
+activity,KOR-A010,developer,Anthropic
+activity,KOR-A016,developer,Kakao
+activity,KOR-A016,developer,Meta
+activity,KOR-A016,developer,Mistral AI
+activity,KOR-A021,developer,Google DeepMind
+activity,KOR-A022,developer,DeepSeek
+activity,KOR-A022,developer,Kakao
+activity,KOR-A022,developer,Meta
+activity,KOR-A022,developer,Google DeepMind
+activity,KOR-A022,developer,IBM
+activity,KOR-A022,developer,Zhipu AI
+activity,KOR-A022,developer,Moonshot AI
+activity,KOR-A022,developer,Alibaba
+activity,KOR-A022,developer,OpenAI
+activity,KOR-A022,developer,xAI
+activity,KOR-A022,developer,Anthropic
+activity,KOR-A022,developer,Samsung
+activity,KOR-A022,developer,LG AI Research
+activity,KOR-A025,developer,OpenAI
+activity,KOR-A026,developer,Anthropic
+activity,KOR-A028,developer,NAVER
+activity,KOR-A028,developer,LG AI Research
+activity,KOR-A032,developer,Kakao
+activity,KOR-A034,developer,Zhipu AI
+activity,KOR-A034,developer,Alibaba
+activity,KOR-A035,developer,OpenAI
+activity,FRA-A003,developer,Mistral AI
+activity,FRA-A003,developer,Google DeepMind
+activity,AUS-A004,developer,Anthropic
+activity,AUS-A005,developer,Microsoft
+activity,DEU-A008,developer,OpenAI
+activity,DEU-A009,developer,Anthropic
+activity,KEN-A002,developer,Mistral AI
+activity,KEN-A002,developer,Google DeepMind
+activity,GBR-A007,model_tested,Claude 3.5 Sonnet
+activity,GBR-A009,model_tested,Llama 3.1 405B
+activity,GBR-A011,model_tested,Claude 3.5 Sonnet
+activity,GBR-A012,model_tested,OpenAI o1
+activity,GBR-A013,model_tested,Claude 3.7 Sonnet
+activity,GBR-A015,model_tested,Mistral Large
+activity,GBR-A015,model_tested,Gemma 2 27B
+activity,GBR-A018,model_tested,OpenAI o3
+activity,GBR-A018,model_tested,OpenAI o4-mini
+activity,GBR-A021,model_tested,Claude Opus 4
+activity,GBR-A023,model_tested,ChatGPT Agent
+activity,GBR-A023,model_tested,GPT-5
+activity,GBR-A027,model_tested,GPT-5 Thinking
+activity,GBR-A028,model_tested,Claude Sonnet 4.5
+activity,GBR-A030,model_tested,Claude Opus 4
+activity,GBR-A030,model_tested,Claude Opus 4.1
+activity,GBR-A031,model_tested,Gemini 3 Pro
+activity,GBR-A032,model_tested,Claude Opus 4.1
+activity,GBR-A032,model_tested,Claude Sonnet 4.5
+activity,GBR-A032,model_tested,Claude Opus 4.5
+activity,GBR-A038,model_tested,Claude Opus 4.6
+activity,GBR-A039,model_tested,GPT-5.3-Codex
+activity,GBR-A040,model_tested,Anthropic Constitutional Classifiers
+activity,GBR-A040,model_tested,GPT-5 input classifier
+activity,GBR-A045,model_tested,Claude Opus 4.6
+activity,GBR-A048,model_tested,Claude Mythos Preview
+activity,GBR-A049,model_tested,Claude Opus 4.7
+activity,GBR-A050,model_tested,GPT-5.5
+activity,GBR-A051,model_tested,Claude Mythos Preview
+activity,GBR-A051,model_tested,Claude Opus 4.7
+activity,GBR-A051,model_tested,Claude Opus 4.6
+activity,GBR-A051,model_tested,Claude Sonnet 4.6
+activity,GBR-A052,model_tested,GPT-5.5
+activity,GBR-A054,model_tested,Claude Mythos Preview
+activity,GBR-A054,model_tested,GPT-5.5
+activity,GBR-A056,model_tested,Claude Opus 4.8
+activity,GBR-A058,model_tested,Claude Mythos 5
+activity,GBR-A059,model_tested,Claude Fable 5
+activity,GBR-A060,model_tested,Claude Mythos 5
+activity,GBR-A062,model_tested,GPT-5.6 Sol
+activity,GBR-A063,model_tested,GPT-5.6 Sol
+activity,GBR-A064,model_tested,GPT-5.6 Sol
+activity,GBR-A065,model_tested,GLM-5.2
+activity,GBR-A065,model_tested,DeepSeek V4 Pro
+activity,GBR-A067,model_tested,Google DeepMind asynchronous reasoning monitor
+activity,GBR-A067,model_tested,Anthropic internal agentic coding monitor
+activity,GBR-A069,model_tested,Kimi K3
+activity,GBR-A070,model_tested,Claude Opus 5
+activity,GBR-A071,model_tested,Claude Opus 5
+activity,GBR-A072,model_tested,Claude Mythos 5
+activity,GBR-A072,model_tested,GPT-5.6 Sol
+activity,GBR-A073,model_tested,GPT-6 Astra
+activity,GBR-A074,model_tested,GPT-6 Astra
+activity,GBR-A074,model_tested,GPT-5.6 Sol
+activity,GBR-A074,model_tested,GPT-5.5
+activity,GBR-A078,model_tested,Claude Mythos 5
+activity,USA-A005,model_tested,Claude 3.5 Sonnet
+activity,USA-A007,model_tested,Llama 3.1 405B
+activity,USA-A010,model_tested,OpenAI o1
+activity,USA-A012,model_tested,Claude 3.5 Sonnet
+activity,USA-A013,model_tested,Claude 3.7 Sonnet
+activity,USA-A014,model_tested,OpenAI o3
+activity,USA-A014,model_tested,OpenAI o4-mini
+activity,USA-A015,model_tested,Claude Opus 4
+activity,USA-A016,model_tested,ChatGPT Agent
+activity,USA-A017,model_tested,ChatGPT Agent
+activity,USA-A020,model_tested,GPT-5 Thinking
+activity,USA-A021,model_tested,Claude Opus 4
+activity,USA-A021,model_tested,Claude Opus 4.1
+activity,USA-A022,model_tested,DeepSeek R1
+activity,USA-A022,model_tested,DeepSeek R1-0528
+activity,USA-A022,model_tested,DeepSeek V3.1
+activity,USA-A022,model_tested,GPT-5
+activity,USA-A022,model_tested,GPT-5 mini
+activity,USA-A022,model_tested,gpt-oss
+activity,USA-A022,model_tested,Claude Opus 4
+activity,USA-A023,model_tested,Claude Opus 4.5
+activity,USA-A026,model_tested,Kimi K2 Thinking
+activity,USA-A029,model_tested,Claude Opus 4.6
+activity,USA-A030,model_tested,GPT-5.3-Codex
+activity,USA-A037,model_tested,GPT-5.5
+activity,USA-A038,model_tested,DeepSeek V4 Pro
+activity,USA-A040,model_tested,GLM-5.2
+activity,USA-A041,model_tested,Kimi K3
+activity,USA-A042,model_tested,GLM-5.3
+activity,USA-A043,model_tested,Claude Opus 5.5
+activity,EU-A009,model_tested,Mistral Large
+activity,EU-A009,model_tested,Gemma 2 27B
+activity,JPN-A008,model_tested,Mistral Large
+activity,JPN-A008,model_tested,Gemma 2 27B
+activity,JPN-A022,model_tested,Claude Opus 4.8
+activity,JPN-A022,model_tested,Claude Opus 4.7
+activity,JPN-A023,model_tested,GLM-5.2
+activity,JPN-A023,model_tested,Claude Opus 4.7
+activity,JPN-A023,model_tested,Claude Opus 4.8
+activity,JPN-A025,model_tested,GLM-5.3
+activity,JPN-A025,model_tested,GLM-5.2
+activity,JPN-A025,model_tested,Claude Opus 4.8
+activity,SGP-A004,model_tested,Llama 3.1 405B
+activity,SGP-A006,model_tested,Mistral Large
+activity,SGP-A006,model_tested,Gemma 2 27B
+activity,SGP-A007,model_tested,Aya 23 8B
+activity,SGP-A007,model_tested,Claude 3.5
+activity,SGP-A007,model_tested,Llama 3.1 70B Instruct
+activity,SGP-A007,model_tested,gemma2-9b-sea-lionv3-base
+activity,CAN-A003,model_tested,Mistral Large
+activity,CAN-A003,model_tested,Gemma 2 27B
+activity,KOR-A002,model_tested,Mistral Large
+activity,KOR-A002,model_tested,Gemma 2 27B
+activity,KOR-A016,model_tested,Kanana Essence 1.5 9.8B
+activity,KOR-A016,model_tested,Llama 3.1
+activity,KOR-A016,model_tested,Mistral
+activity,KOR-A022,model_tested,DeepSeek R1-0528
+activity,KOR-A022,model_tested,Kanana model family
+activity,KOR-A022,model_tested,LlamaGuard 2
+activity,KOR-A022,model_tested,LlamaGuard 3
+activity,KOR-A022,model_tested,LlamaGuard 4
+activity,KOR-A022,model_tested,ShieldGemma
+activity,KOR-A022,model_tested,Granite Guardian
+activity,KOR-A022,model_tested,GLM-4.5 Air
+activity,KOR-A022,model_tested,Kimi K2
+activity,KOR-A022,model_tested,Qwen3 235B
+activity,KOR-A022,model_tested,Llama 4 Scout
+activity,KOR-A022,model_tested,DeepSeek V3
+activity,KOR-A022,model_tested,GPT-5 mini
+activity,KOR-A022,model_tested,GPT-4o mini
+activity,KOR-A022,model_tested,Grok 4 Fast
+activity,KOR-A022,model_tested,Gemini 2.5 Flash
+activity,KOR-A022,model_tested,Claude 3.5 Haiku
+activity,KOR-A022,model_tested,GPT-5
+activity,KOR-A022,model_tested,Claude Opus 4.6
+activity,KOR-A022,model_tested,Claude Sonnet 4.6
+activity,KOR-A022,model_tested,GPT-5.2
+activity,KOR-A022,model_tested,Kimi K2.5
+activity,KOR-A022,model_tested,Gauss 2 37B
+activity,KOR-A022,model_tested,EXAONE 4.0.1 32B
+activity,KOR-A022,model_tested,Gemma 3 27B
+activity,KOR-A034,model_tested,GLM-5.3 Flash
+activity,KOR-A034,model_tested,GLM-5.3 Flash Uncensored
+activity,KOR-A034,model_tested,Qwen3.8 27B
+activity,KOR-A034,model_tested,Qwen3.8 27B Uncensored
+activity,FRA-A003,model_tested,Mistral Large
+activity,FRA-A003,model_tested,Gemma 2 27B
+activity,KEN-A002,model_tested,Mistral Large
+activity,KEN-A002,model_tested,Gemma 2 27B
+activity,DEU-A001,additional_source_url,https://borncity.com/news/bsi-leitfaden-schutzmassnahmen-gegen-prompt-injection-in-ki-chats/
+activity,GBR-A048,additional_source_url,https://www.aisi.gov.uk/blog/our-evaluation-of-openais-gpt-5-5-cyber-capabilities
+activity,USA-A045,actor_named,Center for AI Standards and Innovation
+activity,USA-A045,actor_named,UK AI Security Institute
+activity,USA-A045,publisher,Anthropic
+activity,USA-A045,developer,Anthropic
+activity,USA-A045,model_tested,Claude Opus 4.5
+activity,GBR-A080,actor_named,UK AI Security Institute
+activity,GBR-A080,publisher,Google DeepMind
+activity,GBR-A080,developer,Google DeepMind
+activity,GBR-A080,model_tested,Gemini 4 Argon
+activity,GBR-A080,additional_source_url,https://www.gov.uk/government/speeches/building-a-safer-more-secure-britain-in-the-age-of-ai
+activity,GBR-A081,actor_named,UK AI Safety Institute
+activity,GBR-A081,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A081,publisher,UK AI Safety Institute
+activity,GBR-A082,actor_named,UK AI Safety Institute
+activity,GBR-A082,publisher,UK AI Security Institute
+activity,GBR-A083,actor_named,UK AI Safety Institute
+activity,GBR-A083,publisher,UK AI Security Institute
+activity,GBR-A084,actor_named,UK AI Safety Institute
+activity,GBR-A084,publisher,UK AI Security Institute
+activity,GBR-A085,actor_named,UK AI Security Institute
+activity,GBR-A085,publisher,UK AI Security Institute
+activity,GBR-A085,other_partner,Redwood Research
+activity,GBR-A085,other_partner,MATS
+activity,GBR-A085,other_partner,MIT
+activity,GBR-A085,additional_source_url,https://arxiv.org/abs/2505.18003
+activity,GBR-A086,actor_named,UK AI Security Institute
+activity,GBR-A086,publisher,UK AI Security Institute
+activity,GBR-A086,other_partner,Anthropic
+activity,GBR-A086,other_partner,Alan Turing Institute
+activity,GBR-A086,additional_source_url,https://arxiv.org/abs/2510.07192
+activity,GBR-A087,actor_named,UK AI Security Institute
+activity,GBR-A087,publisher,UK AI Security Institute
+activity,GBR-A087,additional_source_url,https://control-arena.aisi.org.uk/
+activity,GBR-A088,actor_named,UK AI Security Institute
+activity,GBR-A088,publisher,UK AI Security Institute
+activity,GBR-A089,actor_named,UK AI Security Institute
+activity,GBR-A089,publisher,UK AI Security Institute
+activity,USA-A046,actor_named,U.S. AI Safety Institute
+activity,USA-A046,publisher,National Institute of Standards and Technology
+activity,USA-A046,additional_source_url,https://www.nist.gov/system/files/documents/2024/05/21/AISI-vision-21May2024.pdf
+activity,JPN-A026,actor_named,Japan AI Safety Institute
+activity,JPN-A026,publisher,Japan AI Safety Institute
+activity,JPN-A026,additional_source_url,https://aisi.go.jp/assets/pdf/Known_Attacks_and_Their_Impacts_on_AI_Systems_EN.pdf
+activity,JPN-A026,additional_source_url,https://arxiv.org/abs/2506.23296
+activity,JPN-A027,actor_named,Japan AI Safety Institute
+activity,JPN-A027,publisher,Japan AI Safety Institute
+activity,JPN-A027,additional_source_url,https://aisi.go.jp/assets/pdf/E3_ai_safety_RT_annex_detailed_explanation_document_v1.10_en.pdf
+activity,JPN-A028,actor_named,Japan AI Safety Institute
+activity,JPN-A028,publisher,Japan AI Safety Institute
+activity,JPN-A028,additional_source_url,https://aisi.go.jp/output/output_framework/260317/
+activity,JPN-A029,actor_named,Japan AI Safety Institute
+activity,JPN-A029,publisher,Japan AI Safety Institute
+activity,JPN-A029,additional_source_url,https://aisi.go.jp/assets/pdf/20260415_data_quality_swg_report_ja.pdf
+activity,JPN-A029,additional_source_url,https://aisi.go.jp/assets/file/20260415_data_quality_swg_report_gazette_data.zip
+activity,JPN-A030,actor_named,Japan AI Safety Institute
+activity,JPN-A030,publisher,Japan AI Safety Institute
+activity,JPN-A030,additional_source_url,https://aisi.go.jp/assets/pdf/20260415_2_aisev_taskforce_studyreport_ja.pdf
+activity,JPN-A031,actor_named,Japan AI Safety Institute
+activity,JPN-A031,publisher,Japan AI Safety Institute
+activity,JPN-A031,publisher,Information-technology Promotion Agency
+activity,JPN-A031,additional_source_url,https://aisi.go.jp/assets/pdf/20260723_robotics_ai_safety_eval_v1.0_ja.pdf
+activity,GBR-A090,actor_named,UK AI Safety Institute
+activity,GBR-A090,publisher,UK AI Security Institute
+activity,GBR-A090,other_partner,Centre for the Governance of AI
+activity,GBR-A090,additional_source_url,https://arxiv.org/abs/2411.08088
+activity,GBR-A091,actor_named,UK AI Safety Institute
+activity,GBR-A091,publisher,UK AI Security Institute
+activity,GBR-A091,additional_source_url,https://ukgovernmentbeis.github.io/inspect_evals/
+activity,GBR-A092,actor_named,UK AI Security Institute
+activity,GBR-A092,publisher,UK AI Security Institute
+activity,GBR-A093,actor_named,UK AI Security Institute
+activity,GBR-A093,publisher,UK AI Security Institute
+activity,GBR-A093,additional_source_url,https://arxiv.org/abs/2504.05259
+activity,GBR-A094,actor_named,UK AI Security Institute
+activity,GBR-A094,publisher,UK AI Security Institute
+activity,GBR-A094,additional_source_url,https://www.aisi.gov.uk/blog
+activity,GBR-A095,actor_named,UK AI Security Institute
+activity,GBR-A095,publisher,UK AI Security Institute
+activity,GBR-A095,additional_source_url,https://github.com/UKGovernmentBEIS/hibayes
+activity,GBR-A096,actor_named,UK AI Security Institute
+activity,GBR-A096,publisher,UK AI Security Institute
+activity,GBR-A096,additional_source_url,https://inspect.cyber.aisi.org.uk/
+activity,GBR-A097,actor_named,UK AI Security Institute
+activity,GBR-A097,publisher,UK AI Security Institute
+activity,GBR-A097,additional_source_url,https://arxiv.org/abs/2507.03772
+activity,GBR-A098,actor_named,UK AI Security Institute
+activity,GBR-A098,publisher,UK AI Security Institute
+activity,GBR-A099,actor_named,UK AI Security Institute
+activity,GBR-A099,publisher,UK AI Security Institute
+activity,GBR-A099,additional_source_url,https://github.com/UKGovernmentBEIS/aisi-sandboxing
+activity,GBR-A100,actor_named,UK AI Security Institute
+activity,GBR-A100,publisher,UK AI Security Institute
+activity,GBR-A100,additional_source_url,https://arxiv.org/abs/2509.05219
+activity,GBR-A101,actor_named,UK AI Security Institute
+activity,GBR-A101,publisher,UK AI Security Institute
+activity,GBR-A101,other_partner,FAR.AI
+activity,GBR-A101,additional_source_url,https://arxiv.org/abs/2512.07810
+activity,GBR-A102,actor_named,UK AI Security Institute
+activity,GBR-A102,publisher,UK AI Security Institute
+activity,GBR-A102,additional_source_url,https://arxiv.org/abs/2512.13526
+activity,GBR-A103,actor_named,UK AI Security Institute
+activity,GBR-A103,publisher,"Department for Science, Innovation and Technology"
+activity,GBR-A103,additional_source_url,https://internationalaisafetyreport.org/publication/international-ai-safety-report-2026
+activity,GBR-A104,actor_named,UK AI Security Institute
+activity,GBR-A104,publisher,UK AI Security Institute
+activity,GBR-A104,other_partner,Meridian Labs
+activity,GBR-A104,additional_source_url,https://meridianlabs-ai.github.io/inspect_scout/
+activity,GBR-A105,actor_named,UK AI Security Institute
+activity,GBR-A105,publisher,UK AI Security Institute
+activity,GBR-A105,additional_source_url,https://arxiv.org/abs/2603.23802
+activity,GBR-A106,actor_named,UK AI Security Institute
+activity,GBR-A106,publisher,UK AI Security Institute
+activity,GBR-A106,additional_source_url,https://arxiv.org/abs/2604.21098
+activity,GBR-A107,actor_named,UK AI Security Institute
+activity,GBR-A107,publisher,UK AI Security Institute
+activity,GBR-A107,additional_source_url,https://arxiv.org/abs/2602.23971
+activity,GBR-A108,actor_named,UK AI Security Institute
+activity,GBR-A108,publisher,UK AI Security Institute
+activity,GBR-A109,actor_named,UK AI Security Institute
+activity,GBR-A109,publisher,UK AI Security Institute
+activity,GBR-A109,additional_source_url,https://arxiv.org/abs/2606.00168
+activity,GBR-A110,actor_named,UK AI Security Institute
+activity,GBR-A110,publisher,UK AI Security Institute
+activity,GBR-A110,additional_source_url,https://arxiv.org/abs/2602.18971
+activity,GBR-A111,actor_named,UK AI Security Institute
+activity,GBR-A111,publisher,UK AI Security Institute
+activity,GBR-A111,additional_source_url,https://github.com/UKGovernmentBEIS/optstop
+activity,GBR-A112,actor_named,UK AI Security Institute
+activity,GBR-A112,publisher,UK AI Security Institute
+activity,GBR-A112,additional_source_url,https://arxiv.org/abs/2610.08364
+activity,GBR-A113,actor_named,UK AI Security Institute
+activity,GBR-A113,publisher,UK AI Security Institute
+activity,GBR-A113,additional_source_url,https://www.aisi.gov.uk/research/the-effectiveness-and-durability-of-pretraining-data-filtering-in-protein-language-models
+activity,USA-A047,actor_named,Center for AI Standards and Innovation
+activity,USA-A047,actor_named,UK AI Security Institute
+activity,USA-A047,publisher,National Institute of Standards and Technology
+activity,JPN-A032,actor_named,Japan AI Safety Institute
+activity,JPN-A032,publisher,Japan AI Safety Institute
+activity,JPN-A033,actor_named,Japan AI Safety Institute
+activity,JPN-A033,publisher,Japan AI Safety Institute
+activity,JPN-A033,other_partner,Information-technology Promotion Agency
+activity,JPN-A033,additional_source_url,https://aisi.go.jp/output/output_information/250207_2/
+activity,JPN-A033,additional_source_url,https://aisi.go.jp/output/output_information/250331_2/
+activity,JPN-A033,additional_source_url,https://aisi.go.jp/output/output_framework/data_quality_management_guidebook/
+activity,JPN-A034,actor_named,Japan AI Safety Institute
+activity,JPN-A034,publisher,Japan AI Safety Institute
+activity,JPN-A034,additional_source_url,https://aisi.go.jp/output/output_information/250630/
+activity,JPN-A034,additional_source_url,https://www.ipa.go.jp/pressrelease/2025/press20250711.html
+activity,JPN-A035,actor_named,Japan AI Safety Institute
+activity,JPN-A035,publisher,Japan AI Safety Institute
+activity,JPN-A035,other_partner,NRI SecureTechnologies
+activity,JPN-A035,additional_source_url,https://aisi.go.jp/assets/pdf/20251031_en.pdf
+activity,JPN-A036,actor_named,Japan AI Safety Institute
+activity,JPN-A036,publisher,Japan AI Safety Institute
+activity,JPN-A036,additional_source_url,https://aisi.go.jp/assets/pdf/conformity_assessment_swg_report_ja.pdf
+activity,AUS-A013,additional_source_url,https://www.industry.gov.au/publications/epistemic-safety-scalable-oversight
+activity,AUS-A013,additional_source_url,https://www.industry.gov.au/news/new-report-explores-safe-oversight-advanced-ai-systems
+activity,DEU-A011,additional_source_url,https://www.bsi.bund.de/SharedDocs/Downloads/DE/BSI/KI/KI-Sicherheitsstudie-2026.pdf
+activity,GBR-A032,additional_source_url,https://www.aisi.gov.uk/research/uk-aisi-alignment-evaluation-case-study
+activity,AUS-A015,actor_named,Australian AI Safety Institute
+activity,AUS-A015,publisher,Parliament of Australia
+activity,AUS-A015,developer,OpenAI
+activity,AUS-A015,model_tested,Astra
+activity,KOR-A036,actor_named,Korea AI Safety Institute
+activity,EU-A024,actor_named,European AI Office
+activity,JPN-A037,actor_named,Japan AI Safety Institute
+activity,JPN-A038,actor_named,Japan AI Safety Institute
+activity,KOR-A037,actor_named,Korea AI Safety Institute
+activity,CAN-A019,actor_named,Canadian AI Safety Institute
+activity,DEU-A010,actor_named,Federal Office for Information Security
+activity,DEU-A011,actor_named,Federal Office for Information Security
+activity,KOR-A036,publisher,Korea AI Safety Institute
+activity,EU-A024,publisher,European Commission
+activity,JPN-A037,publisher,Japan AI Safety Institute
+activity,JPN-A038,publisher,Japan AI Safety Institute
+activity,KOR-A037,publisher,Korea AI Safety Institute
+activity,CAN-A019,publisher,CIFAR
+activity,DEU-A010,publisher,Federal Office for Information Security
+activity,DEU-A011,publisher,Federal Office for Information Security
+activity,KOR-A036,other_partner,AI Risk Explorer
+activity,KOR-A037,other_partner,National Information Society Agency
+activity,CAN-A019,other_partner,CIFAR
+activity,DEU-A011,other_partner,TÜV-Verband
+network_role,N01-USA,publisher,National Institute of Standards and Technology
+network_role,N01-GBR,publisher,National Institute of Standards and Technology
+network_role,N01-SGP,publisher,National Institute of Standards and Technology
+network_role,N02-SGP,publisher,Singapore AI Safety Institute
+network_role,N02-JPN,publisher,Singapore AI Safety Institute
+network_role,N02-GBR,publisher,Singapore AI Safety Institute
+network_role,N02-AUS,publisher,Singapore AI Safety Institute
+network_role,N02-CAN,publisher,Singapore AI Safety Institute
+network_role,N02-EU,publisher,Singapore AI Safety Institute
+network_role,N02-FRA,publisher,Singapore AI Safety Institute
+network_role,N02-KEN,publisher,Singapore AI Safety Institute
+network_role,N02-KOR,publisher,Singapore AI Safety Institute
+network_role,N03-SGP,publisher,UK AI Security Institute
+network_role,N03-GBR,publisher,UK AI Security Institute
+network_role,N03-JPN,publisher,UK AI Security Institute
+network_role,N03-AUS,publisher,UK AI Security Institute
+network_role,N03-CAN,publisher,UK AI Security Institute
+network_role,N03-EU,publisher,UK AI Security Institute
+network_role,N03-FRA,publisher,UK AI Security Institute
+network_role,N03-KEN,publisher,UK AI Security Institute
+network_role,N03-KOR,publisher,UK AI Security Institute
+network_role,N04-CAN,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N05-CAN,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N05-AUS,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N05-FRA,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N05-EU,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N05-JPN,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N05-KEN,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N05-KOR,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N05-SGP,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N05-GBR,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N06-FRA,publisher,General Secretariat for Defence and National Security
+network_role,N06-USA,publisher,National Institute of Standards and Technology
+network_role,N07-SGP,publisher,UK AI Security Institute
+network_role,N07-CAN,publisher,UK AI Security Institute
+network_role,N07-FRA,publisher,UK AI Security Institute
+network_role,N07-AUS,publisher,"Department of Industry, Science and Resources"
+network_role,N08-USA,publisher,National Institute of Standards and Technology
+network_role,N08-JPN,publisher,Japan AI Safety Institute
+network_role,N08-SGP,publisher,Japan AI Safety Institute
+network_role,N08-CAN,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N08-EU,publisher,European Commission
+network_role,N08-GBR,publisher,European Commission
+network_role,N08-FRA,publisher,European Commission
+network_role,N08-KOR,publisher,European Commission
+network_role,N08-AUS,publisher,European Commission
+network_role,N08-KEN,publisher,European Commission
+network_role,N09-CAN,publisher,"Innovation, Science and Economic Development Canada"
+network_role,N09-AUS,publisher,"Department of Industry, Science and Resources"
+network_role,N09-EU,publisher,"Department of Industry, Science and Resources"
+network_role,N09-FRA,publisher,"Department of Industry, Science and Resources"
+network_role,N09-JPN,publisher,"Department of Industry, Science and Resources"
+network_role,N09-KOR,publisher,"Department of Industry, Science and Resources"
+network_role,N09-SGP,publisher,"Department of Industry, Science and Resources"
+network_role,N09-GBR,publisher,"Department of Industry, Science and Resources"
+network_role,N09-USA,publisher,"Department of Industry, Science and Resources"
+network_role,N10-USA,publisher,National Institute of Standards and Technology
+network_role,N10-GBR,publisher,"Department for Science, Innovation and Technology"
+network_role,N10-GBR,publisher,UK AI Security Institute
+network_role,N11-GBR,publisher,UK AI Security Institute

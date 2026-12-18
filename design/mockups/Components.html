@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Tokens and components</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#4C5EAF;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#1C1B19}
+</style>
+</helmet>
+<div style="width: 1280px; height: 1380px; box-sizing: border-box; padding: 56px 64px; background: #FFFDF2; color: #1C1B19; font-family: 'Spectral', Georgia, serif; display: flex; flex-direction: column; gap: 44px;">
+
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; color: #5F5B52;">Design reference</p>
+<h1 style="margin: 0; font-size: 44px; font-weight: 600; line-height: 1.1;">Tokens and components</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.7; color: #3D3A34; max-width: 780px;">Typeset like a research paper, in Lenz's brand. A reading column with numbered questions, a margin column for tables, block quotations with citations, and one blue for links and data.</p>
+</div>
+
+<section style="display: flex; flex-direction: column; gap: 14px;">
+<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600;">Color</p>
+<div style="display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); gap: 14px;">
+<sc-for list="{{ colors }}" as="c" hint-placeholder-count="8">
+<div style="display: flex; flex-direction: column; gap: 6px; font-family: 'Inter', system-ui, sans-serif; font-size: 12px;">
+<span style="height: 60px; border-radius: 6px; border: 1px solid #E6E0CC; background: {{ c.hex }};"></span>
+<span style="font-weight: 600;">{{ c.name }}</span>
+<span style="color: #5F5B52;">{{ c.hex }}</span>
+<span style="color: #5F5B52;">{{ c.role }}</span>
+</div>
+</sc-for>
+</div>
+</section>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px;">
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600;">Type</p>
+<div style="display: flex; flex-direction: column; gap: 16px; border-top: 1px solid #E6E0CC; padding-top: 16px;">
+<div style="display: flex; align-items: baseline; gap: 16px;"><span style="width: 150px; flex: none; font-family: 'Inter', system-ui, sans-serif; font-size: 12px; color: #5F5B52;">Site title, Spectral 58/600</span><span style="font-size: 52px; line-height: 1.05; font-weight: 600;">AI Safety Institutes</span></div>
+<div style="display: flex; align-items: baseline; gap: 16px;"><span style="width: 150px; flex: none; font-family: 'Inter', system-ui, sans-serif; font-size: 12px; color: #5F5B52;">Question, Spectral 34/600</span><span style="font-size: 34px; line-height: 1.15; font-weight: 600;">Did they copy it?</span></div>
+<div style="display: flex; align-items: baseline; gap: 16px;"><span style="width: 150px; flex: none; font-family: 'Inter', system-ui, sans-serif; font-size: 12px; color: #5F5B52;">Figure title, Spectral 28/600</span><span style="font-size: 28px; line-height: 1.2; font-weight: 600;">A finding, as a sentence</span></div>
+<div style="display: flex; align-items: baseline; gap: 16px;"><span style="width: 150px; flex: none; font-family: 'Inter', system-ui, sans-serif; font-size: 12px; color: #5F5B52;">Body, Spectral 19/1.7</span><span style="font-size: 19px; line-height: 1.7;">Each finding links to its records.</span></div>
+<div style="display: flex; align-items: baseline; gap: 16px;"><span style="width: 150px; flex: none; font-family: 'Inter', system-ui, sans-serif; font-size: 12px; color: #5F5B52;">Small text, Inter 13–15</span><span style="font-family: 'Inter', system-ui, sans-serif; font-size: 14px; color: #5F5B52;">Question 3</span></div>
+</div>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 16px;">
+<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600;">Answers, quotations, marks</p>
+<div style="display: flex; flex-direction: column; gap: 20px; border-top: 1px solid #E6E0CC; padding-top: 16px;">
+<p style="margin: 0; font-size: 19px; line-height: 1.7;">Partly. Later units copied the UK model's form but not its main objective. <a href="#">See the mandate evidence</a>.</p>
+<blockquote style="margin: 0; padding: 0 0 0 32px; font-size: 17px; line-height: 1.65;">These attacks were immediately reported to OpenAI, and fixed by OpenAI within one business day. (<a href="#">OpenAI, 2025b</a>)</blockquote>
+<div style="display: flex; flex-wrap: wrap; gap: 8px 18px; font-family: 'Inter', system-ui, sans-serif; font-size: 13px; color: #3D3A34;">
+<span style="display: inline-flex; align-items: center; gap: 6px;"><span style="width: 11px; height: 11px; border-radius: 2px; background: #4C5EAF;"></span>Unreleased models</span>
+<span style="display: inline-flex; align-items: center; gap: 6px;"><span style="width: 11px; height: 11px; border-radius: 2px; background: #1C1B19;"></span>Released models</span>
+<span style="display: inline-flex; align-items: center; gap: 6px;"><span style="width: 7px; height: 7px; border-radius: 2px; border: 2px solid #1C1B19;"></span>Methods only</span>
+<span style="display: inline-flex; align-items: center; gap: 6px;"><span style="width: 11px; height: 11px; border-radius: 2px; background: #E4DFD2;"></span>Other activity</span>
+</div>
+</div>
+</section>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px; align-items: start;">
+<section style="display: flex; flex-direction: column; gap: 14px;">
+<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600;">Margin column</p>
+<div style="max-width: 420px;">
+<h3 style="margin: 0 0 6px; font-size: 20px; font-weight: 600;">Tests of unreleased models</h3>
+<table style="width: 100%; border-collapse: collapse; font-family: 'Inter', system-ui, sans-serif; font-size: 13px;">
+<thead><tr style="color: #5F5B52; text-align: right;"><th style="text-align: left; padding: 6px 8px 6px 0; font-weight: 500; border-bottom: 1px solid #1C1B19;">Unit</th><th style="padding: 6px 8px; font-weight: 500; border-bottom: 1px solid #1C1B19;">Anthropic</th><th style="padding: 6px 0 6px 8px; font-weight: 500; border-bottom: 1px solid #1C1B19;">OpenAI</th></tr></thead>
+<tbody><tr style="border-bottom: 1px solid #EFE9D6; text-align: right;"><td style="text-align: left; padding: 7px 8px 7px 0;">United Kingdom</td><td style="padding: 7px 8px;">13</td><td style="padding: 7px 0 7px 8px;">5</td></tr></tbody>
+</table>
+</div>
+<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 13px; color: #5F5B52;">No box. A small Spectral heading, then a plain table. It sticks beside the text on wide screens.</p>
+</section>
+
+<section style="display: flex; flex-direction: column; gap: 14px;">
+<p style="margin: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; font-weight: 600;">Not used</p>
+<ul style="margin: 0; padding-left: 18px; font-size: 17px; line-height: 1.7; color: #3D3A34;">
+<li>Boxes, cards, badges, pills, and chips of any kind</li>
+<li>Rows of big numbers with small labels</li>
+<li>Small lines above headings, and uppercase labels</li>
+<li>Bold colored lead-ins, and colored status dots</li>
+<li>Colored bars beside quotes, and curly-quote pull quotes</li>
+<li>The same link text repeated, arrows, middle dots, pipes</li>
+<li>Charts without axes or values, icons, emoji, banners</li>
+</ul>
+</section>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1380}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      colors: [
+        { name: "Paper", hex: "#FFFDF2", role: "Page" },
+        { name: "Ink", hex: "#1C1B19", role: "Text, table rules" },
+        { name: "Body", hex: "#3D3A34", role: "Secondary prose" },
+        { name: "Muted", hex: "#5F5B52", role: "Small text, 6.6:1" },
+        { name: "Rule", hex: "#E6E0CC", role: "Header rule" },
+        { name: "Row", hex: "#EFE9D6", role: "Table rows" },
+        { name: "Blue", hex: "#4C5EAF", role: "Links, before release, 2026" },
+        { name: "Blue 2", hex: "#7783C6", role: "Data only, 2025" },
+        { name: "Blue 3", hex: "#A9B2DC", role: "Data only, 2024" },
+        { name: "Quiet", hex: "#E4DFD2", role: "Other activity" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

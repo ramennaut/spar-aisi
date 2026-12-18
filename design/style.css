@@ -1,0 +1,157 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap");
+
+/* AISI browser. The parts of the design the Streamlit theme can't set.
+   Inject once near the top of app.py by wrapping this file's text in a style
+   tag and passing it to st.html. See DESIGN.md for the exact line.
+   Streamlit gives a container made with key="x" the class "st-key-x". */
+
+:root {
+  --paper: #FFFDF2;
+  --ink: #1C1B19;
+  --body: #3D3A34;
+  --muted: #5F5B52;
+  --rule: #E6E0CC;
+  --row: #EFE9D6;
+  --blue: #4C5EAF;
+  --sans: "Inter", system-ui, sans-serif;
+}
+
+/* Remove the parts that make it look like a Streamlit demo */
+header[data-testid="stHeader"] { background: var(--paper); }
+[data-testid="stDecoration"], [data-testid="stStatusWidget"], footer { display: none; }
+[data-testid="stMetric"] [data-testid="stTooltipIcon"] { display: none; }
+
+/* Page width and reading rhythm */
+.block-container { max-width: 1200px; padding-top: 2.5rem; padding-bottom: 6rem; }
+.stMarkdown p, .stMarkdown li { line-height: 1.7; }
+
+/* Small Inter text: p.note ("Each square is ..."), p.source ("Data source ...").
+   Never write an angle bracket in this file. Streamlit's sanitizer drops the whole style tag if it finds one. */
+.note   { font-family: var(--sans); font-size: 14px; color: var(--muted); }
+.source { font-family: var(--sans); font-size: 12px; color: var(--muted); }
+
+/* Footnotes */
+sup a { text-decoration: none; font-size: 0.7em; }
+
+/* Block quotations, as in a paper: indented, a size smaller, no bar, no quote marks,
+   followed by a citation link in parentheses. Override Streamlit's default blockquote bar. */
+.stMarkdown blockquote { margin: 0 0 1.25rem; padding: 0 0 0 2rem; border: 0 !important; font-size: 0.9rem; color: var(--ink); }
+
+/* Margin column beside the text: st.container(key="margin"). No box. Sticks on wide screens. */
+.st-key-margin { position: sticky; top: 4rem; }
+.st-key-margin h3 { font-size: 1.1rem; }
+
+/* Methods rows: st.expander, flat, no box */
+[data-testid="stExpander"] details { border: 0; border-bottom: 1px solid var(--rule); border-radius: 0; background: transparent; }
+
+/* Tables: Inter, an ink rule under the header, light row lines, no other borders.
+   st.table draws a box and cell borders of its own, so those are removed here. */
+[data-testid="stTable"] > div { border: 0 !important; }
+[data-testid="stTable"] table { font-family: var(--sans); font-size: 14px; border-collapse: collapse; width: 100%; }
+[data-testid="stTable"] th, [data-testid="stTable"] td { border: 0 !important; border-bottom: 1px solid var(--row) !important; padding: 7px 8px !important; font-family: var(--sans); font-size: inherit; color: var(--ink); vertical-align: top; }
+[data-testid="stTable"] th:first-child, [data-testid="stTable"] td:first-child { padding-left: 0 !important; }
+[data-testid="stTable"] tbody th { font-weight: 400; }
+[data-testid="stTable"] thead th { font-size: 13px; font-weight: 500; color: var(--muted); border-bottom: 1px solid var(--ink) !important; padding-top: 6px !important; padding-bottom: 6px !important; }
+[data-testid="stTable"] p { margin: 0; font-size: inherit; line-height: 1.45; }
+.st-key-margin [data-testid="stTable"] table { font-size: 13px; }
+.st-key-margin [data-testid="stTable"] tbody th p, .st-key-margin [data-testid="stTable"] td:nth-child(2) p { white-space: nowrap; }
+.st-key-margin [data-testid="stTable"] td:nth-child(2) { color: var(--body); }
+
+@media (max-width: 900px) { .st-key-margin { position: static; } }
+
+/* Page frame. Every page uses the same header, spacing, and footer.
+   Header: st.container(key="site-header") drawn by one shared function, with st.page_link per page.
+   Footer: the shared footer() function's st.html, class "site-footer". */
+header[data-testid="stHeader"] { display: none; }
+.block-container { padding-top: 0 !important; padding-bottom: 0 !important; padding-left: 40px !important; padding-right: 40px !important; }
+@media (max-width: 640px) { .block-container { padding-left: 20px !important; padding-right: 20px !important; } }
+
+/* Streamlit puts a 1rem gap between elements. The margins below subtract it, so the
+   visible spaces are the ones in DESIGN.md: 56px, 40px, and 96px.
+   Streamlit's own classes load after this file, so a few rules need !important. */
+.st-key-site-header { height: 72px !important; flex: 0 0 72px !important; justify-content: center; margin-bottom: calc(56px - 1rem);
+  /* The rule under the header runs the full width of the window, as in Header.html. */
+  border-bottom: 1px solid var(--rule); border-image: linear-gradient(var(--rule), var(--rule)) 0 0 1 0 / 0 0 1px 0 / 0 100vw; }
+.st-key-site-header .site-title { margin: 0; }
+.st-key-site-header [data-testid="stPageLink"] a { font-family: var(--sans); font-size: 15px; color: var(--ink); background: transparent !important; padding: 0; }
+.st-key-site-header [data-testid="stPageLink"] a p { font-family: var(--sans); font-size: 15px; font-weight: 400; }
+/* Streamlit doesn't mark the current page_link in a way CSS can rely on, so site_header()
+   wraps the current page's link in st.container(key="nav-current"). */
+.st-key-nav-current [data-testid="stPageLink"] a,
+.st-key-site-header [data-testid="stPageLink"] a[aria-current="page"] { text-decoration: underline; text-decoration-color: var(--blue); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+.st-key-site-header .site-title a { font-family: "Spectral", Georgia, serif; font-size: 22px; font-weight: 600; color: var(--ink); text-decoration: none; }
+.page-title { margin: 0 0 calc(40px - 1rem) !important; padding: 0 !important; max-width: 860px; font-size: 44px !important; line-height: 1.12 !important; font-weight: 600 !important; }
+.site-footer { margin-top: calc(96px - 1rem); padding: 32px 0 40px; display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; font-family: var(--sans); font-size: 13px; line-height: 1.6; color: var(--muted);
+  border-top: 1px solid var(--rule); border-image: linear-gradient(var(--rule), var(--rule)) 1 0 0 0 / 1px 0 0 0 / 0 100vw; }
+.site-footer p { margin: 0; font-size: 13px !important; line-height: 1.6; color: var(--muted); }
+.site-footer a { color: var(--blue); }
+.site-footer nav { display: flex; gap: 20px; flex-wrap: wrap; }
+/* Below 640px Streamlit stacks columns, so the header grows to fit instead of staying 72px. */
+@media (max-width: 640px) { .st-key-site-header { height: auto !important; flex: none !important; padding: 16px 0; } }
+
+/* Reading-column prose written with st.html, class "prose". Streamlit opens markdown
+   links in a new tab, so prose that links to other pages of the site is HTML. */
+.prose { font-size: 19px; line-height: 1.7; color: var(--ink); max-width: 640px; }
+.prose p { margin: 0 0 18px; }
+.prose a, .stHtml a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.prose a:hover, .stHtml a:hover { color: var(--ink); }
+.prose section { margin-top: 52px; }
+.prose section:first-child { margin-top: 34px; }
+.prose h2 { margin: 0 0 12px !important; padding: 0 !important; font-size: 28px !important; line-height: 1.22 !important; font-weight: 600 !important; }
+.prose section p { margin: 0; }
+.prose .aside-note { margin: 52px 0 0; font-size: 17px; line-height: 1.65; color: var(--body); }
+
+/* Dated list, as in the overview's timeline: Inter date on the left, text on the right */
+.timeline { list-style: none; margin: 32px 0 0 !important; padding: 0 !important; border-top: 1px solid var(--ink); }
+.timeline li { display: flex; gap: 24px; margin: 0 !important; padding: 14px 0; border-bottom: 1px solid var(--row); }
+.timeline .when { flex: none; width: 128px; padding-top: 4px; font-family: var(--sans); font-size: 13px; font-weight: 500; color: var(--muted); }
+.timeline .what { flex: 1; min-width: 0; font-size: 17px; line-height: 1.6; }
+@media (max-width: 640px) { .timeline li { flex-direction: column; gap: 2px; } }
+
+/* Margin column heading and sentence */
+.margin-title { margin: 6px 0 6px !important; padding: 0 !important; font-size: 20px !important; line-height: 1.3 !important; font-weight: 600 !important; }
+.margin-text { margin: 0; font-size: 16px; line-height: 1.5; color: var(--body); }
+
+/* Research question pages */
+.question { margin: 0 0 16px; font-size: 19px; line-height: 1.7; font-style: italic; color: var(--body); max-width: 640px; }
+.st-key-margin .source, .st-key-margin .note { margin-top: 0; }
+.margin-list { margin: 0; padding-left: 18px; font-family: var(--sans); font-size: 13px; line-height: 1.7; color: var(--ink); }
+.methods { margin: 0 0 18px; padding-left: 1.4em; }
+.methods li { margin: 0 0 8px; }
+
+/* Section headings: the space above each one marks a new section. Streamlit's own
+   anchor icons are hidden, but the anchors stay so links like /mandates#powers work. */
+.stMainBlockContainer h2, .stMainBlockContainer h3 { scroll-margin-top: 24px; }
+/* The theme's heading sizes are in rem, which baseFontSize 19 scales past the design's
+   sizes, so the sizes are set here: numbered findings 34px, figure titles 28px, minor 20px. */
+[data-testid="stHeadingWithActionElements"] h2 { padding-top: 48px !important; font-size: 34px !important; line-height: 1.18 !important; }
+[data-testid="stHeadingWithActionElements"] h3 { padding-top: 32px !important; font-size: 28px !important; line-height: 1.22 !important; }
+[data-testid="stHeadingWithActionElements"] h4 { padding-top: 20px !important; padding-bottom: 4px !important; font-size: 20px !important; line-height: 1.3 !important; font-weight: 600 !important; }
+[data-testid="stHeaderActionElements"] { display: none !important; }
+
+/* Block quotations: a lead-in line in Inter, then the quote. */
+.lead-in { margin: 24px 0 6px !important; font-family: var(--sans) !important; font-size: 13px !important; line-height: 1.5 !important; color: var(--muted); }
+.translation { margin: -0.5rem 0 1.25rem 2rem; font-size: 0.85rem; line-height: 1.6; color: var(--body); }
+/* Streamlit fades block quotations to 0.6 opacity; quotes here are evidence, so they are full ink. */
+.stMarkdown blockquote { opacity: 1 !important; }
+.stMarkdown blockquote, .stMarkdown blockquote p { line-height: 1.65; color: var(--ink) !important; }
+
+/* "Read the other N records" links: st.expander drawn as a plain blue text link */
+[data-testid="stExpander"] summary { padding-left: 0; font-family: var(--sans); font-size: 15px; color: var(--blue); }
+[data-testid="stExpander"] summary p { font-family: var(--sans); font-size: 15px; color: var(--blue); text-decoration: underline; text-underline-offset: 3px; }
+[data-testid="stExpander"] summary svg { color: var(--blue); }
+[data-testid="stExpander"] [data-testid="stExpanderDetails"] { padding-left: 0; padding-right: 0; }
+
+/* Chart legends, drawn in HTML under each figure so they use the site's type */
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 4px 0 0; font-family: var(--sans); font-size: 13px; color: var(--body); }
+.legend span { display: inline-flex; align-items: center; gap: 6px; }
+.legend .key { display: inline-block; box-sizing: border-box; flex: none; }
+.legend .key-bar { width: 22px; height: 12px; border-radius: 2px; }
+.legend .key-thin { width: 22px; height: 4px; border-radius: 2px; }
+.legend .key-dot { width: 12px; height: 12px; border-radius: 50%; }
+.legend .key-ring { width: 16px; height: 16px; border-radius: 50%; }
+.legend .key-square { width: 11px; height: 11px; }
+.legend .key-cross { position: relative; width: 11px; height: 11px; }
+.legend .key-cross::before, .legend .key-cross::after { content: ""; position: absolute; left: -1px; top: 4.5px; width: 13px; height: 2px; background: currentColor; }
+.legend .key-cross::before { transform: rotate(45deg); }
+.legend .key-cross::after { transform: rotate(-45deg); }

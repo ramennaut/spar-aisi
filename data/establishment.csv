@@ -1,0 +1,7 @@
+unit_id,criterion,date,record_table,record_id,source_url,evidence_quote,quote_language,source_type,quote_check
+USA,budget,2024-03-04,unit_figures,USA-B04,,,,,
+USA,staff,2024-02-07,milestones,USA-M02,,,,,
+USA,activity,2024-05-21,activities,USA-A046,,,,,
+AUS,budget,2025-12-17,unit_figures,AUS-B03,,,,,
+AUS,staff,2026-06-22,,,https://www.dta.gov.au/media-releases/new-ai-review-committee-enhancing-oversight-government-ai-use,"Dr Kate Conroy, General Manager of the AI Safety Institute, Department of Industry, Science and Resources",en,government,full_source
+AUS,activity,2026-03-05,activities,AUS-A003,,,,,

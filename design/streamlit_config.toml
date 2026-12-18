@@ -1,0 +1,28 @@
+# Theme for the AISI browser: a reading column beside one panel of key numbers, in Lenz's brand
+# (cream paper, Spectral, Inter, one blue). Copy this over .streamlit/config.toml.
+# Checked against Streamlit 1.68's config options.
+
+[theme]
+base = "light"
+primaryColor = "#4C5EAF"
+backgroundColor = "#FFFDF2"
+secondaryBackgroundColor = "#F6F1E1"
+textColor = "#1C1B19"
+linkColor = "#4C5EAF"
+linkUnderline = true
+borderColor = "#E6E0CC"
+showWidgetBorder = true
+baseRadius = "6px"
+buttonRadius = "6px"
+baseFontSize = 19
+font = "Spectral:https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+headingFont = "Spectral:https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap"
+headingFontWeights = 600
+headingFontSizes = ["3.6rem", "2.1rem", "1.75rem"]
+codeBackgroundColor = "#F6F1E1"
+metricValueFontSize = "2.4rem"
+chartCategoricalColors = ["#4C5EAF", "#7783C6", "#A9B2DC", "#1C1B19", "#E4DFD2"]
+
+[client]
+toolbarMode = "minimal"
+showErrorDetails = "none"

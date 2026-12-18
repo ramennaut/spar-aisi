@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RQ3, how successful are later units</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFDF2}
+a{color:#4C5EAF;text-decoration-thickness:1px;text-underline-offset:3px}a:hover{color:#1C1B19}
+sup a{text-decoration:none;font-size:13px}
+</style>
+</helmet>
+<div style="background: #FFFDF2; color: #1C1B19; font-family: 'Spectral', Georgia, serif; min-height: 100%;">
+<dc-import name="Header" current="access" hint-size="100%,72px"></dc-import>
+<div style="max-width: 1200px; margin: 0 auto; padding: 56px 40px 96px; box-sizing: border-box;">
+<h1 style="margin: 0; max-width: 860px; font-size: 44px; line-height: 1.12; font-weight: 600;">3. Only the UK and US have documented access to models before release</h1>
+<div style="display: flex; flex-wrap: wrap; gap: 64px; margin-top: 40px; align-items: flex-start;">
+
+<main style="flex: 999 1 520px; min-width: 0; max-width: 640px; font-size: 19px; line-height: 1.7;">
+<p style="margin: 0 0 16px; font-style: italic; color: #3D3A34;">Question 3. How successful are later units by the UK model's measures? Hypothesis 3. Later units have not replicated the UK's success in access to models, influence of reporting, and connections to developers.</p>
+<p style="margin: 0 0 16px;">On access to models, less successful than the UK. Only the UK and US have records from primary sources of testing unreleased models.<sup><a href="#">1</a></sup> Agreements with developers spread, mostly in 2026, but they did not bring documented access.<sup><a href="#">2</a></sup> Judged against their own mandates, most units have documented activity for each function they were given.<sup><a href="#">3</a></sup></p>
+<p style="margin: 0;">Influence of reporting is harder to judge. It is measured here only through what developers say, so it is a lower bound.</p>
+
+<section style="margin-top: 56px;">
+<h2 style="margin: 0 0 8px; font-size: 28px; line-height: 1.2; font-weight: 600;">The UK and US tested unreleased models quarter after quarter. No other unit has a primary-source record of it.</h2>
+<p style="margin: 0 0 20px; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; color: #5F5B52;">Each square is one unit in one quarter, shaded by the most advanced access to models in its counted records.</p>
+<figure style="margin: 0; overflow-x: auto;">
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 520px; font-family: 'Inter', system-ui, sans-serif; font-size: 11px;">
+<sc-for list="{{ grid }}" as="row" hint-placeholder-count="10">
+<div style="display: flex; align-items: center; gap: 4px;">
+<span style="width: 112px; flex: none; font-size: 13px; color: #1C1B19;">{{ row.name }}</span>
+<sc-for list="{{ row.cells }}" as="c" hint-placeholder-count="13">
+<span title="{{ c.title }}" style="flex: 1 1 0; height: 22px; display: flex;">
+<sc-if value="{{ c.unreleased }}" hint-placeholder-val="{{ false }}"><span style="flex: 1; border-radius: 2px; background: #4C5EAF;"></span></sc-if>
+<sc-if value="{{ c.released }}" hint-placeholder-val="{{ false }}"><span style="flex: 1; border-radius: 2px; background: #1C1B19;"></span></sc-if>
+<sc-if value="{{ c.methods }}" hint-placeholder-val="{{ false }}"><span style="flex: 1; box-sizing: border-box; border-radius: 2px; border: 2px solid #1C1B19;"></span></sc-if>
+<sc-if value="{{ c.other }}" hint-placeholder-val="{{ true }}"><span style="flex: 1; border-radius: 2px; background: #E4DFD2;"></span></sc-if>
+<sc-if value="{{ c.empty }}" hint-placeholder-val="{{ false }}"><span style="flex: 1; box-sizing: border-box; border-radius: 2px; border: 1px solid #E6E0CC;"></span></sc-if>
+</span>
+</sc-for>
+</div>
+</sc-for>
+<div style="display: flex; gap: 4px; margin-top: 4px; color: #5F5B52;">
+<span style="width: 112px; flex: none;"></span>
+<sc-for list="{{ qlabels }}" as="q" hint-placeholder-count="13"><span style="flex: 1 1 0; text-align: center; white-space: pre-line;">{{ q }}</span></sc-for>
+</div>
+</div>
+<figcaption style="display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 14px; font-family: 'Inter', system-ui, sans-serif; font-size: 13px; color: #3D3A34;">
+<span style="display: inline-flex; align-items: center; gap: 6px;"><span style="width: 11px; height: 11px; border-radius: 2px; background: #4C5EAF;"></span>Unreleased models</span>
+<span style="display: inline-flex; align-items: center; gap: 6px;"><span style="width: 11px; height: 11px; border-radius: 2px; background: #1C1B19;"></span>Released models</span>
+<span style="display: inline-flex; align-items: center; gap: 6px;"><span style="width: 7px; height: 7px; border-radius: 2px; border: 2px solid #1C1B19;"></span>Methods only</span>
+<span style="display: inline-flex; align-items: center; gap: 6px;"><span style="width: 11px; height: 11px; border-radius: 2px; background: #E4DFD2;"></span>Other activity</span>
+<span style="display: inline-flex; align-items: center; gap: 6px;"><span style="width: 9px; height: 9px; border-radius: 2px; border: 1px solid #E6E0CC;"></span>No counted records</span>
+</figcaption>
+</figure>
+<p style="margin: 10px 0 0; font-family: 'Inter', system-ui, sans-serif; font-size: 12px; color: #5F5B52;">Data source: activities.csv, counted records. Australia's one square of unreleased access comes from a news report.</p>
+
+<p style="margin: 32px 0 12px;">The first record is from June 2024.</p>
+<blockquote style="margin: 0; padding: 0 0 0 32px; font-size: 17px; line-height: 1.65;">We recently provided Claude 3.5 Sonnet to the UK’s Artificial Intelligence Safety Institute (UK AISI) for pre-deployment safety evaluation. (<a href="https://www.anthropic.com/news/claude-3-5-sonnet">Anthropic, 2024</a>)</blockquote>
+<button onClick="{{ toggle }}" aria-expanded="{{ open }}" style="margin-top: 14px; min-height: 44px; padding: 0; background: transparent; border: 0; font-family: 'Inter', system-ui, sans-serif; font-size: 15px; color: #4C5EAF; cursor: pointer; text-decoration: underline; text-underline-offset: 3px;">{{ moreLabel }}</button>
+<sc-if value="{{ open }}" hint-placeholder-val="{{ false }}">
+<p style="margin: 4px 0 0; font-size: 17px; line-height: 1.6; color: #3D3A34;">The other 25 records follow here as quotes, oldest first, in the same form.</p>
+</sc-if>
+</section>
+
+<section style="margin-top: 56px;">
+<h2 style="margin: 0 0 8px; font-size: 28px; line-height: 1.2; font-weight: 600;">Most agreements with developers are new in 2026</h2>
+<p style="margin: 0 0 16px; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; color: #5F5B52;">21 bilateral pairs of a unit and a developer, by the year of their first agreement.</p>
+<div style="overflow-x: auto;">
+<table style="width: 100%; min-width: 520px; border-collapse: collapse; font-size: 16px; line-height: 1.4;">
+<thead><tr style="font-family: 'Inter', system-ui, sans-serif; font-size: 13px; color: #5F5B52; text-align: left;"><th style="padding: 8px 8px 8px 0; font-weight: 500; border-bottom: 1px solid #1C1B19;">Unit</th><th style="padding: 8px; font-weight: 500; border-bottom: 1px solid #1C1B19;">2024</th><th style="padding: 8px; font-weight: 500; border-bottom: 1px solid #1C1B19;">2025</th><th style="padding: 8px; font-weight: 500; border-bottom: 1px solid #1C1B19;">2026</th></tr></thead>
+<tbody>
+<sc-for list="{{ agreements }}" as="r" hint-placeholder-count="7">
+<tr style="border-bottom: 1px solid #EFE9D6; vertical-align: top;"><td style="padding: 9px 8px 9px 0;">{{ r.unit }}</td><td style="padding: 9px 8px;">{{ r.y24 }}</td><td style="padding: 9px 8px;">{{ r.y25 }}</td><td style="padding: 9px 8px;">{{ r.y26 }}</td></tr>
+</sc-for>
+</tbody>
+</table>
+</div>
+<p style="margin: 10px 0 0; font-family: 'Inter', system-ui, sans-serif; font-size: 12px; color: #5F5B52;">Data source: activities.csv and lists.csv, counted bilateral agreements.</p>
+</section>
+
+<section style="margin-top: 56px;">
+<h2 style="margin: 0 0 8px; font-size: 28px; line-height: 1.2; font-weight: 600;">Developers say they changed safeguards after UK and US findings</h2>
+<p style="margin: 0 0 20px; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; color: #5F5B52;">Seven statements in five documents by OpenAI and Anthropic. Two follow.</p>
+<sc-for list="{{ quotes }}" as="q" hint-placeholder-count="2">
+<p style="margin: 0 0 10px;">{{ q.lead }}</p>
+<blockquote style="margin: 0 0 24px; padding: 0 0 0 32px; font-size: 17px; line-height: 1.65;">{{ q.text }} (<a href="{{ q.url }}">{{ q.cite }}</a>)</blockquote>
+</sc-for>
+</section>
+</main>
+
+<aside aria-label="Margin notes" style="flex: 1 1 360px; min-width: 0; max-width: 420px; font-family: 'Inter', system-ui, sans-serif; padding-top: 6px;">
+<div style="display: flex; flex-direction: column; gap: 32px;">
+
+<div>
+<h2 style="margin: 0 0 6px; font-family: 'Spectral', Georgia, serif; font-size: 20px; line-height: 1.3; font-weight: 600;">Tests of unreleased models</h2>
+<p style="margin: 0 0 12px; font-size: 13px; color: #5F5B52;">Counted records, by unit and developer</p>
+<table style="width: 100%; border-collapse: collapse; font-size: 13px;">
+<thead><tr style="color: #5F5B52; text-align: right;"><th style="text-align: left; padding: 6px 8px 6px 0; font-weight: 500; border-bottom: 1px solid #1C1B19;">Unit</th><th style="padding: 6px 8px; font-weight: 500; border-bottom: 1px solid #1C1B19;">Anthropic</th><th style="padding: 6px 8px; font-weight: 500; border-bottom: 1px solid #1C1B19;">OpenAI</th><th style="padding: 6px 0 6px 8px; font-weight: 500; border-bottom: 1px solid #1C1B19;">Total</th></tr></thead>
+<tbody>
+<tr style="border-bottom: 1px solid #EFE9D6; text-align: right;"><td style="text-align: left; padding: 7px 8px 7px 0;">United Kingdom</td><td style="padding: 7px 8px;">13</td><td style="padding: 7px 8px;">5</td><td style="padding: 7px 0 7px 8px; font-weight: 600;">18</td></tr>
+<tr style="border-bottom: 1px solid #EFE9D6; text-align: right;"><td style="text-align: left; padding: 7px 8px 7px 0;">United States</td><td style="padding: 7px 8px;">5</td><td style="padding: 7px 8px;">2</td><td style="padding: 7px 0 7px 8px; font-weight: 600;">7</td></tr>
+<tr style="border-bottom: 1px solid #EFE9D6; text-align: right;"><td style="text-align: left; padding: 7px 8px 7px 0;">Australia</td><td style="padding: 7px 8px; color: #5F5B52;">0</td><td style="padding: 7px 8px; color: #5F5B52;">0</td><td style="padding: 7px 0 7px 8px; font-weight: 600;">1</td></tr>
+</tbody>
+</table>
+<p style="margin: 10px 0 0; font-size: 12px; line-height: 1.5; color: #5F5B52;">The UK's records run from June 2024 to September 2026. Australia's one record names no developer and comes from a news report.</p>
+</div>
+
+<div>
+<h2 style="margin: 0 0 6px; font-family: 'Spectral', Georgia, serif; font-size: 20px; line-height: 1.3; font-weight: 600;">Mandated functions with no documented activity</h2>
+<p style="margin: 0 0 10px; font-size: 13px; color: #5F5B52;">5 of the 62 pairs of a unit and a function it was given</p>
+<ul style="margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.7;">
+<li>France, promoting innovation</li>
+<li>Australia, oversight of developers</li>
+<li>Germany, evaluating models, supporting its government, and standards. Its unit was founded in August 2026.</li>
+</ul>
+</div>
+</div>
+</aside>
+</div>
+</div>
+<dc-import name="Footer" hint-size="100%,120px"></dc-import>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2702}}'>
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { open: false }; }
+  renderVals() {
+    const rows = [
+      ["United Kingdom", ".mUmUUUUUUUUm"], ["European Union", " .oooR.Rooooo"], ["Japan", " .omoR.moomRR"],
+      ["United States", "  ooUUUUUmURo"], ["Singapore", "  .oRRoo.oom."], ["Canada", "    oRoooo.oo"],
+      ["Korea", "    oR.mmoRRR"], ["France", "     R.o.o.o."], ["Australia", "         ooUo"], ["Germany", "           o."]
+    ];
+    const qs = ["23\nQ4","24\nQ1","24\nQ2","24\nQ3","24\nQ4","25\nQ1","25\nQ2","25\nQ3","25\nQ4","26\nQ1","26\nQ2","26\nQ3","26\nQ4"];
+    const kinds = { "U": "unreleased", "R": "released", "m": "methods", "o": "other", ".": "empty", " ": "before" };
+    const grid = rows.map(([name, s]) => ({
+      name,
+      cells: s.padEnd(13, " ").split("").map((ch, i) => {
+        const k = kinds[ch];
+        return { title: name + ", 20" + qs[i].replace("\n", " "), unreleased: k === "unreleased", released: k === "released", methods: k === "methods", other: k === "other", empty: k === "empty" };
+      })
+    }));
+    return {
+      grid, qlabels: qs,
+      open: this.state.open,
+      moreLabel: this.state.open ? "Hide the other 25 records" : "Read all 26 records",
+      toggle: () => this.setState({ open: !this.state.open }),
+      agreements: [
+        { unit: "United Kingdom", y24: "", y25: "Anthropic, Cohere, Google DeepMind, OpenAI", y26: "ElevenLabs, Microsoft" },
+        { unit: "Japan", y24: "", y25: "Anthropic", y26: "OpenAI" },
+        { unit: "United States", y24: "Anthropic, OpenAI", y25: "", y26: "Google DeepMind, Microsoft, xAI" },
+        { unit: "Singapore", y24: "", y25: "", y26: "Microsoft" },
+        { unit: "Canada", y24: "", y25: "Cohere", y26: "" },
+        { unit: "Korea", y24: "", y25: "", y26: "Anthropic, Google DeepMind, Kakao, OpenAI" },
+        { unit: "Australia", y24: "", y25: "", y26: "Anthropic, Microsoft" }
+      ],
+      quotes: [
+        { lead: "On the UK institute's testing, OpenAI wrote this.", cite: "OpenAI, 2025a", url: "https://cdn.openai.com/pdf/839e66fc-602c-48bf-81d3-b21eacc3459d/chatgpt_agent_system_card.pdf", text: "Holistically, we found that the UK AISI’s attack investigations were thorough and instructive, enabling us to efficiently improve our safeguards and remediate vulnerabilities they found." },
+        { lead: "On the US institute's testing, it wrote this.", cite: "OpenAI, 2025b", url: "https://openai.com/index/us-caisi-uk-aisi-ai-update/", text: "These attacks were immediately reported to OpenAI, and fixed by OpenAI within one business day." }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
